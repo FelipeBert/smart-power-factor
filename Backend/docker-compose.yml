@@ -1,0 +1,49 @@
+services:
+
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: smartpf-mqtt
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mosquitto_pub", "-h", "localhost", "-t", "healthcheck", "-m", "ping", "-q", "0"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  api:
+    build: .
+    container_name: smartpf-api
+    ports:
+      - "8000:8000"
+    environment:
+      MQTT_HOST: mqtt
+      MQTT_PORT: 1883
+      MQTT_TOPIC: smartpf/device/+/data
+      MQTT_USE_TLS: "false"
+
+      DATABASE_URL: sqlite+aiosqlite:////app/data/smartpf.db
+
+      FP_MIN_OK: "0.92"
+      FP_WARN: "0.87"
+      VOLTAGE_NOMINAL: "220.0"
+      VOLTAGE_TOLERANCE: "0.10"
+      FREQ_NOMINAL: "60.0"
+      FREQ_TOLERANCE: "0.5"
+      ALERT_COOLDOWN_SECONDS: "300"
+    volumes:
+      - smartpf_data:/app/data
+    depends_on:
+      mqtt:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  smartpf_data:
+    driver: local

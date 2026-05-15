@@ -1,0 +1,2176 @@
+1778810792: mosquitto version 2.0.22 starting
+1778810792: Config loaded from /mosquitto/config/mosquitto.conf.
+1778810792: Opening ipv4 listen socket on port 1883.
+1778810792: Opening ipv6 listen socket on port 1883.
+1778810792: mosquitto version 2.0.22 running
+1778810803: New connection from ::1:32846 on port 1883.
+1778810803: New client connected from ::1:32846 as auto-73C9E23E-4B22-8247-F002-982C5196BFD0 (p2, c1, k60).
+1778810803: No will message specified.
+1778810803: Sending CONNACK to auto-73C9E23E-4B22-8247-F002-982C5196BFD0 (0, 0)
+1778810803: Received PUBLISH from auto-73C9E23E-4B22-8247-F002-982C5196BFD0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810803: Received DISCONNECT from auto-73C9E23E-4B22-8247-F002-982C5196BFD0
+1778810803: Client auto-73C9E23E-4B22-8247-F002-982C5196BFD0 disconnected.
+1778810805: New connection from 172.18.0.3:46719 on port 1883.
+1778810805: New client connected from 172.18.0.3:46719 as smartpf-backend (p2, c1, k60).
+1778810805: No will message specified.
+1778810805: Sending CONNACK to smartpf-backend (0, 0)
+1778810805: Received SUBSCRIBE from smartpf-backend
+1778810805: 	smartpf/device/+/data (QoS 1)
+1778810805: smartpf-backend 1 smartpf/device/+/data
+1778810805: Sending SUBACK to smartpf-backend
+1778810813: New connection from ::1:58614 on port 1883.
+1778810813: New client connected from ::1:58614 as auto-7FFE3A2E-F209-1A28-7FCD-3C1E21840674 (p2, c1, k60).
+1778810813: No will message specified.
+1778810813: Sending CONNACK to auto-7FFE3A2E-F209-1A28-7FCD-3C1E21840674 (0, 0)
+1778810813: Received PUBLISH from auto-7FFE3A2E-F209-1A28-7FCD-3C1E21840674 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810813: Received DISCONNECT from auto-7FFE3A2E-F209-1A28-7FCD-3C1E21840674
+1778810813: Client auto-7FFE3A2E-F209-1A28-7FCD-3C1E21840674 disconnected.
+1778810823: New connection from ::1:43488 on port 1883.
+1778810823: New client connected from ::1:43488 as auto-FFE58561-36E8-19B1-E6EC-BF4AEA075080 (p2, c1, k60).
+1778810823: No will message specified.
+1778810823: Sending CONNACK to auto-FFE58561-36E8-19B1-E6EC-BF4AEA075080 (0, 0)
+1778810823: Received PUBLISH from auto-FFE58561-36E8-19B1-E6EC-BF4AEA075080 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810823: Received DISCONNECT from auto-FFE58561-36E8-19B1-E6EC-BF4AEA075080
+1778810823: Client auto-FFE58561-36E8-19B1-E6EC-BF4AEA075080 disconnected.
+1778810833: New connection from ::1:56198 on port 1883.
+1778810833: New client connected from ::1:56198 as auto-15FF861C-933F-0624-C25B-1E386D11A525 (p2, c1, k60).
+1778810833: No will message specified.
+1778810833: Sending CONNACK to auto-15FF861C-933F-0624-C25B-1E386D11A525 (0, 0)
+1778810833: Received PUBLISH from auto-15FF861C-933F-0624-C25B-1E386D11A525 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810833: Received DISCONNECT from auto-15FF861C-933F-0624-C25B-1E386D11A525
+1778810833: Client auto-15FF861C-933F-0624-C25B-1E386D11A525 disconnected.
+1778810843: New connection from ::1:49124 on port 1883.
+1778810843: New client connected from ::1:49124 as auto-8E7F703C-70D1-3A87-B86D-B23942BC28D2 (p2, c1, k60).
+1778810843: No will message specified.
+1778810843: Sending CONNACK to auto-8E7F703C-70D1-3A87-B86D-B23942BC28D2 (0, 0)
+1778810843: Received PUBLISH from auto-8E7F703C-70D1-3A87-B86D-B23942BC28D2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810843: Received DISCONNECT from auto-8E7F703C-70D1-3A87-B86D-B23942BC28D2
+1778810843: Client auto-8E7F703C-70D1-3A87-B86D-B23942BC28D2 disconnected.
+1778810853: New connection from ::1:53410 on port 1883.
+1778810853: New client connected from ::1:53410 as auto-2519FBE2-F7AA-D8E7-8E44-5555C6404CCB (p2, c1, k60).
+1778810853: No will message specified.
+1778810853: Sending CONNACK to auto-2519FBE2-F7AA-D8E7-8E44-5555C6404CCB (0, 0)
+1778810853: Received PUBLISH from auto-2519FBE2-F7AA-D8E7-8E44-5555C6404CCB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810853: Received DISCONNECT from auto-2519FBE2-F7AA-D8E7-8E44-5555C6404CCB
+1778810853: Client auto-2519FBE2-F7AA-D8E7-8E44-5555C6404CCB disconnected.
+1778810863: New connection from ::1:35486 on port 1883.
+1778810863: New client connected from ::1:35486 as auto-A452BDDD-266D-5C88-6A58-94190BC5B168 (p2, c1, k60).
+1778810863: No will message specified.
+1778810863: Sending CONNACK to auto-A452BDDD-266D-5C88-6A58-94190BC5B168 (0, 0)
+1778810863: Received PUBLISH from auto-A452BDDD-266D-5C88-6A58-94190BC5B168 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810863: Received DISCONNECT from auto-A452BDDD-266D-5C88-6A58-94190BC5B168
+1778810863: Client auto-A452BDDD-266D-5C88-6A58-94190BC5B168 disconnected.
+1778810865: Received PINGREQ from smartpf-backend
+1778810865: Sending PINGRESP to smartpf-backend
+1778810873: New connection from ::1:37944 on port 1883.
+1778810873: New client connected from ::1:37944 as auto-64990A2E-0063-7958-3A4A-B334265432C3 (p2, c1, k60).
+1778810873: No will message specified.
+1778810873: Sending CONNACK to auto-64990A2E-0063-7958-3A4A-B334265432C3 (0, 0)
+1778810873: Received PUBLISH from auto-64990A2E-0063-7958-3A4A-B334265432C3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810873: Received DISCONNECT from auto-64990A2E-0063-7958-3A4A-B334265432C3
+1778810873: Client auto-64990A2E-0063-7958-3A4A-B334265432C3 disconnected.
+1778810883: New connection from ::1:40328 on port 1883.
+1778810884: New client connected from ::1:40328 as auto-71516D9E-98C7-5B4E-A413-ACAC0EDED916 (p2, c1, k60).
+1778810884: No will message specified.
+1778810884: Sending CONNACK to auto-71516D9E-98C7-5B4E-A413-ACAC0EDED916 (0, 0)
+1778810884: Received PUBLISH from auto-71516D9E-98C7-5B4E-A413-ACAC0EDED916 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810884: Received DISCONNECT from auto-71516D9E-98C7-5B4E-A413-ACAC0EDED916
+1778810884: Client auto-71516D9E-98C7-5B4E-A413-ACAC0EDED916 disconnected.
+1778810894: New connection from ::1:56420 on port 1883.
+1778810894: New client connected from ::1:56420 as auto-1E5A578F-3114-5E0B-2209-9B8F9AF61C61 (p2, c1, k60).
+1778810894: No will message specified.
+1778810894: Sending CONNACK to auto-1E5A578F-3114-5E0B-2209-9B8F9AF61C61 (0, 0)
+1778810894: Received PUBLISH from auto-1E5A578F-3114-5E0B-2209-9B8F9AF61C61 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810894: Received DISCONNECT from auto-1E5A578F-3114-5E0B-2209-9B8F9AF61C61
+1778810894: Client auto-1E5A578F-3114-5E0B-2209-9B8F9AF61C61 disconnected.
+1778810904: New connection from ::1:45312 on port 1883.
+1778810904: New client connected from ::1:45312 as auto-D26B24AB-8D88-35E7-59E5-26AB2136A3D1 (p2, c1, k60).
+1778810904: No will message specified.
+1778810904: Sending CONNACK to auto-D26B24AB-8D88-35E7-59E5-26AB2136A3D1 (0, 0)
+1778810904: Received PUBLISH from auto-D26B24AB-8D88-35E7-59E5-26AB2136A3D1 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810904: Received DISCONNECT from auto-D26B24AB-8D88-35E7-59E5-26AB2136A3D1
+1778810904: Client auto-D26B24AB-8D88-35E7-59E5-26AB2136A3D1 disconnected.
+1778810914: New connection from ::1:49386 on port 1883.
+1778810914: New client connected from ::1:49386 as auto-7D5A7607-F661-92F4-4BF5-F52E8F83142D (p2, c1, k60).
+1778810914: No will message specified.
+1778810914: Sending CONNACK to auto-7D5A7607-F661-92F4-4BF5-F52E8F83142D (0, 0)
+1778810914: Received PUBLISH from auto-7D5A7607-F661-92F4-4BF5-F52E8F83142D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810914: Received DISCONNECT from auto-7D5A7607-F661-92F4-4BF5-F52E8F83142D
+1778810914: Client auto-7D5A7607-F661-92F4-4BF5-F52E8F83142D disconnected.
+1778810924: New connection from ::1:52798 on port 1883.
+1778810924: New client connected from ::1:52798 as auto-D3864573-94B9-4291-17F4-10C30A8E6A80 (p2, c1, k60).
+1778810924: No will message specified.
+1778810924: Sending CONNACK to auto-D3864573-94B9-4291-17F4-10C30A8E6A80 (0, 0)
+1778810924: Received PUBLISH from auto-D3864573-94B9-4291-17F4-10C30A8E6A80 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810924: Received DISCONNECT from auto-D3864573-94B9-4291-17F4-10C30A8E6A80
+1778810924: Client auto-D3864573-94B9-4291-17F4-10C30A8E6A80 disconnected.
+1778810925: Received PINGREQ from smartpf-backend
+1778810925: Sending PINGRESP to smartpf-backend
+1778810934: New connection from ::1:39380 on port 1883.
+1778810934: New client connected from ::1:39380 as auto-ED9831DB-B6FC-FB65-CADB-4DFA5D0D1CC4 (p2, c1, k60).
+1778810934: No will message specified.
+1778810934: Sending CONNACK to auto-ED9831DB-B6FC-FB65-CADB-4DFA5D0D1CC4 (0, 0)
+1778810934: Received PUBLISH from auto-ED9831DB-B6FC-FB65-CADB-4DFA5D0D1CC4 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810934: Received DISCONNECT from auto-ED9831DB-B6FC-FB65-CADB-4DFA5D0D1CC4
+1778810934: Client auto-ED9831DB-B6FC-FB65-CADB-4DFA5D0D1CC4 disconnected.
+1778810944: New connection from ::1:52670 on port 1883.
+1778810944: New client connected from ::1:52670 as auto-5A60C039-8F80-E1AD-AC1E-74367489B61C (p2, c1, k60).
+1778810944: No will message specified.
+1778810944: Sending CONNACK to auto-5A60C039-8F80-E1AD-AC1E-74367489B61C (0, 0)
+1778810944: Received PUBLISH from auto-5A60C039-8F80-E1AD-AC1E-74367489B61C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810944: Received DISCONNECT from auto-5A60C039-8F80-E1AD-AC1E-74367489B61C
+1778810944: Client auto-5A60C039-8F80-E1AD-AC1E-74367489B61C disconnected.
+1778810954: New connection from ::1:45290 on port 1883.
+1778810954: New client connected from ::1:45290 as auto-759154B6-EE4F-963E-FD68-727EF29AB7D9 (p2, c1, k60).
+1778810954: No will message specified.
+1778810954: Sending CONNACK to auto-759154B6-EE4F-963E-FD68-727EF29AB7D9 (0, 0)
+1778810954: Received PUBLISH from auto-759154B6-EE4F-963E-FD68-727EF29AB7D9 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810954: Received DISCONNECT from auto-759154B6-EE4F-963E-FD68-727EF29AB7D9
+1778810954: Client auto-759154B6-EE4F-963E-FD68-727EF29AB7D9 disconnected.
+1778810964: New connection from ::1:35636 on port 1883.
+1778810964: New client connected from ::1:35636 as auto-460E83CD-9AC0-C9EC-14CA-22B8459923AA (p2, c1, k60).
+1778810964: No will message specified.
+1778810964: Sending CONNACK to auto-460E83CD-9AC0-C9EC-14CA-22B8459923AA (0, 0)
+1778810964: Received PUBLISH from auto-460E83CD-9AC0-C9EC-14CA-22B8459923AA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810964: Received DISCONNECT from auto-460E83CD-9AC0-C9EC-14CA-22B8459923AA
+1778810964: Client auto-460E83CD-9AC0-C9EC-14CA-22B8459923AA disconnected.
+1778810974: New connection from ::1:40134 on port 1883.
+1778810974: New client connected from ::1:40134 as auto-07FF7481-117F-975C-584A-DCD71878146F (p2, c1, k60).
+1778810974: No will message specified.
+1778810974: Sending CONNACK to auto-07FF7481-117F-975C-584A-DCD71878146F (0, 0)
+1778810974: Received PUBLISH from auto-07FF7481-117F-975C-584A-DCD71878146F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810974: Received DISCONNECT from auto-07FF7481-117F-975C-584A-DCD71878146F
+1778810974: Client auto-07FF7481-117F-975C-584A-DCD71878146F disconnected.
+1778810984: New connection from ::1:42454 on port 1883.
+1778810984: New client connected from ::1:42454 as auto-71696665-1D67-22B3-CF3A-3C4A137826CD (p2, c1, k60).
+1778810984: No will message specified.
+1778810984: Sending CONNACK to auto-71696665-1D67-22B3-CF3A-3C4A137826CD (0, 0)
+1778810984: Received PUBLISH from auto-71696665-1D67-22B3-CF3A-3C4A137826CD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810984: Received DISCONNECT from auto-71696665-1D67-22B3-CF3A-3C4A137826CD
+1778810984: Client auto-71696665-1D67-22B3-CF3A-3C4A137826CD disconnected.
+1778810984: Received PINGREQ from smartpf-backend
+1778810984: Sending PINGRESP to smartpf-backend
+1778810994: New connection from ::1:55288 on port 1883.
+1778810994: New client connected from ::1:55288 as auto-6B419EF4-D6E5-9DAD-22E6-49CD6E22B0F0 (p2, c1, k60).
+1778810994: No will message specified.
+1778810994: Sending CONNACK to auto-6B419EF4-D6E5-9DAD-22E6-49CD6E22B0F0 (0, 0)
+1778810994: Received PUBLISH from auto-6B419EF4-D6E5-9DAD-22E6-49CD6E22B0F0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778810994: Received DISCONNECT from auto-6B419EF4-D6E5-9DAD-22E6-49CD6E22B0F0
+1778810994: Client auto-6B419EF4-D6E5-9DAD-22E6-49CD6E22B0F0 disconnected.
+1778811004: New connection from ::1:38694 on port 1883.
+1778811004: New client connected from ::1:38694 as auto-0097DA74-5139-A8EA-251E-7912A8218AA0 (p2, c1, k60).
+1778811004: No will message specified.
+1778811004: Sending CONNACK to auto-0097DA74-5139-A8EA-251E-7912A8218AA0 (0, 0)
+1778811004: Received PUBLISH from auto-0097DA74-5139-A8EA-251E-7912A8218AA0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811004: Received DISCONNECT from auto-0097DA74-5139-A8EA-251E-7912A8218AA0
+1778811004: Client auto-0097DA74-5139-A8EA-251E-7912A8218AA0 disconnected.
+1778811014: New connection from ::1:43398 on port 1883.
+1778811014: New client connected from ::1:43398 as auto-37978266-CBCD-3F66-3911-C04526172707 (p2, c1, k60).
+1778811014: No will message specified.
+1778811014: Sending CONNACK to auto-37978266-CBCD-3F66-3911-C04526172707 (0, 0)
+1778811014: Received PUBLISH from auto-37978266-CBCD-3F66-3911-C04526172707 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811014: Received DISCONNECT from auto-37978266-CBCD-3F66-3911-C04526172707
+1778811014: Client auto-37978266-CBCD-3F66-3911-C04526172707 disconnected.
+1778811024: New connection from ::1:59670 on port 1883.
+1778811024: New client connected from ::1:59670 as auto-3EFEAD22-1197-6D95-884A-364BDBF58624 (p2, c1, k60).
+1778811024: No will message specified.
+1778811024: Sending CONNACK to auto-3EFEAD22-1197-6D95-884A-364BDBF58624 (0, 0)
+1778811024: Received PUBLISH from auto-3EFEAD22-1197-6D95-884A-364BDBF58624 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811024: Received DISCONNECT from auto-3EFEAD22-1197-6D95-884A-364BDBF58624
+1778811024: Client auto-3EFEAD22-1197-6D95-884A-364BDBF58624 disconnected.
+1778811034: New connection from ::1:53512 on port 1883.
+1778811034: New client connected from ::1:53512 as auto-9175B719-860D-7B29-1202-377EBE5FD7AF (p2, c1, k60).
+1778811034: No will message specified.
+1778811034: Sending CONNACK to auto-9175B719-860D-7B29-1202-377EBE5FD7AF (0, 0)
+1778811034: Received PUBLISH from auto-9175B719-860D-7B29-1202-377EBE5FD7AF (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811034: Received DISCONNECT from auto-9175B719-860D-7B29-1202-377EBE5FD7AF
+1778811034: Client auto-9175B719-860D-7B29-1202-377EBE5FD7AF disconnected.
+1778811040: New connection from ::1:53526 on port 1883.
+1778811040: New client connected from ::1:53526 as auto-D36C3F37-9214-9268-8C93-652FC12FA6D8 (p2, c1, k60).
+1778811040: No will message specified.
+1778811040: Sending CONNACK to auto-D36C3F37-9214-9268-8C93-652FC12FA6D8 (0, 0)
+1778811040: Received PUBLISH from auto-D36C3F37-9214-9268-8C93-652FC12FA6D8 (d0, q0, r0, m0, 'smartpf/device/teste/data', ... (47 bytes))
+1778811040: Sending PUBLISH to smartpf-backend (d0, q0, r0, m0, 'smartpf/device/teste/data', ... (47 bytes))
+1778811040: Received DISCONNECT from auto-D36C3F37-9214-9268-8C93-652FC12FA6D8
+1778811040: Client auto-D36C3F37-9214-9268-8C93-652FC12FA6D8 disconnected.
+1778811044: New connection from ::1:53314 on port 1883.
+1778811044: New client connected from ::1:53314 as auto-5578EB68-32C0-F4F7-D985-0CAC3491D912 (p2, c1, k60).
+1778811044: No will message specified.
+1778811044: Sending CONNACK to auto-5578EB68-32C0-F4F7-D985-0CAC3491D912 (0, 0)
+1778811044: Received PUBLISH from auto-5578EB68-32C0-F4F7-D985-0CAC3491D912 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811044: Received DISCONNECT from auto-5578EB68-32C0-F4F7-D985-0CAC3491D912
+1778811044: Client auto-5578EB68-32C0-F4F7-D985-0CAC3491D912 disconnected.
+1778811045: Received PINGREQ from smartpf-backend
+1778811045: Sending PINGRESP to smartpf-backend
+1778811054: New connection from ::1:59460 on port 1883.
+1778811054: New client connected from ::1:59460 as auto-37B5C97A-94D7-7C01-89F8-F12CB0F96082 (p2, c1, k60).
+1778811054: No will message specified.
+1778811054: Sending CONNACK to auto-37B5C97A-94D7-7C01-89F8-F12CB0F96082 (0, 0)
+1778811054: Received PUBLISH from auto-37B5C97A-94D7-7C01-89F8-F12CB0F96082 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811054: Received DISCONNECT from auto-37B5C97A-94D7-7C01-89F8-F12CB0F96082
+1778811054: Client auto-37B5C97A-94D7-7C01-89F8-F12CB0F96082 disconnected.
+1778811064: New connection from ::1:39468 on port 1883.
+1778811064: New client connected from ::1:39468 as auto-6CCA2E2B-6E35-5BFE-D4FA-469FC9825315 (p2, c1, k60).
+1778811064: No will message specified.
+1778811064: Sending CONNACK to auto-6CCA2E2B-6E35-5BFE-D4FA-469FC9825315 (0, 0)
+1778811064: Received PUBLISH from auto-6CCA2E2B-6E35-5BFE-D4FA-469FC9825315 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811064: Received DISCONNECT from auto-6CCA2E2B-6E35-5BFE-D4FA-469FC9825315
+1778811064: Client auto-6CCA2E2B-6E35-5BFE-D4FA-469FC9825315 disconnected.
+1778811075: New connection from ::1:53454 on port 1883.
+1778811075: New client connected from ::1:53454 as auto-C082F65C-F101-4249-C983-FF9475274A63 (p2, c1, k60).
+1778811075: No will message specified.
+1778811075: Sending CONNACK to auto-C082F65C-F101-4249-C983-FF9475274A63 (0, 0)
+1778811075: Received PUBLISH from auto-C082F65C-F101-4249-C983-FF9475274A63 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811075: Received DISCONNECT from auto-C082F65C-F101-4249-C983-FF9475274A63
+1778811075: Client auto-C082F65C-F101-4249-C983-FF9475274A63 disconnected.
+1778811085: New connection from ::1:60044 on port 1883.
+1778811085: New client connected from ::1:60044 as auto-4D68DA1C-FE25-B848-43E4-1289FBB79E03 (p2, c1, k60).
+1778811085: No will message specified.
+1778811085: Sending CONNACK to auto-4D68DA1C-FE25-B848-43E4-1289FBB79E03 (0, 0)
+1778811085: Received PUBLISH from auto-4D68DA1C-FE25-B848-43E4-1289FBB79E03 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811085: Received DISCONNECT from auto-4D68DA1C-FE25-B848-43E4-1289FBB79E03
+1778811085: Client auto-4D68DA1C-FE25-B848-43E4-1289FBB79E03 disconnected.
+1778811095: New connection from ::1:58390 on port 1883.
+1778811095: New client connected from ::1:58390 as auto-1C22DFAF-00FA-BD81-2B2A-F01CC0503B99 (p2, c1, k60).
+1778811095: No will message specified.
+1778811095: Sending CONNACK to auto-1C22DFAF-00FA-BD81-2B2A-F01CC0503B99 (0, 0)
+1778811095: Received PUBLISH from auto-1C22DFAF-00FA-BD81-2B2A-F01CC0503B99 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811095: Received DISCONNECT from auto-1C22DFAF-00FA-BD81-2B2A-F01CC0503B99
+1778811095: Client auto-1C22DFAF-00FA-BD81-2B2A-F01CC0503B99 disconnected.
+1778811105: New connection from ::1:48014 on port 1883.
+1778811105: New client connected from ::1:48014 as auto-BF6BEA7B-3EEE-E4F1-F7BB-7375C325A451 (p2, c1, k60).
+1778811105: No will message specified.
+1778811105: Sending CONNACK to auto-BF6BEA7B-3EEE-E4F1-F7BB-7375C325A451 (0, 0)
+1778811105: Received PUBLISH from auto-BF6BEA7B-3EEE-E4F1-F7BB-7375C325A451 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811105: Received DISCONNECT from auto-BF6BEA7B-3EEE-E4F1-F7BB-7375C325A451
+1778811105: Client auto-BF6BEA7B-3EEE-E4F1-F7BB-7375C325A451 disconnected.
+1778811105: Received PINGREQ from smartpf-backend
+1778811105: Sending PINGRESP to smartpf-backend
+1778811115: New connection from ::1:44486 on port 1883.
+1778811115: New client connected from ::1:44486 as auto-B6CD80C9-D197-85EA-7212-BDFDFDE84F6E (p2, c1, k60).
+1778811115: No will message specified.
+1778811115: Sending CONNACK to auto-B6CD80C9-D197-85EA-7212-BDFDFDE84F6E (0, 0)
+1778811115: Received PUBLISH from auto-B6CD80C9-D197-85EA-7212-BDFDFDE84F6E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811115: Received DISCONNECT from auto-B6CD80C9-D197-85EA-7212-BDFDFDE84F6E
+1778811115: Client auto-B6CD80C9-D197-85EA-7212-BDFDFDE84F6E disconnected.
+1778811125: New connection from ::1:39218 on port 1883.
+1778811125: New client connected from ::1:39218 as auto-B3419D95-9D2B-3889-BB74-8089D50485BD (p2, c1, k60).
+1778811125: No will message specified.
+1778811125: Sending CONNACK to auto-B3419D95-9D2B-3889-BB74-8089D50485BD (0, 0)
+1778811125: Received PUBLISH from auto-B3419D95-9D2B-3889-BB74-8089D50485BD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811125: Received DISCONNECT from auto-B3419D95-9D2B-3889-BB74-8089D50485BD
+1778811125: Client auto-B3419D95-9D2B-3889-BB74-8089D50485BD disconnected.
+1778811135: New connection from ::1:54074 on port 1883.
+1778811135: New client connected from ::1:54074 as auto-38BA3D93-2EE7-630A-05FB-EB065BF6A3C8 (p2, c1, k60).
+1778811135: No will message specified.
+1778811135: Sending CONNACK to auto-38BA3D93-2EE7-630A-05FB-EB065BF6A3C8 (0, 0)
+1778811135: Received PUBLISH from auto-38BA3D93-2EE7-630A-05FB-EB065BF6A3C8 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811135: Received DISCONNECT from auto-38BA3D93-2EE7-630A-05FB-EB065BF6A3C8
+1778811135: Client auto-38BA3D93-2EE7-630A-05FB-EB065BF6A3C8 disconnected.
+1778811145: New connection from ::1:52826 on port 1883.
+1778811145: New client connected from ::1:52826 as auto-8B8957D4-D10D-D1BC-244E-C97CB5CF6861 (p2, c1, k60).
+1778811145: No will message specified.
+1778811145: Sending CONNACK to auto-8B8957D4-D10D-D1BC-244E-C97CB5CF6861 (0, 0)
+1778811145: Received PUBLISH from auto-8B8957D4-D10D-D1BC-244E-C97CB5CF6861 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811145: Received DISCONNECT from auto-8B8957D4-D10D-D1BC-244E-C97CB5CF6861
+1778811145: Client auto-8B8957D4-D10D-D1BC-244E-C97CB5CF6861 disconnected.
+1778811155: New connection from ::1:40944 on port 1883.
+1778811155: New client connected from ::1:40944 as auto-F449CC7A-8F34-5AB7-DF52-B09DCBF3634E (p2, c1, k60).
+1778811155: No will message specified.
+1778811155: Sending CONNACK to auto-F449CC7A-8F34-5AB7-DF52-B09DCBF3634E (0, 0)
+1778811155: Received PUBLISH from auto-F449CC7A-8F34-5AB7-DF52-B09DCBF3634E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811155: Received DISCONNECT from auto-F449CC7A-8F34-5AB7-DF52-B09DCBF3634E
+1778811155: Client auto-F449CC7A-8F34-5AB7-DF52-B09DCBF3634E disconnected.
+1778811165: Received PINGREQ from smartpf-backend
+1778811165: Sending PINGRESP to smartpf-backend
+1778811165: New connection from ::1:33146 on port 1883.
+1778811165: New client connected from ::1:33146 as auto-55AFE59E-EBC6-B7C7-33C1-D7726E1BC9E5 (p2, c1, k60).
+1778811165: No will message specified.
+1778811165: Sending CONNACK to auto-55AFE59E-EBC6-B7C7-33C1-D7726E1BC9E5 (0, 0)
+1778811165: Received PUBLISH from auto-55AFE59E-EBC6-B7C7-33C1-D7726E1BC9E5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811165: Received DISCONNECT from auto-55AFE59E-EBC6-B7C7-33C1-D7726E1BC9E5
+1778811165: Client auto-55AFE59E-EBC6-B7C7-33C1-D7726E1BC9E5 disconnected.
+1778811175: New connection from ::1:36672 on port 1883.
+1778811175: New client connected from ::1:36672 as auto-99ADE973-F268-FF89-5041-1ED4E41FC4C4 (p2, c1, k60).
+1778811175: No will message specified.
+1778811175: Sending CONNACK to auto-99ADE973-F268-FF89-5041-1ED4E41FC4C4 (0, 0)
+1778811175: Received PUBLISH from auto-99ADE973-F268-FF89-5041-1ED4E41FC4C4 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811175: Received DISCONNECT from auto-99ADE973-F268-FF89-5041-1ED4E41FC4C4
+1778811175: Client auto-99ADE973-F268-FF89-5041-1ED4E41FC4C4 disconnected.
+1778811185: New connection from ::1:39264 on port 1883.
+1778811185: New client connected from ::1:39264 as auto-447642B1-48DF-8C64-6241-5DDA177122F7 (p2, c1, k60).
+1778811185: No will message specified.
+1778811185: Sending CONNACK to auto-447642B1-48DF-8C64-6241-5DDA177122F7 (0, 0)
+1778811185: Received PUBLISH from auto-447642B1-48DF-8C64-6241-5DDA177122F7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811185: Received DISCONNECT from auto-447642B1-48DF-8C64-6241-5DDA177122F7
+1778811185: Client auto-447642B1-48DF-8C64-6241-5DDA177122F7 disconnected.
+1778811195: New connection from ::1:51116 on port 1883.
+1778811195: New client connected from ::1:51116 as auto-B633852C-BDDD-44F5-5202-0153AD1F97E5 (p2, c1, k60).
+1778811195: No will message specified.
+1778811195: Sending CONNACK to auto-B633852C-BDDD-44F5-5202-0153AD1F97E5 (0, 0)
+1778811195: Received PUBLISH from auto-B633852C-BDDD-44F5-5202-0153AD1F97E5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811195: Received DISCONNECT from auto-B633852C-BDDD-44F5-5202-0153AD1F97E5
+1778811195: Client auto-B633852C-BDDD-44F5-5202-0153AD1F97E5 disconnected.
+1778811205: New connection from ::1:36560 on port 1883.
+1778811205: New client connected from ::1:36560 as auto-FC115602-7C20-25CF-7314-C17D3042B379 (p2, c1, k60).
+1778811205: No will message specified.
+1778811205: Sending CONNACK to auto-FC115602-7C20-25CF-7314-C17D3042B379 (0, 0)
+1778811205: Received PUBLISH from auto-FC115602-7C20-25CF-7314-C17D3042B379 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811205: Received DISCONNECT from auto-FC115602-7C20-25CF-7314-C17D3042B379
+1778811205: Client auto-FC115602-7C20-25CF-7314-C17D3042B379 disconnected.
+1778811215: New connection from ::1:55342 on port 1883.
+1778811215: New client connected from ::1:55342 as auto-FF957054-124F-AC4A-E657-C75A60DDE9C5 (p2, c1, k60).
+1778811215: No will message specified.
+1778811215: Sending CONNACK to auto-FF957054-124F-AC4A-E657-C75A60DDE9C5 (0, 0)
+1778811215: Received PUBLISH from auto-FF957054-124F-AC4A-E657-C75A60DDE9C5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811215: Received DISCONNECT from auto-FF957054-124F-AC4A-E657-C75A60DDE9C5
+1778811215: Client auto-FF957054-124F-AC4A-E657-C75A60DDE9C5 disconnected.
+1778811225: Received PINGREQ from smartpf-backend
+1778811225: Sending PINGRESP to smartpf-backend
+1778811225: New connection from ::1:43372 on port 1883.
+1778811225: New client connected from ::1:43372 as auto-447EFC99-D98E-6FC8-C6FF-6F969229D70C (p2, c1, k60).
+1778811225: No will message specified.
+1778811225: Sending CONNACK to auto-447EFC99-D98E-6FC8-C6FF-6F969229D70C (0, 0)
+1778811225: Received PUBLISH from auto-447EFC99-D98E-6FC8-C6FF-6F969229D70C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811225: Received DISCONNECT from auto-447EFC99-D98E-6FC8-C6FF-6F969229D70C
+1778811225: Client auto-447EFC99-D98E-6FC8-C6FF-6F969229D70C disconnected.
+1778811235: New connection from ::1:55298 on port 1883.
+1778811235: New client connected from ::1:55298 as auto-9CECDB0B-2689-D2D6-2F05-DDDED6FDC938 (p2, c1, k60).
+1778811235: No will message specified.
+1778811235: Sending CONNACK to auto-9CECDB0B-2689-D2D6-2F05-DDDED6FDC938 (0, 0)
+1778811235: Received PUBLISH from auto-9CECDB0B-2689-D2D6-2F05-DDDED6FDC938 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811235: Received DISCONNECT from auto-9CECDB0B-2689-D2D6-2F05-DDDED6FDC938
+1778811235: Client auto-9CECDB0B-2689-D2D6-2F05-DDDED6FDC938 disconnected.
+1778811245: New connection from ::1:34416 on port 1883.
+1778811245: New client connected from ::1:34416 as auto-A93E79F7-89A7-DE47-41C2-FB554207D78C (p2, c1, k60).
+1778811245: No will message specified.
+1778811245: Sending CONNACK to auto-A93E79F7-89A7-DE47-41C2-FB554207D78C (0, 0)
+1778811245: Received PUBLISH from auto-A93E79F7-89A7-DE47-41C2-FB554207D78C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811245: Received DISCONNECT from auto-A93E79F7-89A7-DE47-41C2-FB554207D78C
+1778811245: Client auto-A93E79F7-89A7-DE47-41C2-FB554207D78C disconnected.
+1778811255: New connection from ::1:49684 on port 1883.
+1778811255: New client connected from ::1:49684 as auto-489DBDA8-20E9-0213-822D-199FDC9FD0B4 (p2, c1, k60).
+1778811255: No will message specified.
+1778811255: Sending CONNACK to auto-489DBDA8-20E9-0213-822D-199FDC9FD0B4 (0, 0)
+1778811255: Received PUBLISH from auto-489DBDA8-20E9-0213-822D-199FDC9FD0B4 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811255: Received DISCONNECT from auto-489DBDA8-20E9-0213-822D-199FDC9FD0B4
+1778811255: Client auto-489DBDA8-20E9-0213-822D-199FDC9FD0B4 disconnected.
+1778811265: New connection from ::1:35568 on port 1883.
+1778811265: New client connected from ::1:35568 as auto-F1B30D64-46BB-A975-1951-DE55B4D3061B (p2, c1, k60).
+1778811265: No will message specified.
+1778811265: Sending CONNACK to auto-F1B30D64-46BB-A975-1951-DE55B4D3061B (0, 0)
+1778811265: Received PUBLISH from auto-F1B30D64-46BB-A975-1951-DE55B4D3061B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811265: Received DISCONNECT from auto-F1B30D64-46BB-A975-1951-DE55B4D3061B
+1778811265: Client auto-F1B30D64-46BB-A975-1951-DE55B4D3061B disconnected.
+1778811275: New connection from ::1:57408 on port 1883.
+1778811275: New client connected from ::1:57408 as auto-CA108EFC-3191-029B-FE0B-17B0C99DFE58 (p2, c1, k60).
+1778811275: No will message specified.
+1778811275: Sending CONNACK to auto-CA108EFC-3191-029B-FE0B-17B0C99DFE58 (0, 0)
+1778811275: Received PUBLISH from auto-CA108EFC-3191-029B-FE0B-17B0C99DFE58 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811275: Received DISCONNECT from auto-CA108EFC-3191-029B-FE0B-17B0C99DFE58
+1778811275: Client auto-CA108EFC-3191-029B-FE0B-17B0C99DFE58 disconnected.
+1778811284: Received PINGREQ from smartpf-backend
+1778811284: Sending PINGRESP to smartpf-backend
+1778811285: New connection from ::1:49750 on port 1883.
+1778811285: New client connected from ::1:49750 as auto-138B0218-A263-4031-60BE-3ABFDFF82F9A (p2, c1, k60).
+1778811285: No will message specified.
+1778811285: Sending CONNACK to auto-138B0218-A263-4031-60BE-3ABFDFF82F9A (0, 0)
+1778811285: Received PUBLISH from auto-138B0218-A263-4031-60BE-3ABFDFF82F9A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811285: Received DISCONNECT from auto-138B0218-A263-4031-60BE-3ABFDFF82F9A
+1778811285: Client auto-138B0218-A263-4031-60BE-3ABFDFF82F9A disconnected.
+1778811295: New connection from ::1:36166 on port 1883.
+1778811295: New client connected from ::1:36166 as auto-1F33290D-9D3A-8EEA-2AD8-5439C6D10F30 (p2, c1, k60).
+1778811295: No will message specified.
+1778811295: Sending CONNACK to auto-1F33290D-9D3A-8EEA-2AD8-5439C6D10F30 (0, 0)
+1778811295: Received PUBLISH from auto-1F33290D-9D3A-8EEA-2AD8-5439C6D10F30 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811295: Received DISCONNECT from auto-1F33290D-9D3A-8EEA-2AD8-5439C6D10F30
+1778811295: Client auto-1F33290D-9D3A-8EEA-2AD8-5439C6D10F30 disconnected.
+1778811305: New connection from ::1:35062 on port 1883.
+1778811305: New client connected from ::1:35062 as auto-31472463-18CE-7A8B-0ECF-5CE9BD0939BA (p2, c1, k60).
+1778811305: No will message specified.
+1778811305: Sending CONNACK to auto-31472463-18CE-7A8B-0ECF-5CE9BD0939BA (0, 0)
+1778811305: Received PUBLISH from auto-31472463-18CE-7A8B-0ECF-5CE9BD0939BA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811305: Received DISCONNECT from auto-31472463-18CE-7A8B-0ECF-5CE9BD0939BA
+1778811305: Client auto-31472463-18CE-7A8B-0ECF-5CE9BD0939BA disconnected.
+1778811445: mosquitto version 2.0.22 starting
+1778811445: Config loaded from /mosquitto/config/mosquitto.conf.
+1778811445: Opening ipv4 listen socket on port 1883.
+1778811445: Opening ipv6 listen socket on port 1883.
+1778811445: mosquitto version 2.0.22 running
+1778811455: New connection from ::1:58674 on port 1883.
+1778811455: New client connected from ::1:58674 as auto-CAC7CC9D-2E28-2335-2BC6-93DA1456EE3D (p2, c1, k60).
+1778811455: No will message specified.
+1778811455: Sending CONNACK to auto-CAC7CC9D-2E28-2335-2BC6-93DA1456EE3D (0, 0)
+1778811455: Received PUBLISH from auto-CAC7CC9D-2E28-2335-2BC6-93DA1456EE3D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811455: Received DISCONNECT from auto-CAC7CC9D-2E28-2335-2BC6-93DA1456EE3D
+1778811455: Client auto-CAC7CC9D-2E28-2335-2BC6-93DA1456EE3D disconnected.
+1778811456: New connection from 172.18.0.3:46241 on port 1883.
+1778811456: New client connected from 172.18.0.3:46241 as smartpf-backend (p2, c1, k60).
+1778811456: No will message specified.
+1778811456: Sending CONNACK to smartpf-backend (0, 0)
+1778811456: Received SUBSCRIBE from smartpf-backend
+1778811456: 	smartpf/device/+/data (QoS 1)
+1778811456: smartpf-backend 1 smartpf/device/+/data
+1778811456: Sending SUBACK to smartpf-backend
+1778811465: New connection from ::1:55982 on port 1883.
+1778811465: New client connected from ::1:55982 as auto-0B32D890-5F7B-7AEB-6451-78B52BE8026C (p2, c1, k60).
+1778811465: No will message specified.
+1778811465: Sending CONNACK to auto-0B32D890-5F7B-7AEB-6451-78B52BE8026C (0, 0)
+1778811465: Received PUBLISH from auto-0B32D890-5F7B-7AEB-6451-78B52BE8026C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811465: Received DISCONNECT from auto-0B32D890-5F7B-7AEB-6451-78B52BE8026C
+1778811465: Client auto-0B32D890-5F7B-7AEB-6451-78B52BE8026C disconnected.
+1778811475: New connection from ::1:53486 on port 1883.
+1778811475: New client connected from ::1:53486 as auto-63F99D2A-17A9-3047-067B-E0373DA0B1AD (p2, c1, k60).
+1778811475: No will message specified.
+1778811475: Sending CONNACK to auto-63F99D2A-17A9-3047-067B-E0373DA0B1AD (0, 0)
+1778811475: Received PUBLISH from auto-63F99D2A-17A9-3047-067B-E0373DA0B1AD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811475: Received DISCONNECT from auto-63F99D2A-17A9-3047-067B-E0373DA0B1AD
+1778811475: Client auto-63F99D2A-17A9-3047-067B-E0373DA0B1AD disconnected.
+1778811485: New connection from ::1:39604 on port 1883.
+1778811485: New client connected from ::1:39604 as auto-09D6942E-CA6B-7EF5-59E1-4A0149F3A6FB (p2, c1, k60).
+1778811485: No will message specified.
+1778811485: Sending CONNACK to auto-09D6942E-CA6B-7EF5-59E1-4A0149F3A6FB (0, 0)
+1778811485: Received PUBLISH from auto-09D6942E-CA6B-7EF5-59E1-4A0149F3A6FB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811485: Received DISCONNECT from auto-09D6942E-CA6B-7EF5-59E1-4A0149F3A6FB
+1778811485: Client auto-09D6942E-CA6B-7EF5-59E1-4A0149F3A6FB disconnected.
+1778811495: New connection from ::1:35758 on port 1883.
+1778811495: New client connected from ::1:35758 as auto-8CAAABA5-BCE2-2A8F-A277-98A9BDCD9C1C (p2, c1, k60).
+1778811495: No will message specified.
+1778811495: Sending CONNACK to auto-8CAAABA5-BCE2-2A8F-A277-98A9BDCD9C1C (0, 0)
+1778811495: Received PUBLISH from auto-8CAAABA5-BCE2-2A8F-A277-98A9BDCD9C1C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811495: Received DISCONNECT from auto-8CAAABA5-BCE2-2A8F-A277-98A9BDCD9C1C
+1778811495: Client auto-8CAAABA5-BCE2-2A8F-A277-98A9BDCD9C1C disconnected.
+1778811505: New connection from ::1:36026 on port 1883.
+1778811505: New client connected from ::1:36026 as auto-34B023B0-52C8-B7B2-2082-7FF4CF810D16 (p2, c1, k60).
+1778811505: No will message specified.
+1778811505: Sending CONNACK to auto-34B023B0-52C8-B7B2-2082-7FF4CF810D16 (0, 0)
+1778811505: Received PUBLISH from auto-34B023B0-52C8-B7B2-2082-7FF4CF810D16 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811505: Received DISCONNECT from auto-34B023B0-52C8-B7B2-2082-7FF4CF810D16
+1778811505: Client auto-34B023B0-52C8-B7B2-2082-7FF4CF810D16 disconnected.
+1778811515: New connection from ::1:60154 on port 1883.
+1778811515: New client connected from ::1:60154 as auto-F5F2E62B-DC35-20EC-6BFE-013687BF3AEA (p2, c1, k60).
+1778811515: No will message specified.
+1778811515: Sending CONNACK to auto-F5F2E62B-DC35-20EC-6BFE-013687BF3AEA (0, 0)
+1778811515: Received PUBLISH from auto-F5F2E62B-DC35-20EC-6BFE-013687BF3AEA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811515: Received DISCONNECT from auto-F5F2E62B-DC35-20EC-6BFE-013687BF3AEA
+1778811515: Client auto-F5F2E62B-DC35-20EC-6BFE-013687BF3AEA disconnected.
+1778811516: Received PINGREQ from smartpf-backend
+1778811516: Sending PINGRESP to smartpf-backend
+1778811525: New connection from ::1:51604 on port 1883.
+1778811525: New client connected from ::1:51604 as auto-18A736E9-6753-2E2D-0FC7-54798766BBD7 (p2, c1, k60).
+1778811525: No will message specified.
+1778811525: Sending CONNACK to auto-18A736E9-6753-2E2D-0FC7-54798766BBD7 (0, 0)
+1778811525: Received PUBLISH from auto-18A736E9-6753-2E2D-0FC7-54798766BBD7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811525: Received DISCONNECT from auto-18A736E9-6753-2E2D-0FC7-54798766BBD7
+1778811525: Client auto-18A736E9-6753-2E2D-0FC7-54798766BBD7 disconnected.
+1778811535: New connection from ::1:46744 on port 1883.
+1778811535: New client connected from ::1:46744 as auto-CAAA81EE-010D-426B-555D-E6AE61CF3757 (p2, c1, k60).
+1778811535: No will message specified.
+1778811535: Sending CONNACK to auto-CAAA81EE-010D-426B-555D-E6AE61CF3757 (0, 0)
+1778811535: Received PUBLISH from auto-CAAA81EE-010D-426B-555D-E6AE61CF3757 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811535: Received DISCONNECT from auto-CAAA81EE-010D-426B-555D-E6AE61CF3757
+1778811535: Client auto-CAAA81EE-010D-426B-555D-E6AE61CF3757 disconnected.
+1778811545: New connection from ::1:44572 on port 1883.
+1778811545: New client connected from ::1:44572 as auto-EC923BDD-8F83-53AD-2FF4-FDE61C39C446 (p2, c1, k60).
+1778811545: No will message specified.
+1778811545: Sending CONNACK to auto-EC923BDD-8F83-53AD-2FF4-FDE61C39C446 (0, 0)
+1778811545: Received PUBLISH from auto-EC923BDD-8F83-53AD-2FF4-FDE61C39C446 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811545: Received DISCONNECT from auto-EC923BDD-8F83-53AD-2FF4-FDE61C39C446
+1778811545: Client auto-EC923BDD-8F83-53AD-2FF4-FDE61C39C446 disconnected.
+1778811555: New connection from ::1:49466 on port 1883.
+1778811555: New client connected from ::1:49466 as auto-A446446B-6201-22DF-300F-B46E16689B45 (p2, c1, k60).
+1778811555: No will message specified.
+1778811555: Sending CONNACK to auto-A446446B-6201-22DF-300F-B46E16689B45 (0, 0)
+1778811555: Received PUBLISH from auto-A446446B-6201-22DF-300F-B46E16689B45 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811555: Received DISCONNECT from auto-A446446B-6201-22DF-300F-B46E16689B45
+1778811555: Client auto-A446446B-6201-22DF-300F-B46E16689B45 disconnected.
+1778811565: New connection from ::1:39012 on port 1883.
+1778811565: New client connected from ::1:39012 as auto-BCDA2994-3204-81F7-EAC7-29AB7C9CC7E1 (p2, c1, k60).
+1778811565: No will message specified.
+1778811565: Sending CONNACK to auto-BCDA2994-3204-81F7-EAC7-29AB7C9CC7E1 (0, 0)
+1778811565: Received PUBLISH from auto-BCDA2994-3204-81F7-EAC7-29AB7C9CC7E1 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811565: Received DISCONNECT from auto-BCDA2994-3204-81F7-EAC7-29AB7C9CC7E1
+1778811565: Client auto-BCDA2994-3204-81F7-EAC7-29AB7C9CC7E1 disconnected.
+1778811575: New connection from ::1:43358 on port 1883.
+1778811575: New client connected from ::1:43358 as auto-F7D930D9-045E-653A-6B4F-D3EA86650C47 (p2, c1, k60).
+1778811575: No will message specified.
+1778811575: Sending CONNACK to auto-F7D930D9-045E-653A-6B4F-D3EA86650C47 (0, 0)
+1778811575: Received PUBLISH from auto-F7D930D9-045E-653A-6B4F-D3EA86650C47 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811575: Received DISCONNECT from auto-F7D930D9-045E-653A-6B4F-D3EA86650C47
+1778811575: Client auto-F7D930D9-045E-653A-6B4F-D3EA86650C47 disconnected.
+1778811576: Received PINGREQ from smartpf-backend
+1778811576: Sending PINGRESP to smartpf-backend
+1778811585: New connection from ::1:45966 on port 1883.
+1778811585: New client connected from ::1:45966 as auto-A5C96F52-587C-366A-ED09-F1FF5195D9DB (p2, c1, k60).
+1778811585: No will message specified.
+1778811585: Sending CONNACK to auto-A5C96F52-587C-366A-ED09-F1FF5195D9DB (0, 0)
+1778811585: Received PUBLISH from auto-A5C96F52-587C-366A-ED09-F1FF5195D9DB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811585: Received DISCONNECT from auto-A5C96F52-587C-366A-ED09-F1FF5195D9DB
+1778811585: Client auto-A5C96F52-587C-366A-ED09-F1FF5195D9DB disconnected.
+1778811595: New connection from ::1:49212 on port 1883.
+1778811595: New client connected from ::1:49212 as auto-763B53D4-CC46-608A-26C9-7165543134CA (p2, c1, k60).
+1778811595: No will message specified.
+1778811595: Sending CONNACK to auto-763B53D4-CC46-608A-26C9-7165543134CA (0, 0)
+1778811595: Received PUBLISH from auto-763B53D4-CC46-608A-26C9-7165543134CA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811595: Received DISCONNECT from auto-763B53D4-CC46-608A-26C9-7165543134CA
+1778811595: Client auto-763B53D4-CC46-608A-26C9-7165543134CA disconnected.
+1778811605: New connection from ::1:50718 on port 1883.
+1778811605: New client connected from ::1:50718 as auto-C0BFBE91-2CD7-0A66-3B4C-5B35D88951FE (p2, c1, k60).
+1778811605: No will message specified.
+1778811605: Sending CONNACK to auto-C0BFBE91-2CD7-0A66-3B4C-5B35D88951FE (0, 0)
+1778811605: Received PUBLISH from auto-C0BFBE91-2CD7-0A66-3B4C-5B35D88951FE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811605: Received DISCONNECT from auto-C0BFBE91-2CD7-0A66-3B4C-5B35D88951FE
+1778811605: Client auto-C0BFBE91-2CD7-0A66-3B4C-5B35D88951FE disconnected.
+1778811615: New connection from ::1:39146 on port 1883.
+1778811615: New client connected from ::1:39146 as auto-322DB8EB-3293-101B-3DE4-410FB8EF3582 (p2, c1, k60).
+1778811615: No will message specified.
+1778811615: Sending CONNACK to auto-322DB8EB-3293-101B-3DE4-410FB8EF3582 (0, 0)
+1778811615: Received PUBLISH from auto-322DB8EB-3293-101B-3DE4-410FB8EF3582 (d0, q0, r0, m0, 'smartpf/device/1/data', ... (29 bytes))
+1778811615: Sending PUBLISH to smartpf-backend (d0, q0, r0, m0, 'smartpf/device/1/data', ... (29 bytes))
+1778811615: Received DISCONNECT from auto-322DB8EB-3293-101B-3DE4-410FB8EF3582
+1778811615: Client auto-322DB8EB-3293-101B-3DE4-410FB8EF3582 disconnected.
+1778811615: New connection from ::1:39162 on port 1883.
+1778811615: New client connected from ::1:39162 as auto-78BE8CE0-CD13-F427-F9C7-9C8E10FAA854 (p2, c1, k60).
+1778811615: No will message specified.
+1778811615: Sending CONNACK to auto-78BE8CE0-CD13-F427-F9C7-9C8E10FAA854 (0, 0)
+1778811615: Received PUBLISH from auto-78BE8CE0-CD13-F427-F9C7-9C8E10FAA854 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811615: Received DISCONNECT from auto-78BE8CE0-CD13-F427-F9C7-9C8E10FAA854
+1778811615: Client auto-78BE8CE0-CD13-F427-F9C7-9C8E10FAA854 disconnected.
+1778811625: New connection from ::1:44046 on port 1883.
+1778811625: New client connected from ::1:44046 as auto-F2426072-9EFE-A952-2F30-12BE9A89DB5A (p2, c1, k60).
+1778811625: No will message specified.
+1778811625: Sending CONNACK to auto-F2426072-9EFE-A952-2F30-12BE9A89DB5A (0, 0)
+1778811625: Received PUBLISH from auto-F2426072-9EFE-A952-2F30-12BE9A89DB5A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811625: Received DISCONNECT from auto-F2426072-9EFE-A952-2F30-12BE9A89DB5A
+1778811625: Client auto-F2426072-9EFE-A952-2F30-12BE9A89DB5A disconnected.
+1778811635: New connection from ::1:38208 on port 1883.
+1778811635: New client connected from ::1:38208 as auto-826B115E-CE00-564C-82E6-80134D2367C3 (p2, c1, k60).
+1778811635: No will message specified.
+1778811635: Sending CONNACK to auto-826B115E-CE00-564C-82E6-80134D2367C3 (0, 0)
+1778811635: Received PUBLISH from auto-826B115E-CE00-564C-82E6-80134D2367C3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811635: Received DISCONNECT from auto-826B115E-CE00-564C-82E6-80134D2367C3
+1778811635: Client auto-826B115E-CE00-564C-82E6-80134D2367C3 disconnected.
+1778811636: Received PINGREQ from smartpf-backend
+1778811636: Sending PINGRESP to smartpf-backend
+1778811645: New connection from ::1:51654 on port 1883.
+1778811645: New client connected from ::1:51654 as auto-F16488E4-0320-E522-1299-EFDAC77BFF08 (p2, c1, k60).
+1778811645: No will message specified.
+1778811645: Sending CONNACK to auto-F16488E4-0320-E522-1299-EFDAC77BFF08 (0, 0)
+1778811645: Received PUBLISH from auto-F16488E4-0320-E522-1299-EFDAC77BFF08 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811645: Received DISCONNECT from auto-F16488E4-0320-E522-1299-EFDAC77BFF08
+1778811645: Client auto-F16488E4-0320-E522-1299-EFDAC77BFF08 disconnected.
+1778811655: New connection from ::1:57416 on port 1883.
+1778811655: New client connected from ::1:57416 as auto-BCE822CA-3857-6753-B299-79586046554B (p2, c1, k60).
+1778811655: No will message specified.
+1778811655: Sending CONNACK to auto-BCE822CA-3857-6753-B299-79586046554B (0, 0)
+1778811655: Received PUBLISH from auto-BCE822CA-3857-6753-B299-79586046554B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811655: Received DISCONNECT from auto-BCE822CA-3857-6753-B299-79586046554B
+1778811655: Client auto-BCE822CA-3857-6753-B299-79586046554B disconnected.
+1778811665: New connection from ::1:47866 on port 1883.
+1778811665: New client connected from ::1:47866 as auto-092D15E5-96A2-4C38-E66C-2471BFF7E575 (p2, c1, k60).
+1778811665: No will message specified.
+1778811665: Sending CONNACK to auto-092D15E5-96A2-4C38-E66C-2471BFF7E575 (0, 0)
+1778811665: Received PUBLISH from auto-092D15E5-96A2-4C38-E66C-2471BFF7E575 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811665: Received DISCONNECT from auto-092D15E5-96A2-4C38-E66C-2471BFF7E575
+1778811665: Client auto-092D15E5-96A2-4C38-E66C-2471BFF7E575 disconnected.
+1778811676: New connection from ::1:37944 on port 1883.
+1778811676: New client connected from ::1:37944 as auto-53CD4A6A-0577-CA8C-28ED-81CEF5E60FEA (p2, c1, k60).
+1778811676: No will message specified.
+1778811676: Sending CONNACK to auto-53CD4A6A-0577-CA8C-28ED-81CEF5E60FEA (0, 0)
+1778811676: Received PUBLISH from auto-53CD4A6A-0577-CA8C-28ED-81CEF5E60FEA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811676: Received DISCONNECT from auto-53CD4A6A-0577-CA8C-28ED-81CEF5E60FEA
+1778811676: Client auto-53CD4A6A-0577-CA8C-28ED-81CEF5E60FEA disconnected.
+1778811686: New connection from ::1:36294 on port 1883.
+1778811686: New client connected from ::1:36294 as auto-D114DD8C-2310-6752-90A4-072298DEA58C (p2, c1, k60).
+1778811686: No will message specified.
+1778811686: Sending CONNACK to auto-D114DD8C-2310-6752-90A4-072298DEA58C (0, 0)
+1778811686: Received PUBLISH from auto-D114DD8C-2310-6752-90A4-072298DEA58C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811686: Received DISCONNECT from auto-D114DD8C-2310-6752-90A4-072298DEA58C
+1778811686: Client auto-D114DD8C-2310-6752-90A4-072298DEA58C disconnected.
+1778811696: Received PINGREQ from smartpf-backend
+1778811696: Sending PINGRESP to smartpf-backend
+1778811696: New connection from ::1:37260 on port 1883.
+1778811696: New client connected from ::1:37260 as auto-D916B4AD-207B-92E3-833C-342162501858 (p2, c1, k60).
+1778811696: No will message specified.
+1778811696: Sending CONNACK to auto-D916B4AD-207B-92E3-833C-342162501858 (0, 0)
+1778811696: Received PUBLISH from auto-D916B4AD-207B-92E3-833C-342162501858 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811696: Received DISCONNECT from auto-D916B4AD-207B-92E3-833C-342162501858
+1778811696: Client auto-D916B4AD-207B-92E3-833C-342162501858 disconnected.
+1778811706: New connection from ::1:56388 on port 1883.
+1778811706: New client connected from ::1:56388 as auto-283C0737-BBA4-0A10-8517-6702DC66D6B4 (p2, c1, k60).
+1778811706: No will message specified.
+1778811706: Sending CONNACK to auto-283C0737-BBA4-0A10-8517-6702DC66D6B4 (0, 0)
+1778811706: Received PUBLISH from auto-283C0737-BBA4-0A10-8517-6702DC66D6B4 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811706: Received DISCONNECT from auto-283C0737-BBA4-0A10-8517-6702DC66D6B4
+1778811706: Client auto-283C0737-BBA4-0A10-8517-6702DC66D6B4 disconnected.
+1778811716: New connection from ::1:40548 on port 1883.
+1778811716: New client connected from ::1:40548 as auto-8C09C67B-43AF-17EC-ABF8-46C4A2C39BFB (p2, c1, k60).
+1778811716: No will message specified.
+1778811716: Sending CONNACK to auto-8C09C67B-43AF-17EC-ABF8-46C4A2C39BFB (0, 0)
+1778811716: Received PUBLISH from auto-8C09C67B-43AF-17EC-ABF8-46C4A2C39BFB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811716: Received DISCONNECT from auto-8C09C67B-43AF-17EC-ABF8-46C4A2C39BFB
+1778811716: Client auto-8C09C67B-43AF-17EC-ABF8-46C4A2C39BFB disconnected.
+1778811726: New connection from ::1:45300 on port 1883.
+1778811726: New client connected from ::1:45300 as auto-4656EEC0-5577-E271-0B65-7DBE88C5567F (p2, c1, k60).
+1778811726: No will message specified.
+1778811726: Sending CONNACK to auto-4656EEC0-5577-E271-0B65-7DBE88C5567F (0, 0)
+1778811726: Received PUBLISH from auto-4656EEC0-5577-E271-0B65-7DBE88C5567F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811726: Received DISCONNECT from auto-4656EEC0-5577-E271-0B65-7DBE88C5567F
+1778811726: Client auto-4656EEC0-5577-E271-0B65-7DBE88C5567F disconnected.
+1778811736: New connection from ::1:54974 on port 1883.
+1778811736: New client connected from ::1:54974 as auto-6A17FB76-6D5A-2D60-3560-5F0D80C164E6 (p2, c1, k60).
+1778811736: No will message specified.
+1778811736: Sending CONNACK to auto-6A17FB76-6D5A-2D60-3560-5F0D80C164E6 (0, 0)
+1778811736: Received PUBLISH from auto-6A17FB76-6D5A-2D60-3560-5F0D80C164E6 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811736: Received DISCONNECT from auto-6A17FB76-6D5A-2D60-3560-5F0D80C164E6
+1778811736: Client auto-6A17FB76-6D5A-2D60-3560-5F0D80C164E6 disconnected.
+1778811746: New connection from ::1:51250 on port 1883.
+1778811746: New client connected from ::1:51250 as auto-24611D8C-0A07-C1A5-FE37-E554083546E0 (p2, c1, k60).
+1778811746: No will message specified.
+1778811746: Sending CONNACK to auto-24611D8C-0A07-C1A5-FE37-E554083546E0 (0, 0)
+1778811746: Received PUBLISH from auto-24611D8C-0A07-C1A5-FE37-E554083546E0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811746: Received DISCONNECT from auto-24611D8C-0A07-C1A5-FE37-E554083546E0
+1778811746: Client auto-24611D8C-0A07-C1A5-FE37-E554083546E0 disconnected.
+1778811756: Received PINGREQ from smartpf-backend
+1778811756: Sending PINGRESP to smartpf-backend
+1778811756: New connection from ::1:46396 on port 1883.
+1778811756: New client connected from ::1:46396 as auto-DE004045-BA37-2B97-46C0-C52117ECCF07 (p2, c1, k60).
+1778811756: No will message specified.
+1778811756: Sending CONNACK to auto-DE004045-BA37-2B97-46C0-C52117ECCF07 (0, 0)
+1778811756: Received PUBLISH from auto-DE004045-BA37-2B97-46C0-C52117ECCF07 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811756: Received DISCONNECT from auto-DE004045-BA37-2B97-46C0-C52117ECCF07
+1778811756: Client auto-DE004045-BA37-2B97-46C0-C52117ECCF07 disconnected.
+1778811766: New connection from ::1:60098 on port 1883.
+1778811766: New client connected from ::1:60098 as auto-6E24E58F-DD09-6F46-CC78-2116D0C1EA66 (p2, c1, k60).
+1778811766: No will message specified.
+1778811766: Sending CONNACK to auto-6E24E58F-DD09-6F46-CC78-2116D0C1EA66 (0, 0)
+1778811766: Received PUBLISH from auto-6E24E58F-DD09-6F46-CC78-2116D0C1EA66 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811766: Received DISCONNECT from auto-6E24E58F-DD09-6F46-CC78-2116D0C1EA66
+1778811766: Client auto-6E24E58F-DD09-6F46-CC78-2116D0C1EA66 disconnected.
+1778811776: New connection from ::1:38964 on port 1883.
+1778811776: New client connected from ::1:38964 as auto-5EEAC15B-6E22-3AC3-CE2B-C66ECADF70F6 (p2, c1, k60).
+1778811776: No will message specified.
+1778811776: Sending CONNACK to auto-5EEAC15B-6E22-3AC3-CE2B-C66ECADF70F6 (0, 0)
+1778811776: Received PUBLISH from auto-5EEAC15B-6E22-3AC3-CE2B-C66ECADF70F6 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811776: Received DISCONNECT from auto-5EEAC15B-6E22-3AC3-CE2B-C66ECADF70F6
+1778811776: Client auto-5EEAC15B-6E22-3AC3-CE2B-C66ECADF70F6 disconnected.
+1778811786: New connection from ::1:52412 on port 1883.
+1778811786: New client connected from ::1:52412 as auto-D8DF9A29-CFCB-E3E6-4C74-93B3B78658FA (p2, c1, k60).
+1778811786: No will message specified.
+1778811786: Sending CONNACK to auto-D8DF9A29-CFCB-E3E6-4C74-93B3B78658FA (0, 0)
+1778811786: Received PUBLISH from auto-D8DF9A29-CFCB-E3E6-4C74-93B3B78658FA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811786: Received DISCONNECT from auto-D8DF9A29-CFCB-E3E6-4C74-93B3B78658FA
+1778811786: Client auto-D8DF9A29-CFCB-E3E6-4C74-93B3B78658FA disconnected.
+1778811796: New connection from ::1:42312 on port 1883.
+1778811796: New client connected from ::1:42312 as auto-63F5AF6F-EB26-362D-EC99-EA8471A1921C (p2, c1, k60).
+1778811796: No will message specified.
+1778811796: Sending CONNACK to auto-63F5AF6F-EB26-362D-EC99-EA8471A1921C (0, 0)
+1778811796: Received PUBLISH from auto-63F5AF6F-EB26-362D-EC99-EA8471A1921C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811796: Received DISCONNECT from auto-63F5AF6F-EB26-362D-EC99-EA8471A1921C
+1778811796: Client auto-63F5AF6F-EB26-362D-EC99-EA8471A1921C disconnected.
+1778811806: New connection from ::1:58706 on port 1883.
+1778811806: New client connected from ::1:58706 as auto-2EC73C45-2ADF-3183-A97C-9B25ED7CBB78 (p2, c1, k60).
+1778811806: No will message specified.
+1778811806: Sending CONNACK to auto-2EC73C45-2ADF-3183-A97C-9B25ED7CBB78 (0, 0)
+1778811806: Received PUBLISH from auto-2EC73C45-2ADF-3183-A97C-9B25ED7CBB78 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811806: Received DISCONNECT from auto-2EC73C45-2ADF-3183-A97C-9B25ED7CBB78
+1778811806: Client auto-2EC73C45-2ADF-3183-A97C-9B25ED7CBB78 disconnected.
+1778811815: Received PINGREQ from smartpf-backend
+1778811815: Sending PINGRESP to smartpf-backend
+1778811816: New connection from ::1:46040 on port 1883.
+1778811816: New client connected from ::1:46040 as auto-1CCB41DB-53F8-D6B6-8913-674E4D7A701D (p2, c1, k60).
+1778811816: No will message specified.
+1778811816: Sending CONNACK to auto-1CCB41DB-53F8-D6B6-8913-674E4D7A701D (0, 0)
+1778811816: Received PUBLISH from auto-1CCB41DB-53F8-D6B6-8913-674E4D7A701D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811816: Received DISCONNECT from auto-1CCB41DB-53F8-D6B6-8913-674E4D7A701D
+1778811816: Client auto-1CCB41DB-53F8-D6B6-8913-674E4D7A701D disconnected.
+1778811826: New connection from ::1:44262 on port 1883.
+1778811826: New client connected from ::1:44262 as auto-C7FB7D88-4A6D-30A6-DD41-245983CC7E11 (p2, c1, k60).
+1778811826: No will message specified.
+1778811826: Sending CONNACK to auto-C7FB7D88-4A6D-30A6-DD41-245983CC7E11 (0, 0)
+1778811826: Received PUBLISH from auto-C7FB7D88-4A6D-30A6-DD41-245983CC7E11 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811826: Received DISCONNECT from auto-C7FB7D88-4A6D-30A6-DD41-245983CC7E11
+1778811826: Client auto-C7FB7D88-4A6D-30A6-DD41-245983CC7E11 disconnected.
+1778811836: New connection from ::1:60500 on port 1883.
+1778811836: New client connected from ::1:60500 as auto-0063717F-FD4B-7EFB-4896-4415F3360B0D (p2, c1, k60).
+1778811836: No will message specified.
+1778811836: Sending CONNACK to auto-0063717F-FD4B-7EFB-4896-4415F3360B0D (0, 0)
+1778811836: Received PUBLISH from auto-0063717F-FD4B-7EFB-4896-4415F3360B0D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811836: Received DISCONNECT from auto-0063717F-FD4B-7EFB-4896-4415F3360B0D
+1778811836: Client auto-0063717F-FD4B-7EFB-4896-4415F3360B0D disconnected.
+1778811846: New connection from ::1:58468 on port 1883.
+1778811846: New client connected from ::1:58468 as auto-461575A3-17CC-B680-8CCE-0EB009D0802F (p2, c1, k60).
+1778811846: No will message specified.
+1778811846: Sending CONNACK to auto-461575A3-17CC-B680-8CCE-0EB009D0802F (0, 0)
+1778811846: Received PUBLISH from auto-461575A3-17CC-B680-8CCE-0EB009D0802F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811846: Received DISCONNECT from auto-461575A3-17CC-B680-8CCE-0EB009D0802F
+1778811846: Client auto-461575A3-17CC-B680-8CCE-0EB009D0802F disconnected.
+1778811853: New connection from ::1:39114 on port 1883.
+1778811853: New client connected from ::1:39114 as auto-665EF0D7-E437-8C4F-1F16-506752FBB5B9 (p2, c1, k60).
+1778811853: No will message specified.
+1778811853: Sending CONNACK to auto-665EF0D7-E437-8C4F-1F16-506752FBB5B9 (0, 0)
+1778811853: Received PUBLISH from auto-665EF0D7-E437-8C4F-1F16-506752FBB5B9 (d0, q0, r0, m0, 'smartpf/device/1/data', ... (43 bytes))
+1778811853: Sending PUBLISH to smartpf-backend (d0, q0, r0, m0, 'smartpf/device/1/data', ... (43 bytes))
+1778811853: Received DISCONNECT from auto-665EF0D7-E437-8C4F-1F16-506752FBB5B9
+1778811853: Client auto-665EF0D7-E437-8C4F-1F16-506752FBB5B9 disconnected.
+1778811857: New connection from ::1:39122 on port 1883.
+1778811857: New client connected from ::1:39122 as auto-5BAB77AA-469D-9B2D-E915-7686FA30261F (p2, c1, k60).
+1778811857: No will message specified.
+1778811857: Sending CONNACK to auto-5BAB77AA-469D-9B2D-E915-7686FA30261F (0, 0)
+1778811857: Received PUBLISH from auto-5BAB77AA-469D-9B2D-E915-7686FA30261F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811857: Received DISCONNECT from auto-5BAB77AA-469D-9B2D-E915-7686FA30261F
+1778811857: Client auto-5BAB77AA-469D-9B2D-E915-7686FA30261F disconnected.
+1778811866: New connection from ::1:50354 on port 1883.
+1778811866: New client connected from ::1:50354 as auto-6B1A1A25-5ED7-2625-A607-BCBBB969E82E (p2, c1, k60).
+1778811866: No will message specified.
+1778811866: Sending CONNACK to auto-6B1A1A25-5ED7-2625-A607-BCBBB969E82E (0, 0)
+1778811866: Received PUBLISH from auto-6B1A1A25-5ED7-2625-A607-BCBBB969E82E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811866: Received DISCONNECT from auto-6B1A1A25-5ED7-2625-A607-BCBBB969E82E
+1778811866: Client auto-6B1A1A25-5ED7-2625-A607-BCBBB969E82E disconnected.
+1778811876: Received PINGREQ from smartpf-backend
+1778811876: Sending PINGRESP to smartpf-backend
+1778811877: New connection from ::1:51780 on port 1883.
+1778811877: New client connected from ::1:51780 as auto-472414D7-95F7-541F-6B5D-E7FD5D23A61F (p2, c1, k60).
+1778811877: No will message specified.
+1778811877: Sending CONNACK to auto-472414D7-95F7-541F-6B5D-E7FD5D23A61F (0, 0)
+1778811877: Received PUBLISH from auto-472414D7-95F7-541F-6B5D-E7FD5D23A61F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811877: Received DISCONNECT from auto-472414D7-95F7-541F-6B5D-E7FD5D23A61F
+1778811877: Client auto-472414D7-95F7-541F-6B5D-E7FD5D23A61F disconnected.
+1778811886: New connection from ::1:43670 on port 1883.
+1778811886: New client connected from ::1:43670 as auto-0FA4A869-BD0E-B705-F992-CA0D3C52B622 (p2, c1, k60).
+1778811886: No will message specified.
+1778811886: Sending CONNACK to auto-0FA4A869-BD0E-B705-F992-CA0D3C52B622 (0, 0)
+1778811886: Received PUBLISH from auto-0FA4A869-BD0E-B705-F992-CA0D3C52B622 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811886: Received DISCONNECT from auto-0FA4A869-BD0E-B705-F992-CA0D3C52B622
+1778811886: Client auto-0FA4A869-BD0E-B705-F992-CA0D3C52B622 disconnected.
+1778811896: New connection from ::1:43620 on port 1883.
+1778811896: New client connected from ::1:43620 as auto-C6467E5C-E3F6-E11E-8771-E5A9A438252A (p2, c1, k60).
+1778811896: No will message specified.
+1778811896: Sending CONNACK to auto-C6467E5C-E3F6-E11E-8771-E5A9A438252A (0, 0)
+1778811896: Received PUBLISH from auto-C6467E5C-E3F6-E11E-8771-E5A9A438252A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811896: Received DISCONNECT from auto-C6467E5C-E3F6-E11E-8771-E5A9A438252A
+1778811896: Client auto-C6467E5C-E3F6-E11E-8771-E5A9A438252A disconnected.
+1778811906: New connection from ::1:60588 on port 1883.
+1778811906: New client connected from ::1:60588 as auto-B7BDEF7F-DC69-A370-A683-099D0A492B5E (p2, c1, k60).
+1778811906: No will message specified.
+1778811906: Sending CONNACK to auto-B7BDEF7F-DC69-A370-A683-099D0A492B5E (0, 0)
+1778811906: Received PUBLISH from auto-B7BDEF7F-DC69-A370-A683-099D0A492B5E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811906: Received DISCONNECT from auto-B7BDEF7F-DC69-A370-A683-099D0A492B5E
+1778811906: Client auto-B7BDEF7F-DC69-A370-A683-099D0A492B5E disconnected.
+1778811916: New connection from ::1:34988 on port 1883.
+1778811916: New client connected from ::1:34988 as auto-AF4207FD-D4E5-A54D-5365-B5B6ACDB5B7E (p2, c1, k60).
+1778811916: No will message specified.
+1778811916: Sending CONNACK to auto-AF4207FD-D4E5-A54D-5365-B5B6ACDB5B7E (0, 0)
+1778811916: Received PUBLISH from auto-AF4207FD-D4E5-A54D-5365-B5B6ACDB5B7E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811916: Received DISCONNECT from auto-AF4207FD-D4E5-A54D-5365-B5B6ACDB5B7E
+1778811916: Client auto-AF4207FD-D4E5-A54D-5365-B5B6ACDB5B7E disconnected.
+1778811926: New connection from ::1:35086 on port 1883.
+1778811926: New client connected from ::1:35086 as auto-4BA5E045-B649-BC27-43B0-0E08537BCBCD (p2, c1, k60).
+1778811926: No will message specified.
+1778811926: Sending CONNACK to auto-4BA5E045-B649-BC27-43B0-0E08537BCBCD (0, 0)
+1778811926: Received PUBLISH from auto-4BA5E045-B649-BC27-43B0-0E08537BCBCD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811926: Received DISCONNECT from auto-4BA5E045-B649-BC27-43B0-0E08537BCBCD
+1778811926: Client auto-4BA5E045-B649-BC27-43B0-0E08537BCBCD disconnected.
+1778811936: Received PINGREQ from smartpf-backend
+1778811936: Sending PINGRESP to smartpf-backend
+1778811936: New connection from ::1:51168 on port 1883.
+1778811936: New client connected from ::1:51168 as auto-CB41B8A1-1AC2-2D10-44A0-A808BB561899 (p2, c1, k60).
+1778811936: No will message specified.
+1778811936: Sending CONNACK to auto-CB41B8A1-1AC2-2D10-44A0-A808BB561899 (0, 0)
+1778811936: Received PUBLISH from auto-CB41B8A1-1AC2-2D10-44A0-A808BB561899 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811936: Received DISCONNECT from auto-CB41B8A1-1AC2-2D10-44A0-A808BB561899
+1778811936: Client auto-CB41B8A1-1AC2-2D10-44A0-A808BB561899 disconnected.
+1778811946: New connection from ::1:41134 on port 1883.
+1778811946: New client connected from ::1:41134 as auto-41892FBC-538C-7D83-33DF-7A99D049E95E (p2, c1, k60).
+1778811946: No will message specified.
+1778811946: Sending CONNACK to auto-41892FBC-538C-7D83-33DF-7A99D049E95E (0, 0)
+1778811946: Received PUBLISH from auto-41892FBC-538C-7D83-33DF-7A99D049E95E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811946: Received DISCONNECT from auto-41892FBC-538C-7D83-33DF-7A99D049E95E
+1778811946: Client auto-41892FBC-538C-7D83-33DF-7A99D049E95E disconnected.
+1778811956: New connection from ::1:34126 on port 1883.
+1778811956: New client connected from ::1:34126 as auto-5F86DFAD-6837-C8C9-FAD4-1A3C12D85D89 (p2, c1, k60).
+1778811956: No will message specified.
+1778811956: Sending CONNACK to auto-5F86DFAD-6837-C8C9-FAD4-1A3C12D85D89 (0, 0)
+1778811956: Received PUBLISH from auto-5F86DFAD-6837-C8C9-FAD4-1A3C12D85D89 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811956: Received DISCONNECT from auto-5F86DFAD-6837-C8C9-FAD4-1A3C12D85D89
+1778811956: Client auto-5F86DFAD-6837-C8C9-FAD4-1A3C12D85D89 disconnected.
+1778811966: New connection from ::1:59486 on port 1883.
+1778811966: New client connected from ::1:59486 as auto-09887085-62E9-4935-B658-26B399BCE687 (p2, c1, k60).
+1778811966: No will message specified.
+1778811966: Sending CONNACK to auto-09887085-62E9-4935-B658-26B399BCE687 (0, 0)
+1778811966: Received PUBLISH from auto-09887085-62E9-4935-B658-26B399BCE687 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811966: Received DISCONNECT from auto-09887085-62E9-4935-B658-26B399BCE687
+1778811966: Client auto-09887085-62E9-4935-B658-26B399BCE687 disconnected.
+1778811977: New connection from ::1:45028 on port 1883.
+1778811977: New client connected from ::1:45028 as auto-9D153CC8-4502-D620-30B3-0D6F7D93611B (p2, c1, k60).
+1778811977: No will message specified.
+1778811977: Sending CONNACK to auto-9D153CC8-4502-D620-30B3-0D6F7D93611B (0, 0)
+1778811977: Received PUBLISH from auto-9D153CC8-4502-D620-30B3-0D6F7D93611B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811977: Received DISCONNECT from auto-9D153CC8-4502-D620-30B3-0D6F7D93611B
+1778811977: Client auto-9D153CC8-4502-D620-30B3-0D6F7D93611B disconnected.
+1778811987: New connection from ::1:40616 on port 1883.
+1778811987: New client connected from ::1:40616 as auto-16D078F0-4BDB-F3C7-3A2C-1D4D371B3E0A (p2, c1, k60).
+1778811987: No will message specified.
+1778811987: Sending CONNACK to auto-16D078F0-4BDB-F3C7-3A2C-1D4D371B3E0A (0, 0)
+1778811987: Received PUBLISH from auto-16D078F0-4BDB-F3C7-3A2C-1D4D371B3E0A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811987: Received DISCONNECT from auto-16D078F0-4BDB-F3C7-3A2C-1D4D371B3E0A
+1778811987: Client auto-16D078F0-4BDB-F3C7-3A2C-1D4D371B3E0A disconnected.
+1778811995: Received PINGREQ from smartpf-backend
+1778811995: Sending PINGRESP to smartpf-backend
+1778811997: New connection from ::1:34254 on port 1883.
+1778811997: New client connected from ::1:34254 as auto-677AD424-7AE6-D864-23D9-3E6531100788 (p2, c1, k60).
+1778811997: No will message specified.
+1778811997: Sending CONNACK to auto-677AD424-7AE6-D864-23D9-3E6531100788 (0, 0)
+1778811997: Received PUBLISH from auto-677AD424-7AE6-D864-23D9-3E6531100788 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778811997: Received DISCONNECT from auto-677AD424-7AE6-D864-23D9-3E6531100788
+1778811997: Client auto-677AD424-7AE6-D864-23D9-3E6531100788 disconnected.
+1778812007: New connection from ::1:36958 on port 1883.
+1778812007: New client connected from ::1:36958 as auto-E6324930-C257-85C4-F848-06BC58F1AF42 (p2, c1, k60).
+1778812007: No will message specified.
+1778812007: Sending CONNACK to auto-E6324930-C257-85C4-F848-06BC58F1AF42 (0, 0)
+1778812007: Received PUBLISH from auto-E6324930-C257-85C4-F848-06BC58F1AF42 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812007: Received DISCONNECT from auto-E6324930-C257-85C4-F848-06BC58F1AF42
+1778812007: Client auto-E6324930-C257-85C4-F848-06BC58F1AF42 disconnected.
+1778812017: New connection from ::1:58130 on port 1883.
+1778812017: New client connected from ::1:58130 as auto-6E6584B1-EC30-7C71-0C3F-1BBE28D6F1BD (p2, c1, k60).
+1778812017: No will message specified.
+1778812017: Sending CONNACK to auto-6E6584B1-EC30-7C71-0C3F-1BBE28D6F1BD (0, 0)
+1778812017: Received PUBLISH from auto-6E6584B1-EC30-7C71-0C3F-1BBE28D6F1BD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812017: Received DISCONNECT from auto-6E6584B1-EC30-7C71-0C3F-1BBE28D6F1BD
+1778812017: Client auto-6E6584B1-EC30-7C71-0C3F-1BBE28D6F1BD disconnected.
+1778812027: New connection from ::1:40098 on port 1883.
+1778812027: New client connected from ::1:40098 as auto-26EB6A85-23F9-BA21-F5C7-8B3F11054800 (p2, c1, k60).
+1778812027: No will message specified.
+1778812027: Sending CONNACK to auto-26EB6A85-23F9-BA21-F5C7-8B3F11054800 (0, 0)
+1778812027: Received PUBLISH from auto-26EB6A85-23F9-BA21-F5C7-8B3F11054800 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812027: Received DISCONNECT from auto-26EB6A85-23F9-BA21-F5C7-8B3F11054800
+1778812027: Client auto-26EB6A85-23F9-BA21-F5C7-8B3F11054800 disconnected.
+1778812037: New connection from ::1:43738 on port 1883.
+1778812037: New client connected from ::1:43738 as auto-1E8912B0-ED4D-DA7E-E948-72909048CE1E (p2, c1, k60).
+1778812037: No will message specified.
+1778812037: Sending CONNACK to auto-1E8912B0-ED4D-DA7E-E948-72909048CE1E (0, 0)
+1778812037: Received PUBLISH from auto-1E8912B0-ED4D-DA7E-E948-72909048CE1E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812037: Received DISCONNECT from auto-1E8912B0-ED4D-DA7E-E948-72909048CE1E
+1778812037: Client auto-1E8912B0-ED4D-DA7E-E948-72909048CE1E disconnected.
+1778812047: New connection from ::1:36886 on port 1883.
+1778812047: New client connected from ::1:36886 as auto-D20E7DD7-AB64-64A2-FA82-53C99D2D0AAD (p2, c1, k60).
+1778812047: No will message specified.
+1778812047: Sending CONNACK to auto-D20E7DD7-AB64-64A2-FA82-53C99D2D0AAD (0, 0)
+1778812047: Received PUBLISH from auto-D20E7DD7-AB64-64A2-FA82-53C99D2D0AAD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812047: Received DISCONNECT from auto-D20E7DD7-AB64-64A2-FA82-53C99D2D0AAD
+1778812047: Client auto-D20E7DD7-AB64-64A2-FA82-53C99D2D0AAD disconnected.
+1778812051: New connection from ::1:36894 on port 1883.
+1778812051: New client connected from ::1:36894 as auto-672AA244-1C75-CE59-3DB1-D84D76D5D2FB (p2, c1, k60).
+1778812051: No will message specified.
+1778812051: Sending CONNACK to auto-672AA244-1C75-CE59-3DB1-D84D76D5D2FB (0, 0)
+1778812051: Received PUBLISH from auto-672AA244-1C75-CE59-3DB1-D84D76D5D2FB (d0, q0, r0, m0, 'smartpf/device/1/data', ... (16 bytes))
+1778812051: Sending PUBLISH to smartpf-backend (d0, q0, r0, m0, 'smartpf/device/1/data', ... (16 bytes))
+1778812051: Received DISCONNECT from auto-672AA244-1C75-CE59-3DB1-D84D76D5D2FB
+1778812051: Client auto-672AA244-1C75-CE59-3DB1-D84D76D5D2FB disconnected.
+1778812056: Received PINGREQ from smartpf-backend
+1778812056: Sending PINGRESP to smartpf-backend
+1778812057: New connection from ::1:58714 on port 1883.
+1778812057: New client connected from ::1:58714 as auto-C38FB7AA-B32A-82BD-5228-A7B076EAE0DE (p2, c1, k60).
+1778812057: No will message specified.
+1778812057: Sending CONNACK to auto-C38FB7AA-B32A-82BD-5228-A7B076EAE0DE (0, 0)
+1778812057: Received PUBLISH from auto-C38FB7AA-B32A-82BD-5228-A7B076EAE0DE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812057: Received DISCONNECT from auto-C38FB7AA-B32A-82BD-5228-A7B076EAE0DE
+1778812057: Client auto-C38FB7AA-B32A-82BD-5228-A7B076EAE0DE disconnected.
+1778812067: New connection from ::1:57744 on port 1883.
+1778812067: New client connected from ::1:57744 as auto-5CADF8F5-F42C-0F59-3E57-13CC4E6624DB (p2, c1, k60).
+1778812067: No will message specified.
+1778812067: Sending CONNACK to auto-5CADF8F5-F42C-0F59-3E57-13CC4E6624DB (0, 0)
+1778812067: Received PUBLISH from auto-5CADF8F5-F42C-0F59-3E57-13CC4E6624DB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812067: Received DISCONNECT from auto-5CADF8F5-F42C-0F59-3E57-13CC4E6624DB
+1778812067: Client auto-5CADF8F5-F42C-0F59-3E57-13CC4E6624DB disconnected.
+1778812077: New connection from ::1:57852 on port 1883.
+1778812077: New client connected from ::1:57852 as auto-7B5D1E13-B2E8-B604-5FF6-A6662FD4B084 (p2, c1, k60).
+1778812077: No will message specified.
+1778812077: Sending CONNACK to auto-7B5D1E13-B2E8-B604-5FF6-A6662FD4B084 (0, 0)
+1778812077: Received PUBLISH from auto-7B5D1E13-B2E8-B604-5FF6-A6662FD4B084 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812077: Received DISCONNECT from auto-7B5D1E13-B2E8-B604-5FF6-A6662FD4B084
+1778812077: Client auto-7B5D1E13-B2E8-B604-5FF6-A6662FD4B084 disconnected.
+1778812087: New connection from ::1:43246 on port 1883.
+1778812087: New client connected from ::1:43246 as auto-02137706-93C0-CA5A-5EE9-556826C84900 (p2, c1, k60).
+1778812087: No will message specified.
+1778812087: Sending CONNACK to auto-02137706-93C0-CA5A-5EE9-556826C84900 (0, 0)
+1778812087: Received PUBLISH from auto-02137706-93C0-CA5A-5EE9-556826C84900 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812087: Received DISCONNECT from auto-02137706-93C0-CA5A-5EE9-556826C84900
+1778812087: Client auto-02137706-93C0-CA5A-5EE9-556826C84900 disconnected.
+1778812097: New connection from ::1:52666 on port 1883.
+1778812097: New client connected from ::1:52666 as auto-BF17FA16-6389-41E3-2826-2E21616411F5 (p2, c1, k60).
+1778812097: No will message specified.
+1778812097: Sending CONNACK to auto-BF17FA16-6389-41E3-2826-2E21616411F5 (0, 0)
+1778812097: Received PUBLISH from auto-BF17FA16-6389-41E3-2826-2E21616411F5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812097: Received DISCONNECT from auto-BF17FA16-6389-41E3-2826-2E21616411F5
+1778812097: Client auto-BF17FA16-6389-41E3-2826-2E21616411F5 disconnected.
+1778812107: New connection from ::1:52796 on port 1883.
+1778812107: New client connected from ::1:52796 as auto-9C04E077-91ED-33B5-D46A-70A3599F1324 (p2, c1, k60).
+1778812107: No will message specified.
+1778812107: Sending CONNACK to auto-9C04E077-91ED-33B5-D46A-70A3599F1324 (0, 0)
+1778812107: Received PUBLISH from auto-9C04E077-91ED-33B5-D46A-70A3599F1324 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812107: Received DISCONNECT from auto-9C04E077-91ED-33B5-D46A-70A3599F1324
+1778812107: Client auto-9C04E077-91ED-33B5-D46A-70A3599F1324 disconnected.
+1778812115: Received PINGREQ from smartpf-backend
+1778812115: Sending PINGRESP to smartpf-backend
+1778812117: New connection from ::1:37030 on port 1883.
+1778812117: New client connected from ::1:37030 as auto-4585CEEF-4150-4CE8-DCFE-5E496D8AA990 (p2, c1, k60).
+1778812117: No will message specified.
+1778812117: Sending CONNACK to auto-4585CEEF-4150-4CE8-DCFE-5E496D8AA990 (0, 0)
+1778812117: Received PUBLISH from auto-4585CEEF-4150-4CE8-DCFE-5E496D8AA990 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812117: Received DISCONNECT from auto-4585CEEF-4150-4CE8-DCFE-5E496D8AA990
+1778812117: Client auto-4585CEEF-4150-4CE8-DCFE-5E496D8AA990 disconnected.
+1778812127: New connection from ::1:36052 on port 1883.
+1778812127: New client connected from ::1:36052 as auto-322A05B8-8E4B-A8DF-FE98-1F8438983230 (p2, c1, k60).
+1778812127: No will message specified.
+1778812127: Sending CONNACK to auto-322A05B8-8E4B-A8DF-FE98-1F8438983230 (0, 0)
+1778812127: Received PUBLISH from auto-322A05B8-8E4B-A8DF-FE98-1F8438983230 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812127: Received DISCONNECT from auto-322A05B8-8E4B-A8DF-FE98-1F8438983230
+1778812127: Client auto-322A05B8-8E4B-A8DF-FE98-1F8438983230 disconnected.
+1778812137: New connection from ::1:43616 on port 1883.
+1778812137: New client connected from ::1:43616 as auto-72FADE6A-354C-AE83-19EA-FCE9524A5C56 (p2, c1, k60).
+1778812137: No will message specified.
+1778812137: Sending CONNACK to auto-72FADE6A-354C-AE83-19EA-FCE9524A5C56 (0, 0)
+1778812137: Received PUBLISH from auto-72FADE6A-354C-AE83-19EA-FCE9524A5C56 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812137: Received DISCONNECT from auto-72FADE6A-354C-AE83-19EA-FCE9524A5C56
+1778812137: Client auto-72FADE6A-354C-AE83-19EA-FCE9524A5C56 disconnected.
+1778812147: New connection from ::1:34698 on port 1883.
+1778812147: New client connected from ::1:34698 as auto-0B5F8A31-42C4-4D9F-2173-BE2292441B9C (p2, c1, k60).
+1778812147: No will message specified.
+1778812147: Sending CONNACK to auto-0B5F8A31-42C4-4D9F-2173-BE2292441B9C (0, 0)
+1778812147: Received PUBLISH from auto-0B5F8A31-42C4-4D9F-2173-BE2292441B9C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812147: Received DISCONNECT from auto-0B5F8A31-42C4-4D9F-2173-BE2292441B9C
+1778812147: Client auto-0B5F8A31-42C4-4D9F-2173-BE2292441B9C disconnected.
+1778812157: New connection from ::1:39084 on port 1883.
+1778812157: New client connected from ::1:39084 as auto-7C3291E6-906B-86C3-5006-0002F2071894 (p2, c1, k60).
+1778812157: No will message specified.
+1778812157: Sending CONNACK to auto-7C3291E6-906B-86C3-5006-0002F2071894 (0, 0)
+1778812157: Received PUBLISH from auto-7C3291E6-906B-86C3-5006-0002F2071894 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812157: Received DISCONNECT from auto-7C3291E6-906B-86C3-5006-0002F2071894
+1778812157: Client auto-7C3291E6-906B-86C3-5006-0002F2071894 disconnected.
+1778812167: New connection from ::1:33518 on port 1883.
+1778812167: New client connected from ::1:33518 as auto-68E136A2-4A28-FB9C-8C4B-3831A1FCFFBC (p2, c1, k60).
+1778812167: No will message specified.
+1778812167: Sending CONNACK to auto-68E136A2-4A28-FB9C-8C4B-3831A1FCFFBC (0, 0)
+1778812167: Received PUBLISH from auto-68E136A2-4A28-FB9C-8C4B-3831A1FCFFBC (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812167: Received DISCONNECT from auto-68E136A2-4A28-FB9C-8C4B-3831A1FCFFBC
+1778812167: Client auto-68E136A2-4A28-FB9C-8C4B-3831A1FCFFBC disconnected.
+1778812175: Received PINGREQ from smartpf-backend
+1778812175: Sending PINGRESP to smartpf-backend
+1778812177: New connection from ::1:59932 on port 1883.
+1778812177: New client connected from ::1:59932 as auto-09CC1E75-1982-82EB-A187-7A96B188D8CE (p2, c1, k60).
+1778812177: No will message specified.
+1778812177: Sending CONNACK to auto-09CC1E75-1982-82EB-A187-7A96B188D8CE (0, 0)
+1778812177: Received PUBLISH from auto-09CC1E75-1982-82EB-A187-7A96B188D8CE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812177: Received DISCONNECT from auto-09CC1E75-1982-82EB-A187-7A96B188D8CE
+1778812177: Client auto-09CC1E75-1982-82EB-A187-7A96B188D8CE disconnected.
+1778812187: New connection from ::1:53476 on port 1883.
+1778812187: New client connected from ::1:53476 as auto-63D1184A-9F4A-6634-8093-C1B50875E749 (p2, c1, k60).
+1778812187: No will message specified.
+1778812187: Sending CONNACK to auto-63D1184A-9F4A-6634-8093-C1B50875E749 (0, 0)
+1778812187: Received PUBLISH from auto-63D1184A-9F4A-6634-8093-C1B50875E749 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812187: Received DISCONNECT from auto-63D1184A-9F4A-6634-8093-C1B50875E749
+1778812187: Client auto-63D1184A-9F4A-6634-8093-C1B50875E749 disconnected.
+1778812197: New connection from ::1:52868 on port 1883.
+1778812197: New client connected from ::1:52868 as auto-E5EBCAD3-7E72-8600-DD76-CB0141AA33B2 (p2, c1, k60).
+1778812197: No will message specified.
+1778812197: Sending CONNACK to auto-E5EBCAD3-7E72-8600-DD76-CB0141AA33B2 (0, 0)
+1778812197: Received PUBLISH from auto-E5EBCAD3-7E72-8600-DD76-CB0141AA33B2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812197: Received DISCONNECT from auto-E5EBCAD3-7E72-8600-DD76-CB0141AA33B2
+1778812197: Client auto-E5EBCAD3-7E72-8600-DD76-CB0141AA33B2 disconnected.
+1778812207: New connection from ::1:42856 on port 1883.
+1778812207: New client connected from ::1:42856 as auto-378D4175-68D8-3F73-0984-554755E7958C (p2, c1, k60).
+1778812207: No will message specified.
+1778812207: Sending CONNACK to auto-378D4175-68D8-3F73-0984-554755E7958C (0, 0)
+1778812207: Received PUBLISH from auto-378D4175-68D8-3F73-0984-554755E7958C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812207: Received DISCONNECT from auto-378D4175-68D8-3F73-0984-554755E7958C
+1778812207: Client auto-378D4175-68D8-3F73-0984-554755E7958C disconnected.
+1778812217: New connection from ::1:36374 on port 1883.
+1778812217: New client connected from ::1:36374 as auto-584F7AA0-7F7C-E0F2-2E86-A56340F30E4C (p2, c1, k60).
+1778812217: No will message specified.
+1778812217: Sending CONNACK to auto-584F7AA0-7F7C-E0F2-2E86-A56340F30E4C (0, 0)
+1778812217: Received PUBLISH from auto-584F7AA0-7F7C-E0F2-2E86-A56340F30E4C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812217: Received DISCONNECT from auto-584F7AA0-7F7C-E0F2-2E86-A56340F30E4C
+1778812217: Client auto-584F7AA0-7F7C-E0F2-2E86-A56340F30E4C disconnected.
+1778812227: New connection from ::1:35848 on port 1883.
+1778812227: New client connected from ::1:35848 as auto-9F6BE468-4F5F-2844-F852-DBA4D0666A55 (p2, c1, k60).
+1778812227: No will message specified.
+1778812227: Sending CONNACK to auto-9F6BE468-4F5F-2844-F852-DBA4D0666A55 (0, 0)
+1778812227: Received PUBLISH from auto-9F6BE468-4F5F-2844-F852-DBA4D0666A55 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812227: Received DISCONNECT from auto-9F6BE468-4F5F-2844-F852-DBA4D0666A55
+1778812227: Client auto-9F6BE468-4F5F-2844-F852-DBA4D0666A55 disconnected.
+1778812235: Received PINGREQ from smartpf-backend
+1778812235: Sending PINGRESP to smartpf-backend
+1778812237: New connection from ::1:59240 on port 1883.
+1778812237: New client connected from ::1:59240 as auto-8BCC75F7-44DA-B945-F8CF-6C3C822A4EAD (p2, c1, k60).
+1778812237: No will message specified.
+1778812237: Sending CONNACK to auto-8BCC75F7-44DA-B945-F8CF-6C3C822A4EAD (0, 0)
+1778812237: Received PUBLISH from auto-8BCC75F7-44DA-B945-F8CF-6C3C822A4EAD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812237: Received DISCONNECT from auto-8BCC75F7-44DA-B945-F8CF-6C3C822A4EAD
+1778812237: Client auto-8BCC75F7-44DA-B945-F8CF-6C3C822A4EAD disconnected.
+1778812248: New connection from ::1:35330 on port 1883.
+1778812248: New client connected from ::1:35330 as auto-15D9E41B-2012-B2A5-3483-0C100CEEF996 (p2, c1, k60).
+1778812248: No will message specified.
+1778812248: Sending CONNACK to auto-15D9E41B-2012-B2A5-3483-0C100CEEF996 (0, 0)
+1778812248: Received PUBLISH from auto-15D9E41B-2012-B2A5-3483-0C100CEEF996 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812248: Received DISCONNECT from auto-15D9E41B-2012-B2A5-3483-0C100CEEF996
+1778812248: Client auto-15D9E41B-2012-B2A5-3483-0C100CEEF996 disconnected.
+1778812258: New connection from ::1:45038 on port 1883.
+1778812258: New client connected from ::1:45038 as auto-FF53B2FE-B881-A901-B7BF-5DBADBC42B1D (p2, c1, k60).
+1778812258: No will message specified.
+1778812258: Sending CONNACK to auto-FF53B2FE-B881-A901-B7BF-5DBADBC42B1D (0, 0)
+1778812258: Received PUBLISH from auto-FF53B2FE-B881-A901-B7BF-5DBADBC42B1D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812258: Received DISCONNECT from auto-FF53B2FE-B881-A901-B7BF-5DBADBC42B1D
+1778812258: Client auto-FF53B2FE-B881-A901-B7BF-5DBADBC42B1D disconnected.
+1778812268: New connection from ::1:48162 on port 1883.
+1778812268: New client connected from ::1:48162 as auto-832DFF80-7140-F81B-3628-EE49B503E1E0 (p2, c1, k60).
+1778812268: No will message specified.
+1778812268: Sending CONNACK to auto-832DFF80-7140-F81B-3628-EE49B503E1E0 (0, 0)
+1778812268: Received PUBLISH from auto-832DFF80-7140-F81B-3628-EE49B503E1E0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812268: Received DISCONNECT from auto-832DFF80-7140-F81B-3628-EE49B503E1E0
+1778812268: Client auto-832DFF80-7140-F81B-3628-EE49B503E1E0 disconnected.
+1778812278: New connection from ::1:42446 on port 1883.
+1778812278: New client connected from ::1:42446 as auto-4C22F198-EF15-A2D6-3EF7-24FC7EFE8145 (p2, c1, k60).
+1778812278: No will message specified.
+1778812278: Sending CONNACK to auto-4C22F198-EF15-A2D6-3EF7-24FC7EFE8145 (0, 0)
+1778812278: Received PUBLISH from auto-4C22F198-EF15-A2D6-3EF7-24FC7EFE8145 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812278: Received DISCONNECT from auto-4C22F198-EF15-A2D6-3EF7-24FC7EFE8145
+1778812278: Client auto-4C22F198-EF15-A2D6-3EF7-24FC7EFE8145 disconnected.
+1778812288: New connection from ::1:47732 on port 1883.
+1778812288: New client connected from ::1:47732 as auto-2EA46EDE-1DD4-07C3-CE28-D0BFA4C5186C (p2, c1, k60).
+1778812288: No will message specified.
+1778812288: Sending CONNACK to auto-2EA46EDE-1DD4-07C3-CE28-D0BFA4C5186C (0, 0)
+1778812288: Received PUBLISH from auto-2EA46EDE-1DD4-07C3-CE28-D0BFA4C5186C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812288: Received DISCONNECT from auto-2EA46EDE-1DD4-07C3-CE28-D0BFA4C5186C
+1778812288: Client auto-2EA46EDE-1DD4-07C3-CE28-D0BFA4C5186C disconnected.
+1778812295: Received PINGREQ from smartpf-backend
+1778812295: Sending PINGRESP to smartpf-backend
+1778812298: New connection from ::1:53338 on port 1883.
+1778812298: New client connected from ::1:53338 as auto-494FB5A7-16BF-2DD4-C4C2-A2CD8FD4784B (p2, c1, k60).
+1778812298: No will message specified.
+1778812298: Sending CONNACK to auto-494FB5A7-16BF-2DD4-C4C2-A2CD8FD4784B (0, 0)
+1778812298: Received PUBLISH from auto-494FB5A7-16BF-2DD4-C4C2-A2CD8FD4784B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812298: Received DISCONNECT from auto-494FB5A7-16BF-2DD4-C4C2-A2CD8FD4784B
+1778812298: Client auto-494FB5A7-16BF-2DD4-C4C2-A2CD8FD4784B disconnected.
+1778812308: New connection from ::1:39656 on port 1883.
+1778812308: New client connected from ::1:39656 as auto-AB63B450-65DD-CDA1-31D0-0AAA5C06F96A (p2, c1, k60).
+1778812308: No will message specified.
+1778812308: Sending CONNACK to auto-AB63B450-65DD-CDA1-31D0-0AAA5C06F96A (0, 0)
+1778812308: Received PUBLISH from auto-AB63B450-65DD-CDA1-31D0-0AAA5C06F96A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812308: Received DISCONNECT from auto-AB63B450-65DD-CDA1-31D0-0AAA5C06F96A
+1778812308: Client auto-AB63B450-65DD-CDA1-31D0-0AAA5C06F96A disconnected.
+1778812318: New connection from ::1:42406 on port 1883.
+1778812318: New client connected from ::1:42406 as auto-2AFAF3B7-537A-B08A-8BBA-F990C0DA0791 (p2, c1, k60).
+1778812318: No will message specified.
+1778812318: Sending CONNACK to auto-2AFAF3B7-537A-B08A-8BBA-F990C0DA0791 (0, 0)
+1778812318: Received PUBLISH from auto-2AFAF3B7-537A-B08A-8BBA-F990C0DA0791 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812318: Received DISCONNECT from auto-2AFAF3B7-537A-B08A-8BBA-F990C0DA0791
+1778812318: Client auto-2AFAF3B7-537A-B08A-8BBA-F990C0DA0791 disconnected.
+1778812328: New connection from ::1:49550 on port 1883.
+1778812328: New client connected from ::1:49550 as auto-E9E2732C-B2EB-21D2-7613-2C2A2115E9F5 (p2, c1, k60).
+1778812328: No will message specified.
+1778812328: Sending CONNACK to auto-E9E2732C-B2EB-21D2-7613-2C2A2115E9F5 (0, 0)
+1778812328: Received PUBLISH from auto-E9E2732C-B2EB-21D2-7613-2C2A2115E9F5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812328: Received DISCONNECT from auto-E9E2732C-B2EB-21D2-7613-2C2A2115E9F5
+1778812328: Client auto-E9E2732C-B2EB-21D2-7613-2C2A2115E9F5 disconnected.
+1778812338: New connection from ::1:51618 on port 1883.
+1778812338: New client connected from ::1:51618 as auto-4FA7BA05-D38E-87F5-FBC5-F13A67586620 (p2, c1, k60).
+1778812338: No will message specified.
+1778812338: Sending CONNACK to auto-4FA7BA05-D38E-87F5-FBC5-F13A67586620 (0, 0)
+1778812338: Received PUBLISH from auto-4FA7BA05-D38E-87F5-FBC5-F13A67586620 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812338: Received DISCONNECT from auto-4FA7BA05-D38E-87F5-FBC5-F13A67586620
+1778812338: Client auto-4FA7BA05-D38E-87F5-FBC5-F13A67586620 disconnected.
+1778812348: New connection from ::1:53316 on port 1883.
+1778812348: New client connected from ::1:53316 as auto-C2A37A18-314B-00FC-431C-1A4EC2CEEE16 (p2, c1, k60).
+1778812348: No will message specified.
+1778812348: Sending CONNACK to auto-C2A37A18-314B-00FC-431C-1A4EC2CEEE16 (0, 0)
+1778812348: Received PUBLISH from auto-C2A37A18-314B-00FC-431C-1A4EC2CEEE16 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812348: Received DISCONNECT from auto-C2A37A18-314B-00FC-431C-1A4EC2CEEE16
+1778812348: Client auto-C2A37A18-314B-00FC-431C-1A4EC2CEEE16 disconnected.
+1778812355: Received PINGREQ from smartpf-backend
+1778812355: Sending PINGRESP to smartpf-backend
+1778812358: New connection from ::1:42348 on port 1883.
+1778812358: New client connected from ::1:42348 as auto-216147A9-4CDD-2D03-6E50-E42B3C21F4C0 (p2, c1, k60).
+1778812358: No will message specified.
+1778812358: Sending CONNACK to auto-216147A9-4CDD-2D03-6E50-E42B3C21F4C0 (0, 0)
+1778812358: Received PUBLISH from auto-216147A9-4CDD-2D03-6E50-E42B3C21F4C0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812358: Received DISCONNECT from auto-216147A9-4CDD-2D03-6E50-E42B3C21F4C0
+1778812358: Client auto-216147A9-4CDD-2D03-6E50-E42B3C21F4C0 disconnected.
+1778812368: New connection from ::1:33092 on port 1883.
+1778812368: New client connected from ::1:33092 as auto-B548F646-465D-F513-A8F7-D91A317E9A42 (p2, c1, k60).
+1778812368: No will message specified.
+1778812368: Sending CONNACK to auto-B548F646-465D-F513-A8F7-D91A317E9A42 (0, 0)
+1778812368: Received PUBLISH from auto-B548F646-465D-F513-A8F7-D91A317E9A42 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812368: Received DISCONNECT from auto-B548F646-465D-F513-A8F7-D91A317E9A42
+1778812368: Client auto-B548F646-465D-F513-A8F7-D91A317E9A42 disconnected.
+1778812378: New connection from ::1:57640 on port 1883.
+1778812378: New client connected from ::1:57640 as auto-B3027A84-7513-DF00-ED25-41D571F9B72C (p2, c1, k60).
+1778812378: No will message specified.
+1778812378: Sending CONNACK to auto-B3027A84-7513-DF00-ED25-41D571F9B72C (0, 0)
+1778812378: Received PUBLISH from auto-B3027A84-7513-DF00-ED25-41D571F9B72C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812378: Received DISCONNECT from auto-B3027A84-7513-DF00-ED25-41D571F9B72C
+1778812378: Client auto-B3027A84-7513-DF00-ED25-41D571F9B72C disconnected.
+1778812388: New connection from ::1:45834 on port 1883.
+1778812388: New client connected from ::1:45834 as auto-10BFE212-12B6-2CBD-4964-3EB1ABB00279 (p2, c1, k60).
+1778812388: No will message specified.
+1778812388: Sending CONNACK to auto-10BFE212-12B6-2CBD-4964-3EB1ABB00279 (0, 0)
+1778812388: Received PUBLISH from auto-10BFE212-12B6-2CBD-4964-3EB1ABB00279 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812388: Received DISCONNECT from auto-10BFE212-12B6-2CBD-4964-3EB1ABB00279
+1778812388: Client auto-10BFE212-12B6-2CBD-4964-3EB1ABB00279 disconnected.
+1778812398: New connection from ::1:42846 on port 1883.
+1778812398: New client connected from ::1:42846 as auto-AAFDBB40-62CC-2FAD-6948-4FC222B7E7D9 (p2, c1, k60).
+1778812398: No will message specified.
+1778812398: Sending CONNACK to auto-AAFDBB40-62CC-2FAD-6948-4FC222B7E7D9 (0, 0)
+1778812398: Received PUBLISH from auto-AAFDBB40-62CC-2FAD-6948-4FC222B7E7D9 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812398: Received DISCONNECT from auto-AAFDBB40-62CC-2FAD-6948-4FC222B7E7D9
+1778812398: Client auto-AAFDBB40-62CC-2FAD-6948-4FC222B7E7D9 disconnected.
+1778812408: New connection from ::1:47386 on port 1883.
+1778812408: New client connected from ::1:47386 as auto-84701A2B-DB1D-57F7-389D-4C27CC3203A2 (p2, c1, k60).
+1778812408: No will message specified.
+1778812408: Sending CONNACK to auto-84701A2B-DB1D-57F7-389D-4C27CC3203A2 (0, 0)
+1778812408: Received PUBLISH from auto-84701A2B-DB1D-57F7-389D-4C27CC3203A2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812408: Received DISCONNECT from auto-84701A2B-DB1D-57F7-389D-4C27CC3203A2
+1778812408: Client auto-84701A2B-DB1D-57F7-389D-4C27CC3203A2 disconnected.
+1778812415: Received PINGREQ from smartpf-backend
+1778812415: Sending PINGRESP to smartpf-backend
+1778812418: New connection from ::1:45802 on port 1883.
+1778812418: New client connected from ::1:45802 as auto-58CB05CC-5682-CEE8-B7EF-F3F1386F514D (p2, c1, k60).
+1778812418: No will message specified.
+1778812418: Sending CONNACK to auto-58CB05CC-5682-CEE8-B7EF-F3F1386F514D (0, 0)
+1778812418: Received PUBLISH from auto-58CB05CC-5682-CEE8-B7EF-F3F1386F514D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812418: Received DISCONNECT from auto-58CB05CC-5682-CEE8-B7EF-F3F1386F514D
+1778812418: Client auto-58CB05CC-5682-CEE8-B7EF-F3F1386F514D disconnected.
+1778812428: New connection from ::1:47488 on port 1883.
+1778812428: New client connected from ::1:47488 as auto-88407B2C-71BC-CD44-4BF0-C31306FC6F57 (p2, c1, k60).
+1778812428: No will message specified.
+1778812428: Sending CONNACK to auto-88407B2C-71BC-CD44-4BF0-C31306FC6F57 (0, 0)
+1778812428: Received PUBLISH from auto-88407B2C-71BC-CD44-4BF0-C31306FC6F57 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812428: Received DISCONNECT from auto-88407B2C-71BC-CD44-4BF0-C31306FC6F57
+1778812428: Client auto-88407B2C-71BC-CD44-4BF0-C31306FC6F57 disconnected.
+1778812438: New connection from ::1:43720 on port 1883.
+1778812438: New client connected from ::1:43720 as auto-76169297-F089-AD37-DFB9-D8C1AE9FC9DE (p2, c1, k60).
+1778812438: No will message specified.
+1778812438: Sending CONNACK to auto-76169297-F089-AD37-DFB9-D8C1AE9FC9DE (0, 0)
+1778812438: Received PUBLISH from auto-76169297-F089-AD37-DFB9-D8C1AE9FC9DE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812438: Received DISCONNECT from auto-76169297-F089-AD37-DFB9-D8C1AE9FC9DE
+1778812438: Client auto-76169297-F089-AD37-DFB9-D8C1AE9FC9DE disconnected.
+1778812448: New connection from ::1:47274 on port 1883.
+1778812448: New client connected from ::1:47274 as auto-89F6AC16-DAF4-344A-68A7-CA9EA4C19741 (p2, c1, k60).
+1778812448: No will message specified.
+1778812448: Sending CONNACK to auto-89F6AC16-DAF4-344A-68A7-CA9EA4C19741 (0, 0)
+1778812448: Received PUBLISH from auto-89F6AC16-DAF4-344A-68A7-CA9EA4C19741 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812448: Received DISCONNECT from auto-89F6AC16-DAF4-344A-68A7-CA9EA4C19741
+1778812448: Client auto-89F6AC16-DAF4-344A-68A7-CA9EA4C19741 disconnected.
+1778812458: New connection from ::1:52026 on port 1883.
+1778812458: New client connected from ::1:52026 as auto-D4784C92-2DBC-0831-B7B6-23A88EA18961 (p2, c1, k60).
+1778812458: No will message specified.
+1778812458: Sending CONNACK to auto-D4784C92-2DBC-0831-B7B6-23A88EA18961 (0, 0)
+1778812458: Received PUBLISH from auto-D4784C92-2DBC-0831-B7B6-23A88EA18961 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812458: Received DISCONNECT from auto-D4784C92-2DBC-0831-B7B6-23A88EA18961
+1778812458: Client auto-D4784C92-2DBC-0831-B7B6-23A88EA18961 disconnected.
+1778812468: New connection from ::1:55454 on port 1883.
+1778812468: New client connected from ::1:55454 as auto-E0206F4F-F74E-8E3F-160B-83CD844487BD (p2, c1, k60).
+1778812468: No will message specified.
+1778812468: Sending CONNACK to auto-E0206F4F-F74E-8E3F-160B-83CD844487BD (0, 0)
+1778812468: Received PUBLISH from auto-E0206F4F-F74E-8E3F-160B-83CD844487BD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812468: Received DISCONNECT from auto-E0206F4F-F74E-8E3F-160B-83CD844487BD
+1778812468: Client auto-E0206F4F-F74E-8E3F-160B-83CD844487BD disconnected.
+1778812475: Received PINGREQ from smartpf-backend
+1778812475: Sending PINGRESP to smartpf-backend
+1778812478: New connection from ::1:37734 on port 1883.
+1778812478: New client connected from ::1:37734 as auto-5F5AD51F-CFEC-5580-B569-4E5A4A2CE9B1 (p2, c1, k60).
+1778812478: No will message specified.
+1778812478: Sending CONNACK to auto-5F5AD51F-CFEC-5580-B569-4E5A4A2CE9B1 (0, 0)
+1778812478: Received PUBLISH from auto-5F5AD51F-CFEC-5580-B569-4E5A4A2CE9B1 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812478: Received DISCONNECT from auto-5F5AD51F-CFEC-5580-B569-4E5A4A2CE9B1
+1778812478: Client auto-5F5AD51F-CFEC-5580-B569-4E5A4A2CE9B1 disconnected.
+1778812488: New connection from ::1:41300 on port 1883.
+1778812488: New client connected from ::1:41300 as auto-2C57C9CA-C7C8-D2D5-ADEB-C1F87C402A7B (p2, c1, k60).
+1778812488: No will message specified.
+1778812488: Sending CONNACK to auto-2C57C9CA-C7C8-D2D5-ADEB-C1F87C402A7B (0, 0)
+1778812488: Received PUBLISH from auto-2C57C9CA-C7C8-D2D5-ADEB-C1F87C402A7B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812488: Received DISCONNECT from auto-2C57C9CA-C7C8-D2D5-ADEB-C1F87C402A7B
+1778812488: Client auto-2C57C9CA-C7C8-D2D5-ADEB-C1F87C402A7B disconnected.
+1778812498: New connection from ::1:49886 on port 1883.
+1778812498: New client connected from ::1:49886 as auto-0DA69F4D-1032-D41B-3976-74B86C285F59 (p2, c1, k60).
+1778812498: No will message specified.
+1778812498: Sending CONNACK to auto-0DA69F4D-1032-D41B-3976-74B86C285F59 (0, 0)
+1778812498: Received PUBLISH from auto-0DA69F4D-1032-D41B-3976-74B86C285F59 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812498: Received DISCONNECT from auto-0DA69F4D-1032-D41B-3976-74B86C285F59
+1778812498: Client auto-0DA69F4D-1032-D41B-3976-74B86C285F59 disconnected.
+1778812508: New connection from ::1:34406 on port 1883.
+1778812508: New client connected from ::1:34406 as auto-49D897A4-3A1D-E8CA-93B3-67743CE8C499 (p2, c1, k60).
+1778812508: No will message specified.
+1778812508: Sending CONNACK to auto-49D897A4-3A1D-E8CA-93B3-67743CE8C499 (0, 0)
+1778812508: Received PUBLISH from auto-49D897A4-3A1D-E8CA-93B3-67743CE8C499 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812508: Received DISCONNECT from auto-49D897A4-3A1D-E8CA-93B3-67743CE8C499
+1778812508: Client auto-49D897A4-3A1D-E8CA-93B3-67743CE8C499 disconnected.
+1778812518: New connection from ::1:45226 on port 1883.
+1778812518: New client connected from ::1:45226 as auto-893F9883-C879-6113-D9DC-529ED15FCC08 (p2, c1, k60).
+1778812518: No will message specified.
+1778812518: Sending CONNACK to auto-893F9883-C879-6113-D9DC-529ED15FCC08 (0, 0)
+1778812518: Received PUBLISH from auto-893F9883-C879-6113-D9DC-529ED15FCC08 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812518: Received DISCONNECT from auto-893F9883-C879-6113-D9DC-529ED15FCC08
+1778812518: Client auto-893F9883-C879-6113-D9DC-529ED15FCC08 disconnected.
+1778812528: New connection from ::1:46612 on port 1883.
+1778812528: New client connected from ::1:46612 as auto-D9C5C6ED-C01B-E28F-269E-446115DED712 (p2, c1, k60).
+1778812528: No will message specified.
+1778812528: Sending CONNACK to auto-D9C5C6ED-C01B-E28F-269E-446115DED712 (0, 0)
+1778812528: Received PUBLISH from auto-D9C5C6ED-C01B-E28F-269E-446115DED712 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812528: Received DISCONNECT from auto-D9C5C6ED-C01B-E28F-269E-446115DED712
+1778812528: Client auto-D9C5C6ED-C01B-E28F-269E-446115DED712 disconnected.
+1778812535: Received PINGREQ from smartpf-backend
+1778812535: Sending PINGRESP to smartpf-backend
+1778812539: New connection from ::1:44908 on port 1883.
+1778812539: New client connected from ::1:44908 as auto-1B9DC31D-3417-5211-BA96-A086231A3AE1 (p2, c1, k60).
+1778812539: No will message specified.
+1778812539: Sending CONNACK to auto-1B9DC31D-3417-5211-BA96-A086231A3AE1 (0, 0)
+1778812539: Received PUBLISH from auto-1B9DC31D-3417-5211-BA96-A086231A3AE1 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812539: Received DISCONNECT from auto-1B9DC31D-3417-5211-BA96-A086231A3AE1
+1778812539: Client auto-1B9DC31D-3417-5211-BA96-A086231A3AE1 disconnected.
+1778812549: New connection from ::1:37702 on port 1883.
+1778812549: New client connected from ::1:37702 as auto-1426D80A-597C-B9D5-B6DF-A2E33C1C9B56 (p2, c1, k60).
+1778812549: No will message specified.
+1778812549: Sending CONNACK to auto-1426D80A-597C-B9D5-B6DF-A2E33C1C9B56 (0, 0)
+1778812549: Received PUBLISH from auto-1426D80A-597C-B9D5-B6DF-A2E33C1C9B56 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812549: Received DISCONNECT from auto-1426D80A-597C-B9D5-B6DF-A2E33C1C9B56
+1778812549: Client auto-1426D80A-597C-B9D5-B6DF-A2E33C1C9B56 disconnected.
+1778812559: New connection from ::1:57012 on port 1883.
+1778812559: New client connected from ::1:57012 as auto-A31E673E-29B5-9770-BE17-D491C399A5FE (p2, c1, k60).
+1778812559: No will message specified.
+1778812559: Sending CONNACK to auto-A31E673E-29B5-9770-BE17-D491C399A5FE (0, 0)
+1778812559: Received PUBLISH from auto-A31E673E-29B5-9770-BE17-D491C399A5FE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812559: Received DISCONNECT from auto-A31E673E-29B5-9770-BE17-D491C399A5FE
+1778812559: Client auto-A31E673E-29B5-9770-BE17-D491C399A5FE disconnected.
+1778812569: New connection from ::1:58990 on port 1883.
+1778812569: New client connected from ::1:58990 as auto-666845BF-B5D2-406A-C39A-5705C80D920A (p2, c1, k60).
+1778812569: No will message specified.
+1778812569: Sending CONNACK to auto-666845BF-B5D2-406A-C39A-5705C80D920A (0, 0)
+1778812569: Received PUBLISH from auto-666845BF-B5D2-406A-C39A-5705C80D920A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812569: Received DISCONNECT from auto-666845BF-B5D2-406A-C39A-5705C80D920A
+1778812569: Client auto-666845BF-B5D2-406A-C39A-5705C80D920A disconnected.
+1778812579: New connection from ::1:55624 on port 1883.
+1778812579: New client connected from ::1:55624 as auto-FD3E2233-0C8D-5E85-0470-758F18169171 (p2, c1, k60).
+1778812579: No will message specified.
+1778812579: Sending CONNACK to auto-FD3E2233-0C8D-5E85-0470-758F18169171 (0, 0)
+1778812579: Received PUBLISH from auto-FD3E2233-0C8D-5E85-0470-758F18169171 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812579: Received DISCONNECT from auto-FD3E2233-0C8D-5E85-0470-758F18169171
+1778812579: Client auto-FD3E2233-0C8D-5E85-0470-758F18169171 disconnected.
+1778812589: New connection from ::1:44980 on port 1883.
+1778812589: New client connected from ::1:44980 as auto-C58CF9B0-594E-5B81-C634-18E3FD6D2B8D (p2, c1, k60).
+1778812589: No will message specified.
+1778812589: Sending CONNACK to auto-C58CF9B0-594E-5B81-C634-18E3FD6D2B8D (0, 0)
+1778812589: Received PUBLISH from auto-C58CF9B0-594E-5B81-C634-18E3FD6D2B8D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812589: Received DISCONNECT from auto-C58CF9B0-594E-5B81-C634-18E3FD6D2B8D
+1778812589: Client auto-C58CF9B0-594E-5B81-C634-18E3FD6D2B8D disconnected.
+1778812595: Received PINGREQ from smartpf-backend
+1778812595: Sending PINGRESP to smartpf-backend
+1778812599: New connection from ::1:56348 on port 1883.
+1778812599: New client connected from ::1:56348 as auto-16F5CAD1-75CB-4749-CB50-C532EA92E3EA (p2, c1, k60).
+1778812599: No will message specified.
+1778812599: Sending CONNACK to auto-16F5CAD1-75CB-4749-CB50-C532EA92E3EA (0, 0)
+1778812599: Received PUBLISH from auto-16F5CAD1-75CB-4749-CB50-C532EA92E3EA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812599: Received DISCONNECT from auto-16F5CAD1-75CB-4749-CB50-C532EA92E3EA
+1778812599: Client auto-16F5CAD1-75CB-4749-CB50-C532EA92E3EA disconnected.
+1778812609: New connection from ::1:50788 on port 1883.
+1778812609: New client connected from ::1:50788 as auto-77A94BB1-93D2-03E5-082E-8C1D9D05A969 (p2, c1, k60).
+1778812609: No will message specified.
+1778812609: Sending CONNACK to auto-77A94BB1-93D2-03E5-082E-8C1D9D05A969 (0, 0)
+1778812609: Received PUBLISH from auto-77A94BB1-93D2-03E5-082E-8C1D9D05A969 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812609: Received DISCONNECT from auto-77A94BB1-93D2-03E5-082E-8C1D9D05A969
+1778812609: Client auto-77A94BB1-93D2-03E5-082E-8C1D9D05A969 disconnected.
+1778812619: New connection from ::1:46292 on port 1883.
+1778812619: New client connected from ::1:46292 as auto-01A75D29-5CFA-2F1B-1DB8-267D6C038EB6 (p2, c1, k60).
+1778812619: No will message specified.
+1778812619: Sending CONNACK to auto-01A75D29-5CFA-2F1B-1DB8-267D6C038EB6 (0, 0)
+1778812619: Received PUBLISH from auto-01A75D29-5CFA-2F1B-1DB8-267D6C038EB6 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812619: Received DISCONNECT from auto-01A75D29-5CFA-2F1B-1DB8-267D6C038EB6
+1778812619: Client auto-01A75D29-5CFA-2F1B-1DB8-267D6C038EB6 disconnected.
+1778812629: New connection from ::1:45520 on port 1883.
+1778812629: New client connected from ::1:45520 as auto-6A04A140-804E-46BB-2FE2-9E55846BDDF3 (p2, c1, k60).
+1778812629: No will message specified.
+1778812629: Sending CONNACK to auto-6A04A140-804E-46BB-2FE2-9E55846BDDF3 (0, 0)
+1778812629: Received PUBLISH from auto-6A04A140-804E-46BB-2FE2-9E55846BDDF3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812629: Received DISCONNECT from auto-6A04A140-804E-46BB-2FE2-9E55846BDDF3
+1778812629: Client auto-6A04A140-804E-46BB-2FE2-9E55846BDDF3 disconnected.
+1778812639: New connection from ::1:39786 on port 1883.
+1778812639: New client connected from ::1:39786 as auto-B9423EDD-FD1D-DC03-91C7-EDEECFA95463 (p2, c1, k60).
+1778812639: No will message specified.
+1778812639: Sending CONNACK to auto-B9423EDD-FD1D-DC03-91C7-EDEECFA95463 (0, 0)
+1778812639: Received PUBLISH from auto-B9423EDD-FD1D-DC03-91C7-EDEECFA95463 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812639: Received DISCONNECT from auto-B9423EDD-FD1D-DC03-91C7-EDEECFA95463
+1778812639: Client auto-B9423EDD-FD1D-DC03-91C7-EDEECFA95463 disconnected.
+1778812649: New connection from ::1:50890 on port 1883.
+1778812649: New client connected from ::1:50890 as auto-9A957CDA-A109-A9A9-4134-0B1C2A7B9203 (p2, c1, k60).
+1778812649: No will message specified.
+1778812649: Sending CONNACK to auto-9A957CDA-A109-A9A9-4134-0B1C2A7B9203 (0, 0)
+1778812649: Received PUBLISH from auto-9A957CDA-A109-A9A9-4134-0B1C2A7B9203 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812649: Received DISCONNECT from auto-9A957CDA-A109-A9A9-4134-0B1C2A7B9203
+1778812649: Client auto-9A957CDA-A109-A9A9-4134-0B1C2A7B9203 disconnected.
+1778812655: Received PINGREQ from smartpf-backend
+1778812655: Sending PINGRESP to smartpf-backend
+1778812659: New connection from ::1:36184 on port 1883.
+1778812659: New client connected from ::1:36184 as auto-81C73735-1043-5DD7-0413-43A18CCE1848 (p2, c1, k60).
+1778812659: No will message specified.
+1778812659: Sending CONNACK to auto-81C73735-1043-5DD7-0413-43A18CCE1848 (0, 0)
+1778812659: Received PUBLISH from auto-81C73735-1043-5DD7-0413-43A18CCE1848 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812659: Received DISCONNECT from auto-81C73735-1043-5DD7-0413-43A18CCE1848
+1778812659: Client auto-81C73735-1043-5DD7-0413-43A18CCE1848 disconnected.
+1778812669: New connection from ::1:53164 on port 1883.
+1778812669: New client connected from ::1:53164 as auto-B5298AC9-5195-28C9-2448-353AA11F85C0 (p2, c1, k60).
+1778812669: No will message specified.
+1778812669: Sending CONNACK to auto-B5298AC9-5195-28C9-2448-353AA11F85C0 (0, 0)
+1778812669: Received PUBLISH from auto-B5298AC9-5195-28C9-2448-353AA11F85C0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812669: Received DISCONNECT from auto-B5298AC9-5195-28C9-2448-353AA11F85C0
+1778812669: Client auto-B5298AC9-5195-28C9-2448-353AA11F85C0 disconnected.
+1778812679: New connection from ::1:47072 on port 1883.
+1778812679: New client connected from ::1:47072 as auto-BA47F8DB-92D3-5A74-FA56-B2BB58F2039E (p2, c1, k60).
+1778812679: No will message specified.
+1778812679: Sending CONNACK to auto-BA47F8DB-92D3-5A74-FA56-B2BB58F2039E (0, 0)
+1778812679: Received PUBLISH from auto-BA47F8DB-92D3-5A74-FA56-B2BB58F2039E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812679: Received DISCONNECT from auto-BA47F8DB-92D3-5A74-FA56-B2BB58F2039E
+1778812679: Client auto-BA47F8DB-92D3-5A74-FA56-B2BB58F2039E disconnected.
+1778812689: New connection from ::1:51640 on port 1883.
+1778812689: New client connected from ::1:51640 as auto-6C1A9153-4954-16B9-89F6-8186099C8355 (p2, c1, k60).
+1778812689: No will message specified.
+1778812689: Sending CONNACK to auto-6C1A9153-4954-16B9-89F6-8186099C8355 (0, 0)
+1778812689: Received PUBLISH from auto-6C1A9153-4954-16B9-89F6-8186099C8355 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812689: Received DISCONNECT from auto-6C1A9153-4954-16B9-89F6-8186099C8355
+1778812689: Client auto-6C1A9153-4954-16B9-89F6-8186099C8355 disconnected.
+1778812700: New connection from ::1:33166 on port 1883.
+1778812700: New client connected from ::1:33166 as auto-CE409AFE-1870-701A-7E4F-2A6AF5F8AD81 (p2, c1, k60).
+1778812700: No will message specified.
+1778812700: Sending CONNACK to auto-CE409AFE-1870-701A-7E4F-2A6AF5F8AD81 (0, 0)
+1778812700: Received PUBLISH from auto-CE409AFE-1870-701A-7E4F-2A6AF5F8AD81 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812700: Received DISCONNECT from auto-CE409AFE-1870-701A-7E4F-2A6AF5F8AD81
+1778812700: Client auto-CE409AFE-1870-701A-7E4F-2A6AF5F8AD81 disconnected.
+1778812709: New connection from ::1:34792 on port 1883.
+1778812709: New client connected from ::1:34792 as auto-F157B8EB-D41D-EEFE-3924-AB3817E869D4 (p2, c1, k60).
+1778812709: No will message specified.
+1778812709: Sending CONNACK to auto-F157B8EB-D41D-EEFE-3924-AB3817E869D4 (0, 0)
+1778812709: Received PUBLISH from auto-F157B8EB-D41D-EEFE-3924-AB3817E869D4 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812709: Received DISCONNECT from auto-F157B8EB-D41D-EEFE-3924-AB3817E869D4
+1778812709: Client auto-F157B8EB-D41D-EEFE-3924-AB3817E869D4 disconnected.
+1778812714: Received PINGREQ from smartpf-backend
+1778812714: Sending PINGRESP to smartpf-backend
+1778812720: New connection from ::1:41414 on port 1883.
+1778812720: New client connected from ::1:41414 as auto-A0F92576-C6D8-46A6-C453-2580C80447B9 (p2, c1, k60).
+1778812720: No will message specified.
+1778812720: Sending CONNACK to auto-A0F92576-C6D8-46A6-C453-2580C80447B9 (0, 0)
+1778812720: Received PUBLISH from auto-A0F92576-C6D8-46A6-C453-2580C80447B9 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812720: Received DISCONNECT from auto-A0F92576-C6D8-46A6-C453-2580C80447B9
+1778812720: Client auto-A0F92576-C6D8-46A6-C453-2580C80447B9 disconnected.
+1778812730: New connection from ::1:45720 on port 1883.
+1778812730: New client connected from ::1:45720 as auto-64628558-35B8-26BA-AA1C-9AAEDE05A428 (p2, c1, k60).
+1778812730: No will message specified.
+1778812730: Sending CONNACK to auto-64628558-35B8-26BA-AA1C-9AAEDE05A428 (0, 0)
+1778812730: Received PUBLISH from auto-64628558-35B8-26BA-AA1C-9AAEDE05A428 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812730: Received DISCONNECT from auto-64628558-35B8-26BA-AA1C-9AAEDE05A428
+1778812730: Client auto-64628558-35B8-26BA-AA1C-9AAEDE05A428 disconnected.
+1778812740: New connection from ::1:55664 on port 1883.
+1778812740: New client connected from ::1:55664 as auto-19E89A08-79D2-BB7B-1F64-CC2EDE4790D7 (p2, c1, k60).
+1778812740: No will message specified.
+1778812740: Sending CONNACK to auto-19E89A08-79D2-BB7B-1F64-CC2EDE4790D7 (0, 0)
+1778812740: Received PUBLISH from auto-19E89A08-79D2-BB7B-1F64-CC2EDE4790D7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812740: Received DISCONNECT from auto-19E89A08-79D2-BB7B-1F64-CC2EDE4790D7
+1778812740: Client auto-19E89A08-79D2-BB7B-1F64-CC2EDE4790D7 disconnected.
+1778812750: New connection from ::1:42432 on port 1883.
+1778812750: New client connected from ::1:42432 as auto-CFB87CD1-4BF5-69EC-CCEA-56517FD37553 (p2, c1, k60).
+1778812750: No will message specified.
+1778812750: Sending CONNACK to auto-CFB87CD1-4BF5-69EC-CCEA-56517FD37553 (0, 0)
+1778812750: Received PUBLISH from auto-CFB87CD1-4BF5-69EC-CCEA-56517FD37553 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812750: Received DISCONNECT from auto-CFB87CD1-4BF5-69EC-CCEA-56517FD37553
+1778812750: Client auto-CFB87CD1-4BF5-69EC-CCEA-56517FD37553 disconnected.
+1778812760: New connection from ::1:32902 on port 1883.
+1778812760: New client connected from ::1:32902 as auto-391F35C8-0608-F85A-EE68-B21FB17FF118 (p2, c1, k60).
+1778812760: No will message specified.
+1778812760: Sending CONNACK to auto-391F35C8-0608-F85A-EE68-B21FB17FF118 (0, 0)
+1778812760: Received PUBLISH from auto-391F35C8-0608-F85A-EE68-B21FB17FF118 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812760: Received DISCONNECT from auto-391F35C8-0608-F85A-EE68-B21FB17FF118
+1778812760: Client auto-391F35C8-0608-F85A-EE68-B21FB17FF118 disconnected.
+1778812770: New connection from ::1:55722 on port 1883.
+1778812770: New client connected from ::1:55722 as auto-1F715100-3161-DBAC-D8DA-A55B6E8982B3 (p2, c1, k60).
+1778812770: No will message specified.
+1778812770: Sending CONNACK to auto-1F715100-3161-DBAC-D8DA-A55B6E8982B3 (0, 0)
+1778812770: Received PUBLISH from auto-1F715100-3161-DBAC-D8DA-A55B6E8982B3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812770: Received DISCONNECT from auto-1F715100-3161-DBAC-D8DA-A55B6E8982B3
+1778812770: Client auto-1F715100-3161-DBAC-D8DA-A55B6E8982B3 disconnected.
+1778812774: Received PINGREQ from smartpf-backend
+1778812774: Sending PINGRESP to smartpf-backend
+1778812780: New connection from ::1:57618 on port 1883.
+1778812780: New client connected from ::1:57618 as auto-835BC91B-588C-A870-B9FB-D707C47B748C (p2, c1, k60).
+1778812780: No will message specified.
+1778812780: Sending CONNACK to auto-835BC91B-588C-A870-B9FB-D707C47B748C (0, 0)
+1778812780: Received PUBLISH from auto-835BC91B-588C-A870-B9FB-D707C47B748C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812780: Received DISCONNECT from auto-835BC91B-588C-A870-B9FB-D707C47B748C
+1778812780: Client auto-835BC91B-588C-A870-B9FB-D707C47B748C disconnected.
+1778812790: New connection from ::1:60752 on port 1883.
+1778812790: New client connected from ::1:60752 as auto-52880A2C-42FF-E9EA-A0AC-1A9F1C270557 (p2, c1, k60).
+1778812790: No will message specified.
+1778812790: Sending CONNACK to auto-52880A2C-42FF-E9EA-A0AC-1A9F1C270557 (0, 0)
+1778812790: Received PUBLISH from auto-52880A2C-42FF-E9EA-A0AC-1A9F1C270557 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812790: Received DISCONNECT from auto-52880A2C-42FF-E9EA-A0AC-1A9F1C270557
+1778812790: Client auto-52880A2C-42FF-E9EA-A0AC-1A9F1C270557 disconnected.
+1778812800: New connection from ::1:54222 on port 1883.
+1778812800: New client connected from ::1:54222 as auto-FD8A35EB-0E60-6A17-330F-5CE41229CA08 (p2, c1, k60).
+1778812800: No will message specified.
+1778812800: Sending CONNACK to auto-FD8A35EB-0E60-6A17-330F-5CE41229CA08 (0, 0)
+1778812800: Received PUBLISH from auto-FD8A35EB-0E60-6A17-330F-5CE41229CA08 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812800: Received DISCONNECT from auto-FD8A35EB-0E60-6A17-330F-5CE41229CA08
+1778812800: Client auto-FD8A35EB-0E60-6A17-330F-5CE41229CA08 disconnected.
+1778812810: New connection from ::1:55320 on port 1883.
+1778812810: New client connected from ::1:55320 as auto-AF295BA6-BCB4-CD7A-B2A5-0843E639A106 (p2, c1, k60).
+1778812810: No will message specified.
+1778812810: Sending CONNACK to auto-AF295BA6-BCB4-CD7A-B2A5-0843E639A106 (0, 0)
+1778812810: Received PUBLISH from auto-AF295BA6-BCB4-CD7A-B2A5-0843E639A106 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812810: Received DISCONNECT from auto-AF295BA6-BCB4-CD7A-B2A5-0843E639A106
+1778812810: Client auto-AF295BA6-BCB4-CD7A-B2A5-0843E639A106 disconnected.
+1778812820: New connection from ::1:43110 on port 1883.
+1778812820: New client connected from ::1:43110 as auto-A2FC5871-E503-A108-E61F-2ACB4B4B32E3 (p2, c1, k60).
+1778812820: No will message specified.
+1778812820: Sending CONNACK to auto-A2FC5871-E503-A108-E61F-2ACB4B4B32E3 (0, 0)
+1778812820: Received PUBLISH from auto-A2FC5871-E503-A108-E61F-2ACB4B4B32E3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812820: Received DISCONNECT from auto-A2FC5871-E503-A108-E61F-2ACB4B4B32E3
+1778812820: Client auto-A2FC5871-E503-A108-E61F-2ACB4B4B32E3 disconnected.
+1778812830: New connection from ::1:52946 on port 1883.
+1778812830: New client connected from ::1:52946 as auto-7E17D289-7BE3-2F38-8576-4C7D84FCABED (p2, c1, k60).
+1778812830: No will message specified.
+1778812830: Sending CONNACK to auto-7E17D289-7BE3-2F38-8576-4C7D84FCABED (0, 0)
+1778812830: Received PUBLISH from auto-7E17D289-7BE3-2F38-8576-4C7D84FCABED (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812830: Received DISCONNECT from auto-7E17D289-7BE3-2F38-8576-4C7D84FCABED
+1778812830: Client auto-7E17D289-7BE3-2F38-8576-4C7D84FCABED disconnected.
+1778812834: Received PINGREQ from smartpf-backend
+1778812834: Sending PINGRESP to smartpf-backend
+1778812840: New connection from ::1:36454 on port 1883.
+1778812840: New client connected from ::1:36454 as auto-3670B9D7-3495-E651-7E4A-E3826D75A237 (p2, c1, k60).
+1778812840: No will message specified.
+1778812840: Sending CONNACK to auto-3670B9D7-3495-E651-7E4A-E3826D75A237 (0, 0)
+1778812840: Received PUBLISH from auto-3670B9D7-3495-E651-7E4A-E3826D75A237 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812840: Received DISCONNECT from auto-3670B9D7-3495-E651-7E4A-E3826D75A237
+1778812840: Client auto-3670B9D7-3495-E651-7E4A-E3826D75A237 disconnected.
+1778812850: New connection from ::1:38598 on port 1883.
+1778812850: New client connected from ::1:38598 as auto-18E5A116-A2B0-7A04-D4B4-4011E3D7D25C (p2, c1, k60).
+1778812850: No will message specified.
+1778812850: Sending CONNACK to auto-18E5A116-A2B0-7A04-D4B4-4011E3D7D25C (0, 0)
+1778812850: Received PUBLISH from auto-18E5A116-A2B0-7A04-D4B4-4011E3D7D25C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812850: Received DISCONNECT from auto-18E5A116-A2B0-7A04-D4B4-4011E3D7D25C
+1778812850: Client auto-18E5A116-A2B0-7A04-D4B4-4011E3D7D25C disconnected.
+1778812860: New connection from ::1:49896 on port 1883.
+1778812860: New client connected from ::1:49896 as auto-C9085E87-8C46-817F-0BD1-8B5FFED8FD16 (p2, c1, k60).
+1778812860: No will message specified.
+1778812860: Sending CONNACK to auto-C9085E87-8C46-817F-0BD1-8B5FFED8FD16 (0, 0)
+1778812860: Received PUBLISH from auto-C9085E87-8C46-817F-0BD1-8B5FFED8FD16 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812860: Received DISCONNECT from auto-C9085E87-8C46-817F-0BD1-8B5FFED8FD16
+1778812860: Client auto-C9085E87-8C46-817F-0BD1-8B5FFED8FD16 disconnected.
+1778812870: New connection from ::1:38434 on port 1883.
+1778812870: New client connected from ::1:38434 as auto-9DD8A4AC-DA53-876A-B877-77CA4061528C (p2, c1, k60).
+1778812870: No will message specified.
+1778812870: Sending CONNACK to auto-9DD8A4AC-DA53-876A-B877-77CA4061528C (0, 0)
+1778812870: Received PUBLISH from auto-9DD8A4AC-DA53-876A-B877-77CA4061528C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812870: Received DISCONNECT from auto-9DD8A4AC-DA53-876A-B877-77CA4061528C
+1778812870: Client auto-9DD8A4AC-DA53-876A-B877-77CA4061528C disconnected.
+1778812880: New connection from ::1:41778 on port 1883.
+1778812880: New client connected from ::1:41778 as auto-2E0292C8-D792-6908-5D54-0BC1A940C226 (p2, c1, k60).
+1778812880: No will message specified.
+1778812880: Sending CONNACK to auto-2E0292C8-D792-6908-5D54-0BC1A940C226 (0, 0)
+1778812880: Received PUBLISH from auto-2E0292C8-D792-6908-5D54-0BC1A940C226 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812880: Received DISCONNECT from auto-2E0292C8-D792-6908-5D54-0BC1A940C226
+1778812880: Client auto-2E0292C8-D792-6908-5D54-0BC1A940C226 disconnected.
+1778812890: New connection from ::1:57144 on port 1883.
+1778812890: New client connected from ::1:57144 as auto-7BCE41E1-F42E-9142-3943-FF858BCDC305 (p2, c1, k60).
+1778812890: No will message specified.
+1778812890: Sending CONNACK to auto-7BCE41E1-F42E-9142-3943-FF858BCDC305 (0, 0)
+1778812890: Received PUBLISH from auto-7BCE41E1-F42E-9142-3943-FF858BCDC305 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812890: Received DISCONNECT from auto-7BCE41E1-F42E-9142-3943-FF858BCDC305
+1778812890: Client auto-7BCE41E1-F42E-9142-3943-FF858BCDC305 disconnected.
+1778812894: Received PINGREQ from smartpf-backend
+1778812894: Sending PINGRESP to smartpf-backend
+1778812900: New connection from ::1:47860 on port 1883.
+1778812900: New client connected from ::1:47860 as auto-7FFD0382-426E-2942-163A-BB7EC063CC99 (p2, c1, k60).
+1778812900: No will message specified.
+1778812900: Sending CONNACK to auto-7FFD0382-426E-2942-163A-BB7EC063CC99 (0, 0)
+1778812900: Received PUBLISH from auto-7FFD0382-426E-2942-163A-BB7EC063CC99 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812900: Received DISCONNECT from auto-7FFD0382-426E-2942-163A-BB7EC063CC99
+1778812900: Client auto-7FFD0382-426E-2942-163A-BB7EC063CC99 disconnected.
+1778812911: New connection from ::1:57714 on port 1883.
+1778812911: New client connected from ::1:57714 as auto-0EFC5256-A4F0-62E1-D4A3-FEC6E456665E (p2, c1, k60).
+1778812911: No will message specified.
+1778812911: Sending CONNACK to auto-0EFC5256-A4F0-62E1-D4A3-FEC6E456665E (0, 0)
+1778812911: Received PUBLISH from auto-0EFC5256-A4F0-62E1-D4A3-FEC6E456665E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812911: Received DISCONNECT from auto-0EFC5256-A4F0-62E1-D4A3-FEC6E456665E
+1778812911: Client auto-0EFC5256-A4F0-62E1-D4A3-FEC6E456665E disconnected.
+1778812921: New connection from ::1:36840 on port 1883.
+1778812921: New client connected from ::1:36840 as auto-B9D3F86A-CCD0-E6E8-631C-49453B7B3D3D (p2, c1, k60).
+1778812921: No will message specified.
+1778812921: Sending CONNACK to auto-B9D3F86A-CCD0-E6E8-631C-49453B7B3D3D (0, 0)
+1778812921: Received PUBLISH from auto-B9D3F86A-CCD0-E6E8-631C-49453B7B3D3D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812921: Received DISCONNECT from auto-B9D3F86A-CCD0-E6E8-631C-49453B7B3D3D
+1778812921: Client auto-B9D3F86A-CCD0-E6E8-631C-49453B7B3D3D disconnected.
+1778812931: New connection from ::1:58862 on port 1883.
+1778812931: New client connected from ::1:58862 as auto-5DE6AB5B-F8E3-A68A-F053-EF309F2C51E6 (p2, c1, k60).
+1778812931: No will message specified.
+1778812931: Sending CONNACK to auto-5DE6AB5B-F8E3-A68A-F053-EF309F2C51E6 (0, 0)
+1778812931: Received PUBLISH from auto-5DE6AB5B-F8E3-A68A-F053-EF309F2C51E6 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812931: Received DISCONNECT from auto-5DE6AB5B-F8E3-A68A-F053-EF309F2C51E6
+1778812931: Client auto-5DE6AB5B-F8E3-A68A-F053-EF309F2C51E6 disconnected.
+1778812941: New connection from ::1:34118 on port 1883.
+1778812941: New client connected from ::1:34118 as auto-71CB9CA2-9E12-62CF-9376-BF421D9CF9C7 (p2, c1, k60).
+1778812941: No will message specified.
+1778812941: Sending CONNACK to auto-71CB9CA2-9E12-62CF-9376-BF421D9CF9C7 (0, 0)
+1778812941: Received PUBLISH from auto-71CB9CA2-9E12-62CF-9376-BF421D9CF9C7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812941: Received DISCONNECT from auto-71CB9CA2-9E12-62CF-9376-BF421D9CF9C7
+1778812941: Client auto-71CB9CA2-9E12-62CF-9376-BF421D9CF9C7 disconnected.
+1778812951: New connection from ::1:35616 on port 1883.
+1778812951: New client connected from ::1:35616 as auto-60389B3A-6C56-72E9-46F9-1ECAC7B02570 (p2, c1, k60).
+1778812951: No will message specified.
+1778812951: Sending CONNACK to auto-60389B3A-6C56-72E9-46F9-1ECAC7B02570 (0, 0)
+1778812951: Received PUBLISH from auto-60389B3A-6C56-72E9-46F9-1ECAC7B02570 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812951: Received DISCONNECT from auto-60389B3A-6C56-72E9-46F9-1ECAC7B02570
+1778812951: Client auto-60389B3A-6C56-72E9-46F9-1ECAC7B02570 disconnected.
+1778812954: Received PINGREQ from smartpf-backend
+1778812954: Sending PINGRESP to smartpf-backend
+1778812961: New connection from ::1:39520 on port 1883.
+1778812961: New client connected from ::1:39520 as auto-E980C55A-DCCD-D747-415B-EB781707BF78 (p2, c1, k60).
+1778812961: No will message specified.
+1778812961: Sending CONNACK to auto-E980C55A-DCCD-D747-415B-EB781707BF78 (0, 0)
+1778812961: Received PUBLISH from auto-E980C55A-DCCD-D747-415B-EB781707BF78 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812961: Received DISCONNECT from auto-E980C55A-DCCD-D747-415B-EB781707BF78
+1778812961: Client auto-E980C55A-DCCD-D747-415B-EB781707BF78 disconnected.
+1778812971: New connection from ::1:35022 on port 1883.
+1778812971: New client connected from ::1:35022 as auto-3D1E609A-DA69-2468-018E-883E9DA16A19 (p2, c1, k60).
+1778812971: No will message specified.
+1778812971: Sending CONNACK to auto-3D1E609A-DA69-2468-018E-883E9DA16A19 (0, 0)
+1778812971: Received PUBLISH from auto-3D1E609A-DA69-2468-018E-883E9DA16A19 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812971: Received DISCONNECT from auto-3D1E609A-DA69-2468-018E-883E9DA16A19
+1778812971: Client auto-3D1E609A-DA69-2468-018E-883E9DA16A19 disconnected.
+1778812981: New connection from ::1:32880 on port 1883.
+1778812981: New client connected from ::1:32880 as auto-EFE11553-5F7B-1B30-1142-E0E8D599087D (p2, c1, k60).
+1778812981: No will message specified.
+1778812981: Sending CONNACK to auto-EFE11553-5F7B-1B30-1142-E0E8D599087D (0, 0)
+1778812981: Received PUBLISH from auto-EFE11553-5F7B-1B30-1142-E0E8D599087D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812981: Received DISCONNECT from auto-EFE11553-5F7B-1B30-1142-E0E8D599087D
+1778812981: Client auto-EFE11553-5F7B-1B30-1142-E0E8D599087D disconnected.
+1778812991: New connection from ::1:38518 on port 1883.
+1778812991: New client connected from ::1:38518 as auto-B7B4C960-97B1-9244-7E35-28FC38C47C19 (p2, c1, k60).
+1778812991: No will message specified.
+1778812991: Sending CONNACK to auto-B7B4C960-97B1-9244-7E35-28FC38C47C19 (0, 0)
+1778812991: Received PUBLISH from auto-B7B4C960-97B1-9244-7E35-28FC38C47C19 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778812991: Received DISCONNECT from auto-B7B4C960-97B1-9244-7E35-28FC38C47C19
+1778812991: Client auto-B7B4C960-97B1-9244-7E35-28FC38C47C19 disconnected.
+1778813001: New connection from ::1:36002 on port 1883.
+1778813001: New client connected from ::1:36002 as auto-0EBDC32D-9DAD-3FD2-1C14-4745F0CE6ADF (p2, c1, k60).
+1778813001: No will message specified.
+1778813001: Sending CONNACK to auto-0EBDC32D-9DAD-3FD2-1C14-4745F0CE6ADF (0, 0)
+1778813001: Received PUBLISH from auto-0EBDC32D-9DAD-3FD2-1C14-4745F0CE6ADF (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813001: Received DISCONNECT from auto-0EBDC32D-9DAD-3FD2-1C14-4745F0CE6ADF
+1778813001: Client auto-0EBDC32D-9DAD-3FD2-1C14-4745F0CE6ADF disconnected.
+1778813011: New connection from ::1:45662 on port 1883.
+1778813011: New client connected from ::1:45662 as auto-698910A1-144A-3DFF-0765-B960B8482B6B (p2, c1, k60).
+1778813011: No will message specified.
+1778813011: Sending CONNACK to auto-698910A1-144A-3DFF-0765-B960B8482B6B (0, 0)
+1778813011: Received PUBLISH from auto-698910A1-144A-3DFF-0765-B960B8482B6B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813011: Received DISCONNECT from auto-698910A1-144A-3DFF-0765-B960B8482B6B
+1778813011: Client auto-698910A1-144A-3DFF-0765-B960B8482B6B disconnected.
+1778813014: Received PINGREQ from smartpf-backend
+1778813014: Sending PINGRESP to smartpf-backend
+1778813021: New connection from ::1:37826 on port 1883.
+1778813021: New client connected from ::1:37826 as auto-89C63541-EA9B-AC06-5CFF-B1212DA2EDB3 (p2, c1, k60).
+1778813021: No will message specified.
+1778813021: Sending CONNACK to auto-89C63541-EA9B-AC06-5CFF-B1212DA2EDB3 (0, 0)
+1778813021: Received PUBLISH from auto-89C63541-EA9B-AC06-5CFF-B1212DA2EDB3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813021: Received DISCONNECT from auto-89C63541-EA9B-AC06-5CFF-B1212DA2EDB3
+1778813021: Client auto-89C63541-EA9B-AC06-5CFF-B1212DA2EDB3 disconnected.
+1778813031: New connection from ::1:43182 on port 1883.
+1778813031: New client connected from ::1:43182 as auto-587C8AC5-75E1-FDCC-FF6F-F0006ADAA0A7 (p2, c1, k60).
+1778813031: No will message specified.
+1778813031: Sending CONNACK to auto-587C8AC5-75E1-FDCC-FF6F-F0006ADAA0A7 (0, 0)
+1778813031: Received PUBLISH from auto-587C8AC5-75E1-FDCC-FF6F-F0006ADAA0A7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813031: Received DISCONNECT from auto-587C8AC5-75E1-FDCC-FF6F-F0006ADAA0A7
+1778813031: Client auto-587C8AC5-75E1-FDCC-FF6F-F0006ADAA0A7 disconnected.
+1778813041: New connection from ::1:40668 on port 1883.
+1778813041: New client connected from ::1:40668 as auto-206CC006-A7D2-1092-8CB3-C8B2FB351793 (p2, c1, k60).
+1778813041: No will message specified.
+1778813041: Sending CONNACK to auto-206CC006-A7D2-1092-8CB3-C8B2FB351793 (0, 0)
+1778813041: Received PUBLISH from auto-206CC006-A7D2-1092-8CB3-C8B2FB351793 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813041: Received DISCONNECT from auto-206CC006-A7D2-1092-8CB3-C8B2FB351793
+1778813041: Client auto-206CC006-A7D2-1092-8CB3-C8B2FB351793 disconnected.
+1778813051: New connection from ::1:34176 on port 1883.
+1778813051: New client connected from ::1:34176 as auto-A76808DC-6C67-039D-817B-37BEC5299034 (p2, c1, k60).
+1778813051: No will message specified.
+1778813051: Sending CONNACK to auto-A76808DC-6C67-039D-817B-37BEC5299034 (0, 0)
+1778813051: Received PUBLISH from auto-A76808DC-6C67-039D-817B-37BEC5299034 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813051: Received DISCONNECT from auto-A76808DC-6C67-039D-817B-37BEC5299034
+1778813051: Client auto-A76808DC-6C67-039D-817B-37BEC5299034 disconnected.
+1778813061: New connection from ::1:49262 on port 1883.
+1778813061: New client connected from ::1:49262 as auto-6437BE02-7E2D-3E3F-C826-0D7AC101CB19 (p2, c1, k60).
+1778813061: No will message specified.
+1778813061: Sending CONNACK to auto-6437BE02-7E2D-3E3F-C826-0D7AC101CB19 (0, 0)
+1778813061: Received PUBLISH from auto-6437BE02-7E2D-3E3F-C826-0D7AC101CB19 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813061: Received DISCONNECT from auto-6437BE02-7E2D-3E3F-C826-0D7AC101CB19
+1778813061: Client auto-6437BE02-7E2D-3E3F-C826-0D7AC101CB19 disconnected.
+1778813071: New connection from ::1:45014 on port 1883.
+1778813071: New client connected from ::1:45014 as auto-74BB4E12-A5F3-B4F8-BD91-6B266BAD67DC (p2, c1, k60).
+1778813071: No will message specified.
+1778813071: Sending CONNACK to auto-74BB4E12-A5F3-B4F8-BD91-6B266BAD67DC (0, 0)
+1778813071: Received PUBLISH from auto-74BB4E12-A5F3-B4F8-BD91-6B266BAD67DC (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813071: Received DISCONNECT from auto-74BB4E12-A5F3-B4F8-BD91-6B266BAD67DC
+1778813071: Client auto-74BB4E12-A5F3-B4F8-BD91-6B266BAD67DC disconnected.
+1778813074: Received PINGREQ from smartpf-backend
+1778813074: Sending PINGRESP to smartpf-backend
+1778813081: New connection from ::1:46712 on port 1883.
+1778813081: New client connected from ::1:46712 as auto-0E567FC4-514C-CA5B-3F6E-05DFBC9EB8C2 (p2, c1, k60).
+1778813081: No will message specified.
+1778813081: Sending CONNACK to auto-0E567FC4-514C-CA5B-3F6E-05DFBC9EB8C2 (0, 0)
+1778813081: Received PUBLISH from auto-0E567FC4-514C-CA5B-3F6E-05DFBC9EB8C2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813081: Received DISCONNECT from auto-0E567FC4-514C-CA5B-3F6E-05DFBC9EB8C2
+1778813081: Client auto-0E567FC4-514C-CA5B-3F6E-05DFBC9EB8C2 disconnected.
+1778813091: New connection from ::1:33560 on port 1883.
+1778813091: New client connected from ::1:33560 as auto-2CBCD284-3DB8-E498-F014-4CB312C82598 (p2, c1, k60).
+1778813091: No will message specified.
+1778813091: Sending CONNACK to auto-2CBCD284-3DB8-E498-F014-4CB312C82598 (0, 0)
+1778813091: Received PUBLISH from auto-2CBCD284-3DB8-E498-F014-4CB312C82598 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813091: Received DISCONNECT from auto-2CBCD284-3DB8-E498-F014-4CB312C82598
+1778813091: Client auto-2CBCD284-3DB8-E498-F014-4CB312C82598 disconnected.
+1778813101: New connection from ::1:48254 on port 1883.
+1778813101: New client connected from ::1:48254 as auto-A4A3B8E8-5A93-FC87-84BB-4DB5CA22D078 (p2, c1, k60).
+1778813101: No will message specified.
+1778813101: Sending CONNACK to auto-A4A3B8E8-5A93-FC87-84BB-4DB5CA22D078 (0, 0)
+1778813101: Received PUBLISH from auto-A4A3B8E8-5A93-FC87-84BB-4DB5CA22D078 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813101: Received DISCONNECT from auto-A4A3B8E8-5A93-FC87-84BB-4DB5CA22D078
+1778813101: Client auto-A4A3B8E8-5A93-FC87-84BB-4DB5CA22D078 disconnected.
+1778813111: New connection from ::1:45880 on port 1883.
+1778813111: New client connected from ::1:45880 as auto-1D1D61C4-776D-BDAF-96DC-166339B88FCE (p2, c1, k60).
+1778813111: No will message specified.
+1778813111: Sending CONNACK to auto-1D1D61C4-776D-BDAF-96DC-166339B88FCE (0, 0)
+1778813111: Received PUBLISH from auto-1D1D61C4-776D-BDAF-96DC-166339B88FCE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813111: Received DISCONNECT from auto-1D1D61C4-776D-BDAF-96DC-166339B88FCE
+1778813111: Client auto-1D1D61C4-776D-BDAF-96DC-166339B88FCE disconnected.
+1778813121: New connection from ::1:50348 on port 1883.
+1778813121: New client connected from ::1:50348 as auto-A2FF47EA-398F-2F66-3093-EF7AD7DB4780 (p2, c1, k60).
+1778813121: No will message specified.
+1778813121: Sending CONNACK to auto-A2FF47EA-398F-2F66-3093-EF7AD7DB4780 (0, 0)
+1778813121: Received PUBLISH from auto-A2FF47EA-398F-2F66-3093-EF7AD7DB4780 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813121: Received DISCONNECT from auto-A2FF47EA-398F-2F66-3093-EF7AD7DB4780
+1778813121: Client auto-A2FF47EA-398F-2F66-3093-EF7AD7DB4780 disconnected.
+1778813131: New connection from ::1:42634 on port 1883.
+1778813131: New client connected from ::1:42634 as auto-5E55D316-83B1-8A0B-C9AB-AB9849EC9E04 (p2, c1, k60).
+1778813131: No will message specified.
+1778813131: Sending CONNACK to auto-5E55D316-83B1-8A0B-C9AB-AB9849EC9E04 (0, 0)
+1778813131: Received PUBLISH from auto-5E55D316-83B1-8A0B-C9AB-AB9849EC9E04 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813131: Received DISCONNECT from auto-5E55D316-83B1-8A0B-C9AB-AB9849EC9E04
+1778813131: Client auto-5E55D316-83B1-8A0B-C9AB-AB9849EC9E04 disconnected.
+1778813134: Received PINGREQ from smartpf-backend
+1778813134: Sending PINGRESP to smartpf-backend
+1778813142: New connection from ::1:44480 on port 1883.
+1778813142: New client connected from ::1:44480 as auto-E050BB54-C2BE-E8C2-3740-B1CB2EDC6711 (p2, c1, k60).
+1778813142: No will message specified.
+1778813142: Sending CONNACK to auto-E050BB54-C2BE-E8C2-3740-B1CB2EDC6711 (0, 0)
+1778813142: Received PUBLISH from auto-E050BB54-C2BE-E8C2-3740-B1CB2EDC6711 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813142: Received DISCONNECT from auto-E050BB54-C2BE-E8C2-3740-B1CB2EDC6711
+1778813142: Client auto-E050BB54-C2BE-E8C2-3740-B1CB2EDC6711 disconnected.
+1778813151: New connection from ::1:35968 on port 1883.
+1778813151: New client connected from ::1:35968 as auto-A01D5CDE-92B0-4E7B-C859-E22C6E838405 (p2, c1, k60).
+1778813151: No will message specified.
+1778813151: Sending CONNACK to auto-A01D5CDE-92B0-4E7B-C859-E22C6E838405 (0, 0)
+1778813151: Received PUBLISH from auto-A01D5CDE-92B0-4E7B-C859-E22C6E838405 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813151: Received DISCONNECT from auto-A01D5CDE-92B0-4E7B-C859-E22C6E838405
+1778813151: Client auto-A01D5CDE-92B0-4E7B-C859-E22C6E838405 disconnected.
+1778813162: New connection from ::1:57588 on port 1883.
+1778813162: New client connected from ::1:57588 as auto-78A05B55-6276-D5E8-8451-D07E61CCCD46 (p2, c1, k60).
+1778813162: No will message specified.
+1778813162: Sending CONNACK to auto-78A05B55-6276-D5E8-8451-D07E61CCCD46 (0, 0)
+1778813162: Received PUBLISH from auto-78A05B55-6276-D5E8-8451-D07E61CCCD46 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813162: Received DISCONNECT from auto-78A05B55-6276-D5E8-8451-D07E61CCCD46
+1778813162: Client auto-78A05B55-6276-D5E8-8451-D07E61CCCD46 disconnected.
+1778813172: New connection from ::1:57380 on port 1883.
+1778813172: New client connected from ::1:57380 as auto-1431A835-6383-0ABD-0668-7061717A63A5 (p2, c1, k60).
+1778813172: No will message specified.
+1778813172: Sending CONNACK to auto-1431A835-6383-0ABD-0668-7061717A63A5 (0, 0)
+1778813172: Received PUBLISH from auto-1431A835-6383-0ABD-0668-7061717A63A5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813172: Received DISCONNECT from auto-1431A835-6383-0ABD-0668-7061717A63A5
+1778813172: Client auto-1431A835-6383-0ABD-0668-7061717A63A5 disconnected.
+1778813182: New connection from ::1:42268 on port 1883.
+1778813182: New client connected from ::1:42268 as auto-D26C7C6E-1644-A078-6066-33505815C6F9 (p2, c1, k60).
+1778813182: No will message specified.
+1778813182: Sending CONNACK to auto-D26C7C6E-1644-A078-6066-33505815C6F9 (0, 0)
+1778813182: Received PUBLISH from auto-D26C7C6E-1644-A078-6066-33505815C6F9 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813182: Received DISCONNECT from auto-D26C7C6E-1644-A078-6066-33505815C6F9
+1778813182: Client auto-D26C7C6E-1644-A078-6066-33505815C6F9 disconnected.
+1778813192: New connection from ::1:45590 on port 1883.
+1778813192: New client connected from ::1:45590 as auto-7664CC99-6CF1-1314-FA0A-3B2E727C81C3 (p2, c1, k60).
+1778813192: No will message specified.
+1778813192: Sending CONNACK to auto-7664CC99-6CF1-1314-FA0A-3B2E727C81C3 (0, 0)
+1778813192: Received PUBLISH from auto-7664CC99-6CF1-1314-FA0A-3B2E727C81C3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813192: Received DISCONNECT from auto-7664CC99-6CF1-1314-FA0A-3B2E727C81C3
+1778813192: Client auto-7664CC99-6CF1-1314-FA0A-3B2E727C81C3 disconnected.
+1778813193: Received PINGREQ from smartpf-backend
+1778813193: Sending PINGRESP to smartpf-backend
+1778813202: New connection from ::1:46004 on port 1883.
+1778813202: New client connected from ::1:46004 as auto-6C2BD99C-3109-089A-24AF-E9E6A8226BB7 (p2, c1, k60).
+1778813202: No will message specified.
+1778813202: Sending CONNACK to auto-6C2BD99C-3109-089A-24AF-E9E6A8226BB7 (0, 0)
+1778813202: Received PUBLISH from auto-6C2BD99C-3109-089A-24AF-E9E6A8226BB7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813202: Received DISCONNECT from auto-6C2BD99C-3109-089A-24AF-E9E6A8226BB7
+1778813202: Client auto-6C2BD99C-3109-089A-24AF-E9E6A8226BB7 disconnected.
+1778813212: New connection from ::1:52330 on port 1883.
+1778813212: New client connected from ::1:52330 as auto-C8DFFDD7-2FD8-6BD0-5FC4-8C58AE151D07 (p2, c1, k60).
+1778813212: No will message specified.
+1778813212: Sending CONNACK to auto-C8DFFDD7-2FD8-6BD0-5FC4-8C58AE151D07 (0, 0)
+1778813212: Received PUBLISH from auto-C8DFFDD7-2FD8-6BD0-5FC4-8C58AE151D07 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813212: Received DISCONNECT from auto-C8DFFDD7-2FD8-6BD0-5FC4-8C58AE151D07
+1778813212: Client auto-C8DFFDD7-2FD8-6BD0-5FC4-8C58AE151D07 disconnected.
+1778813222: New connection from ::1:44436 on port 1883.
+1778813222: New client connected from ::1:44436 as auto-24BE4BCE-2CFA-5A02-4380-230A1454F91F (p2, c1, k60).
+1778813222: No will message specified.
+1778813222: Sending CONNACK to auto-24BE4BCE-2CFA-5A02-4380-230A1454F91F (0, 0)
+1778813222: Received PUBLISH from auto-24BE4BCE-2CFA-5A02-4380-230A1454F91F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813222: Received DISCONNECT from auto-24BE4BCE-2CFA-5A02-4380-230A1454F91F
+1778813222: Client auto-24BE4BCE-2CFA-5A02-4380-230A1454F91F disconnected.
+1778813232: New connection from ::1:38604 on port 1883.
+1778813232: New client connected from ::1:38604 as auto-85A678E8-E649-59CF-BE78-D03AC4F3F502 (p2, c1, k60).
+1778813232: No will message specified.
+1778813232: Sending CONNACK to auto-85A678E8-E649-59CF-BE78-D03AC4F3F502 (0, 0)
+1778813232: Received PUBLISH from auto-85A678E8-E649-59CF-BE78-D03AC4F3F502 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813232: Received DISCONNECT from auto-85A678E8-E649-59CF-BE78-D03AC4F3F502
+1778813232: Client auto-85A678E8-E649-59CF-BE78-D03AC4F3F502 disconnected.
+1778813237: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1778813242: New connection from ::1:36154 on port 1883.
+1778813242: New client connected from ::1:36154 as auto-26FEFAAE-90AD-25E1-B842-1FCDB33D8A32 (p2, c1, k60).
+1778813242: No will message specified.
+1778813242: Sending CONNACK to auto-26FEFAAE-90AD-25E1-B842-1FCDB33D8A32 (0, 0)
+1778813242: Received PUBLISH from auto-26FEFAAE-90AD-25E1-B842-1FCDB33D8A32 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813242: Received DISCONNECT from auto-26FEFAAE-90AD-25E1-B842-1FCDB33D8A32
+1778813242: Client auto-26FEFAAE-90AD-25E1-B842-1FCDB33D8A32 disconnected.
+1778813252: New connection from ::1:33396 on port 1883.
+1778813252: New client connected from ::1:33396 as auto-923B5FAB-2AE9-5534-CFD8-367EFC0714CC (p2, c1, k60).
+1778813252: No will message specified.
+1778813252: Sending CONNACK to auto-923B5FAB-2AE9-5534-CFD8-367EFC0714CC (0, 0)
+1778813252: Received PUBLISH from auto-923B5FAB-2AE9-5534-CFD8-367EFC0714CC (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813252: Received DISCONNECT from auto-923B5FAB-2AE9-5534-CFD8-367EFC0714CC
+1778813252: Client auto-923B5FAB-2AE9-5534-CFD8-367EFC0714CC disconnected.
+1778813253: Received PINGREQ from smartpf-backend
+1778813253: Sending PINGRESP to smartpf-backend
+1778813262: New connection from ::1:41204 on port 1883.
+1778813262: New client connected from ::1:41204 as auto-F1ADA787-E177-D5E8-B04F-873EC0AEAEED (p2, c1, k60).
+1778813262: No will message specified.
+1778813262: Sending CONNACK to auto-F1ADA787-E177-D5E8-B04F-873EC0AEAEED (0, 0)
+1778813262: Received PUBLISH from auto-F1ADA787-E177-D5E8-B04F-873EC0AEAEED (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813262: Received DISCONNECT from auto-F1ADA787-E177-D5E8-B04F-873EC0AEAEED
+1778813262: Client auto-F1ADA787-E177-D5E8-B04F-873EC0AEAEED disconnected.
+1778813272: New connection from ::1:53216 on port 1883.
+1778813272: New client connected from ::1:53216 as auto-815D936A-034B-D7EB-2192-DEAB563D6E4B (p2, c1, k60).
+1778813272: No will message specified.
+1778813272: Sending CONNACK to auto-815D936A-034B-D7EB-2192-DEAB563D6E4B (0, 0)
+1778813272: Received PUBLISH from auto-815D936A-034B-D7EB-2192-DEAB563D6E4B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813272: Received DISCONNECT from auto-815D936A-034B-D7EB-2192-DEAB563D6E4B
+1778813272: Client auto-815D936A-034B-D7EB-2192-DEAB563D6E4B disconnected.
+1778813282: New connection from ::1:34258 on port 1883.
+1778813282: New client connected from ::1:34258 as auto-D44978C2-80AC-8C1D-22A5-208013DD6D11 (p2, c1, k60).
+1778813282: No will message specified.
+1778813282: Sending CONNACK to auto-D44978C2-80AC-8C1D-22A5-208013DD6D11 (0, 0)
+1778813282: Received PUBLISH from auto-D44978C2-80AC-8C1D-22A5-208013DD6D11 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813282: Received DISCONNECT from auto-D44978C2-80AC-8C1D-22A5-208013DD6D11
+1778813282: Client auto-D44978C2-80AC-8C1D-22A5-208013DD6D11 disconnected.
+1778813292: New connection from ::1:35916 on port 1883.
+1778813292: New client connected from ::1:35916 as auto-520E82FD-B165-F63C-47BC-2A37248901F5 (p2, c1, k60).
+1778813292: No will message specified.
+1778813292: Sending CONNACK to auto-520E82FD-B165-F63C-47BC-2A37248901F5 (0, 0)
+1778813292: Received PUBLISH from auto-520E82FD-B165-F63C-47BC-2A37248901F5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813292: Received DISCONNECT from auto-520E82FD-B165-F63C-47BC-2A37248901F5
+1778813292: Client auto-520E82FD-B165-F63C-47BC-2A37248901F5 disconnected.
+1778813302: New connection from ::1:59440 on port 1883.
+1778813302: New client connected from ::1:59440 as auto-B43C9ADF-4839-C3E6-9322-6D35DD5ADC73 (p2, c1, k60).
+1778813302: No will message specified.
+1778813302: Sending CONNACK to auto-B43C9ADF-4839-C3E6-9322-6D35DD5ADC73 (0, 0)
+1778813302: Received PUBLISH from auto-B43C9ADF-4839-C3E6-9322-6D35DD5ADC73 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813302: Received DISCONNECT from auto-B43C9ADF-4839-C3E6-9322-6D35DD5ADC73
+1778813302: Client auto-B43C9ADF-4839-C3E6-9322-6D35DD5ADC73 disconnected.
+1778813312: New connection from ::1:59638 on port 1883.
+1778813312: New client connected from ::1:59638 as auto-AF7428DB-6B16-B2C0-E815-44E45DFC93C5 (p2, c1, k60).
+1778813312: No will message specified.
+1778813312: Sending CONNACK to auto-AF7428DB-6B16-B2C0-E815-44E45DFC93C5 (0, 0)
+1778813312: Received PUBLISH from auto-AF7428DB-6B16-B2C0-E815-44E45DFC93C5 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813312: Received DISCONNECT from auto-AF7428DB-6B16-B2C0-E815-44E45DFC93C5
+1778813312: Client auto-AF7428DB-6B16-B2C0-E815-44E45DFC93C5 disconnected.
+1778813313: Received PINGREQ from smartpf-backend
+1778813313: Sending PINGRESP to smartpf-backend
+1778813322: New connection from ::1:43418 on port 1883.
+1778813322: New client connected from ::1:43418 as auto-303E1F1B-F268-E211-B1C8-F37AB2A1E1B0 (p2, c1, k60).
+1778813322: No will message specified.
+1778813322: Sending CONNACK to auto-303E1F1B-F268-E211-B1C8-F37AB2A1E1B0 (0, 0)
+1778813322: Received PUBLISH from auto-303E1F1B-F268-E211-B1C8-F37AB2A1E1B0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813322: Received DISCONNECT from auto-303E1F1B-F268-E211-B1C8-F37AB2A1E1B0
+1778813322: Client auto-303E1F1B-F268-E211-B1C8-F37AB2A1E1B0 disconnected.
+1778813332: New connection from ::1:34158 on port 1883.
+1778813332: New client connected from ::1:34158 as auto-F8F30EE0-B857-157F-A33D-C558F5E6D3CD (p2, c1, k60).
+1778813332: No will message specified.
+1778813332: Sending CONNACK to auto-F8F30EE0-B857-157F-A33D-C558F5E6D3CD (0, 0)
+1778813332: Received PUBLISH from auto-F8F30EE0-B857-157F-A33D-C558F5E6D3CD (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813332: Received DISCONNECT from auto-F8F30EE0-B857-157F-A33D-C558F5E6D3CD
+1778813332: Client auto-F8F30EE0-B857-157F-A33D-C558F5E6D3CD disconnected.
+1778813342: New connection from ::1:60172 on port 1883.
+1778813342: New client connected from ::1:60172 as auto-DA360CE8-73C1-8B1E-786C-B5ACF7F149DA (p2, c1, k60).
+1778813342: No will message specified.
+1778813342: Sending CONNACK to auto-DA360CE8-73C1-8B1E-786C-B5ACF7F149DA (0, 0)
+1778813342: Received PUBLISH from auto-DA360CE8-73C1-8B1E-786C-B5ACF7F149DA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813342: Received DISCONNECT from auto-DA360CE8-73C1-8B1E-786C-B5ACF7F149DA
+1778813342: Client auto-DA360CE8-73C1-8B1E-786C-B5ACF7F149DA disconnected.
+1778813353: New connection from ::1:40182 on port 1883.
+1778813353: New client connected from ::1:40182 as auto-2DE74CCD-48AC-D210-36BF-69E5104983ED (p2, c1, k60).
+1778813353: No will message specified.
+1778813353: Sending CONNACK to auto-2DE74CCD-48AC-D210-36BF-69E5104983ED (0, 0)
+1778813353: Received PUBLISH from auto-2DE74CCD-48AC-D210-36BF-69E5104983ED (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813353: Received DISCONNECT from auto-2DE74CCD-48AC-D210-36BF-69E5104983ED
+1778813353: Client auto-2DE74CCD-48AC-D210-36BF-69E5104983ED disconnected.
+1778813363: New connection from ::1:45814 on port 1883.
+1778813363: New client connected from ::1:45814 as auto-2CD2AF35-3B2B-3C69-7B28-71BD512CC7F3 (p2, c1, k60).
+1778813363: No will message specified.
+1778813363: Sending CONNACK to auto-2CD2AF35-3B2B-3C69-7B28-71BD512CC7F3 (0, 0)
+1778813363: Received PUBLISH from auto-2CD2AF35-3B2B-3C69-7B28-71BD512CC7F3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813363: Received DISCONNECT from auto-2CD2AF35-3B2B-3C69-7B28-71BD512CC7F3
+1778813363: Client auto-2CD2AF35-3B2B-3C69-7B28-71BD512CC7F3 disconnected.
+1778813373: New connection from ::1:46500 on port 1883.
+1778813373: New client connected from ::1:46500 as auto-5D619FE5-757E-9FE6-735A-A3FC9114A3EA (p2, c1, k60).
+1778813373: No will message specified.
+1778813373: Sending CONNACK to auto-5D619FE5-757E-9FE6-735A-A3FC9114A3EA (0, 0)
+1778813373: Received PUBLISH from auto-5D619FE5-757E-9FE6-735A-A3FC9114A3EA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813373: Received DISCONNECT from auto-5D619FE5-757E-9FE6-735A-A3FC9114A3EA
+1778813373: Client auto-5D619FE5-757E-9FE6-735A-A3FC9114A3EA disconnected.
+1778813373: Received PINGREQ from smartpf-backend
+1778813373: Sending PINGRESP to smartpf-backend
+1778813383: New connection from ::1:49336 on port 1883.
+1778813383: New client connected from ::1:49336 as auto-2C7A80DA-998C-7BD9-00C2-4762B05D5A28 (p2, c1, k60).
+1778813383: No will message specified.
+1778813383: Sending CONNACK to auto-2C7A80DA-998C-7BD9-00C2-4762B05D5A28 (0, 0)
+1778813383: Received PUBLISH from auto-2C7A80DA-998C-7BD9-00C2-4762B05D5A28 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813383: Received DISCONNECT from auto-2C7A80DA-998C-7BD9-00C2-4762B05D5A28
+1778813383: Client auto-2C7A80DA-998C-7BD9-00C2-4762B05D5A28 disconnected.
+1778813393: New connection from ::1:49222 on port 1883.
+1778813393: New client connected from ::1:49222 as auto-F0876EE2-13BE-7CC7-C265-95853DDD63D8 (p2, c1, k60).
+1778813393: No will message specified.
+1778813393: Sending CONNACK to auto-F0876EE2-13BE-7CC7-C265-95853DDD63D8 (0, 0)
+1778813393: Received PUBLISH from auto-F0876EE2-13BE-7CC7-C265-95853DDD63D8 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813393: Received DISCONNECT from auto-F0876EE2-13BE-7CC7-C265-95853DDD63D8
+1778813393: Client auto-F0876EE2-13BE-7CC7-C265-95853DDD63D8 disconnected.
+1778813403: New connection from ::1:47160 on port 1883.
+1778813403: New client connected from ::1:47160 as auto-10DB9B5D-DD58-B644-F2D4-2A630CA06F0A (p2, c1, k60).
+1778813403: No will message specified.
+1778813403: Sending CONNACK to auto-10DB9B5D-DD58-B644-F2D4-2A630CA06F0A (0, 0)
+1778813403: Received PUBLISH from auto-10DB9B5D-DD58-B644-F2D4-2A630CA06F0A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813403: Received DISCONNECT from auto-10DB9B5D-DD58-B644-F2D4-2A630CA06F0A
+1778813403: Client auto-10DB9B5D-DD58-B644-F2D4-2A630CA06F0A disconnected.
+1778813413: New connection from ::1:32880 on port 1883.
+1778813413: New client connected from ::1:32880 as auto-EFE675C0-325D-202B-DAB0-67609349BC2E (p2, c1, k60).
+1778813413: No will message specified.
+1778813413: Sending CONNACK to auto-EFE675C0-325D-202B-DAB0-67609349BC2E (0, 0)
+1778813413: Received PUBLISH from auto-EFE675C0-325D-202B-DAB0-67609349BC2E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813413: Received DISCONNECT from auto-EFE675C0-325D-202B-DAB0-67609349BC2E
+1778813413: Client auto-EFE675C0-325D-202B-DAB0-67609349BC2E disconnected.
+1778813423: New connection from ::1:56958 on port 1883.
+1778813423: New client connected from ::1:56958 as auto-5939037B-2644-862F-464E-F58E060A76F6 (p2, c1, k60).
+1778813423: No will message specified.
+1778813423: Sending CONNACK to auto-5939037B-2644-862F-464E-F58E060A76F6 (0, 0)
+1778813423: Received PUBLISH from auto-5939037B-2644-862F-464E-F58E060A76F6 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813423: Received DISCONNECT from auto-5939037B-2644-862F-464E-F58E060A76F6
+1778813423: Client auto-5939037B-2644-862F-464E-F58E060A76F6 disconnected.
+1778813433: New connection from ::1:56498 on port 1883.
+1778813433: New client connected from ::1:56498 as auto-FE146FC8-DC81-213F-D2E3-5B969D328D79 (p2, c1, k60).
+1778813433: No will message specified.
+1778813433: Sending CONNACK to auto-FE146FC8-DC81-213F-D2E3-5B969D328D79 (0, 0)
+1778813433: Received PUBLISH from auto-FE146FC8-DC81-213F-D2E3-5B969D328D79 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813433: Received DISCONNECT from auto-FE146FC8-DC81-213F-D2E3-5B969D328D79
+1778813433: Client auto-FE146FC8-DC81-213F-D2E3-5B969D328D79 disconnected.
+1778813433: Received PINGREQ from smartpf-backend
+1778813433: Sending PINGRESP to smartpf-backend
+1778813443: New connection from ::1:35176 on port 1883.
+1778813443: New client connected from ::1:35176 as auto-B4C86CC7-D7AC-387A-BCEC-8C8C2FCB7610 (p2, c1, k60).
+1778813443: No will message specified.
+1778813443: Sending CONNACK to auto-B4C86CC7-D7AC-387A-BCEC-8C8C2FCB7610 (0, 0)
+1778813443: Received PUBLISH from auto-B4C86CC7-D7AC-387A-BCEC-8C8C2FCB7610 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813443: Received DISCONNECT from auto-B4C86CC7-D7AC-387A-BCEC-8C8C2FCB7610
+1778813443: Client auto-B4C86CC7-D7AC-387A-BCEC-8C8C2FCB7610 disconnected.
+1778813453: New connection from ::1:42976 on port 1883.
+1778813453: New client connected from ::1:42976 as auto-E4404B8E-9EC7-4691-6AB2-B7FD6A423658 (p2, c1, k60).
+1778813453: No will message specified.
+1778813453: Sending CONNACK to auto-E4404B8E-9EC7-4691-6AB2-B7FD6A423658 (0, 0)
+1778813453: Received PUBLISH from auto-E4404B8E-9EC7-4691-6AB2-B7FD6A423658 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813453: Received DISCONNECT from auto-E4404B8E-9EC7-4691-6AB2-B7FD6A423658
+1778813453: Client auto-E4404B8E-9EC7-4691-6AB2-B7FD6A423658 disconnected.
+1778813463: New connection from ::1:56414 on port 1883.
+1778813463: New client connected from ::1:56414 as auto-F392E84D-A586-412C-EC66-FB96E7A73AF7 (p2, c1, k60).
+1778813463: No will message specified.
+1778813463: Sending CONNACK to auto-F392E84D-A586-412C-EC66-FB96E7A73AF7 (0, 0)
+1778813463: Received PUBLISH from auto-F392E84D-A586-412C-EC66-FB96E7A73AF7 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813463: Received DISCONNECT from auto-F392E84D-A586-412C-EC66-FB96E7A73AF7
+1778813463: Client auto-F392E84D-A586-412C-EC66-FB96E7A73AF7 disconnected.
+1778813473: New connection from ::1:38714 on port 1883.
+1778813473: New client connected from ::1:38714 as auto-D85D8300-0AC7-2DB1-D31A-3DB1444826F2 (p2, c1, k60).
+1778813473: No will message specified.
+1778813473: Sending CONNACK to auto-D85D8300-0AC7-2DB1-D31A-3DB1444826F2 (0, 0)
+1778813473: Received PUBLISH from auto-D85D8300-0AC7-2DB1-D31A-3DB1444826F2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813473: Received DISCONNECT from auto-D85D8300-0AC7-2DB1-D31A-3DB1444826F2
+1778813473: Client auto-D85D8300-0AC7-2DB1-D31A-3DB1444826F2 disconnected.
+1778813483: New connection from ::1:51060 on port 1883.
+1778813483: New client connected from ::1:51060 as auto-1281034E-1166-57EF-FA8D-90166F7C27DB (p2, c1, k60).
+1778813483: No will message specified.
+1778813483: Sending CONNACK to auto-1281034E-1166-57EF-FA8D-90166F7C27DB (0, 0)
+1778813483: Received PUBLISH from auto-1281034E-1166-57EF-FA8D-90166F7C27DB (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813483: Received DISCONNECT from auto-1281034E-1166-57EF-FA8D-90166F7C27DB
+1778813483: Client auto-1281034E-1166-57EF-FA8D-90166F7C27DB disconnected.
+1778813493: Received PINGREQ from smartpf-backend
+1778813493: Sending PINGRESP to smartpf-backend
+1778813493: New connection from ::1:35318 on port 1883.
+1778813493: New client connected from ::1:35318 as auto-5AC57F4B-A295-9393-1A3A-FE2625333524 (p2, c1, k60).
+1778813493: No will message specified.
+1778813493: Sending CONNACK to auto-5AC57F4B-A295-9393-1A3A-FE2625333524 (0, 0)
+1778813493: Received PUBLISH from auto-5AC57F4B-A295-9393-1A3A-FE2625333524 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813493: Received DISCONNECT from auto-5AC57F4B-A295-9393-1A3A-FE2625333524
+1778813493: Client auto-5AC57F4B-A295-9393-1A3A-FE2625333524 disconnected.
+1778813503: New connection from ::1:59578 on port 1883.
+1778813503: New client connected from ::1:59578 as auto-B09984B5-2E38-1F0E-0B58-FB484F6D93A0 (p2, c1, k60).
+1778813503: No will message specified.
+1778813503: Sending CONNACK to auto-B09984B5-2E38-1F0E-0B58-FB484F6D93A0 (0, 0)
+1778813503: Received PUBLISH from auto-B09984B5-2E38-1F0E-0B58-FB484F6D93A0 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813503: Received DISCONNECT from auto-B09984B5-2E38-1F0E-0B58-FB484F6D93A0
+1778813503: Client auto-B09984B5-2E38-1F0E-0B58-FB484F6D93A0 disconnected.
+1778813513: New connection from ::1:44350 on port 1883.
+1778813513: New client connected from ::1:44350 as auto-0439752F-96B6-C59D-4244-39BB1A126CE9 (p2, c1, k60).
+1778813513: No will message specified.
+1778813513: Sending CONNACK to auto-0439752F-96B6-C59D-4244-39BB1A126CE9 (0, 0)
+1778813513: Received PUBLISH from auto-0439752F-96B6-C59D-4244-39BB1A126CE9 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813513: Received DISCONNECT from auto-0439752F-96B6-C59D-4244-39BB1A126CE9
+1778813513: Client auto-0439752F-96B6-C59D-4244-39BB1A126CE9 disconnected.
+1778813523: New connection from ::1:52056 on port 1883.
+1778813523: New client connected from ::1:52056 as auto-C1559E74-A85C-02B4-B985-E6D9D6CD716D (p2, c1, k60).
+1778813523: No will message specified.
+1778813523: Sending CONNACK to auto-C1559E74-A85C-02B4-B985-E6D9D6CD716D (0, 0)
+1778813523: Received PUBLISH from auto-C1559E74-A85C-02B4-B985-E6D9D6CD716D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813523: Received DISCONNECT from auto-C1559E74-A85C-02B4-B985-E6D9D6CD716D
+1778813523: Client auto-C1559E74-A85C-02B4-B985-E6D9D6CD716D disconnected.
+1778813533: New connection from ::1:52644 on port 1883.
+1778813533: New client connected from ::1:52644 as auto-F0750FDC-BF76-7AB2-36A4-98F085EC4F94 (p2, c1, k60).
+1778813533: No will message specified.
+1778813533: Sending CONNACK to auto-F0750FDC-BF76-7AB2-36A4-98F085EC4F94 (0, 0)
+1778813533: Received PUBLISH from auto-F0750FDC-BF76-7AB2-36A4-98F085EC4F94 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813533: Received DISCONNECT from auto-F0750FDC-BF76-7AB2-36A4-98F085EC4F94
+1778813533: Client auto-F0750FDC-BF76-7AB2-36A4-98F085EC4F94 disconnected.
+1778813543: New connection from ::1:58766 on port 1883.
+1778813543: New client connected from ::1:58766 as auto-D3F7ABAB-CCF0-8000-787B-1649C219D2F3 (p2, c1, k60).
+1778813543: No will message specified.
+1778813543: Sending CONNACK to auto-D3F7ABAB-CCF0-8000-787B-1649C219D2F3 (0, 0)
+1778813543: Received PUBLISH from auto-D3F7ABAB-CCF0-8000-787B-1649C219D2F3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813543: Received DISCONNECT from auto-D3F7ABAB-CCF0-8000-787B-1649C219D2F3
+1778813543: Client auto-D3F7ABAB-CCF0-8000-787B-1649C219D2F3 disconnected.
+1778813553: Received PINGREQ from smartpf-backend
+1778813553: Sending PINGRESP to smartpf-backend
+1778813553: New connection from ::1:56706 on port 1883.
+1778813553: New client connected from ::1:56706 as auto-2480E060-CE4D-82C0-47B2-BF37C692D2C2 (p2, c1, k60).
+1778813553: No will message specified.
+1778813553: Sending CONNACK to auto-2480E060-CE4D-82C0-47B2-BF37C692D2C2 (0, 0)
+1778813553: Received PUBLISH from auto-2480E060-CE4D-82C0-47B2-BF37C692D2C2 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813553: Received DISCONNECT from auto-2480E060-CE4D-82C0-47B2-BF37C692D2C2
+1778813553: Client auto-2480E060-CE4D-82C0-47B2-BF37C692D2C2 disconnected.
+1778813563: New connection from ::1:51670 on port 1883.
+1778813563: New client connected from ::1:51670 as auto-474FAF1E-ADD8-2C07-A1DB-DC948611412D (p2, c1, k60).
+1778813563: No will message specified.
+1778813563: Sending CONNACK to auto-474FAF1E-ADD8-2C07-A1DB-DC948611412D (0, 0)
+1778813563: Received PUBLISH from auto-474FAF1E-ADD8-2C07-A1DB-DC948611412D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813563: Received DISCONNECT from auto-474FAF1E-ADD8-2C07-A1DB-DC948611412D
+1778813563: Client auto-474FAF1E-ADD8-2C07-A1DB-DC948611412D disconnected.
+1778813573: New connection from ::1:44030 on port 1883.
+1778813573: New client connected from ::1:44030 as auto-5DC21ED5-D95E-4CAA-4BB1-FA72BE6D343E (p2, c1, k60).
+1778813573: No will message specified.
+1778813573: Sending CONNACK to auto-5DC21ED5-D95E-4CAA-4BB1-FA72BE6D343E (0, 0)
+1778813573: Received PUBLISH from auto-5DC21ED5-D95E-4CAA-4BB1-FA72BE6D343E (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813573: Received DISCONNECT from auto-5DC21ED5-D95E-4CAA-4BB1-FA72BE6D343E
+1778813573: Client auto-5DC21ED5-D95E-4CAA-4BB1-FA72BE6D343E disconnected.
+1778813583: New connection from ::1:35754 on port 1883.
+1778813583: New client connected from ::1:35754 as auto-37896BFA-2C08-2D52-4C8C-D5D296464779 (p2, c1, k60).
+1778813583: No will message specified.
+1778813583: Sending CONNACK to auto-37896BFA-2C08-2D52-4C8C-D5D296464779 (0, 0)
+1778813583: Received PUBLISH from auto-37896BFA-2C08-2D52-4C8C-D5D296464779 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813583: Received DISCONNECT from auto-37896BFA-2C08-2D52-4C8C-D5D296464779
+1778813583: Client auto-37896BFA-2C08-2D52-4C8C-D5D296464779 disconnected.
+1778813593: New connection from ::1:53594 on port 1883.
+1778813593: New client connected from ::1:53594 as auto-B2EEE0BC-C7C1-F9A6-EA04-E42C2216930F (p2, c1, k60).
+1778813593: No will message specified.
+1778813593: Sending CONNACK to auto-B2EEE0BC-C7C1-F9A6-EA04-E42C2216930F (0, 0)
+1778813593: Received PUBLISH from auto-B2EEE0BC-C7C1-F9A6-EA04-E42C2216930F (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813593: Received DISCONNECT from auto-B2EEE0BC-C7C1-F9A6-EA04-E42C2216930F
+1778813593: Client auto-B2EEE0BC-C7C1-F9A6-EA04-E42C2216930F disconnected.
+1778813603: New connection from ::1:39764 on port 1883.
+1778813603: New client connected from ::1:39764 as auto-95CA6B91-5AF4-0398-282B-3A7962054687 (p2, c1, k60).
+1778813603: No will message specified.
+1778813603: Sending CONNACK to auto-95CA6B91-5AF4-0398-282B-3A7962054687 (0, 0)
+1778813603: Received PUBLISH from auto-95CA6B91-5AF4-0398-282B-3A7962054687 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813603: Received DISCONNECT from auto-95CA6B91-5AF4-0398-282B-3A7962054687
+1778813603: Client auto-95CA6B91-5AF4-0398-282B-3A7962054687 disconnected.
+1778813613: Received PINGREQ from smartpf-backend
+1778813613: Sending PINGRESP to smartpf-backend
+1778813613: New connection from ::1:40608 on port 1883.
+1778813613: New client connected from ::1:40608 as auto-2FC7725F-B627-26EB-ACB6-52CA88E65F75 (p2, c1, k60).
+1778813613: No will message specified.
+1778813613: Sending CONNACK to auto-2FC7725F-B627-26EB-ACB6-52CA88E65F75 (0, 0)
+1778813613: Received PUBLISH from auto-2FC7725F-B627-26EB-ACB6-52CA88E65F75 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813613: Received DISCONNECT from auto-2FC7725F-B627-26EB-ACB6-52CA88E65F75
+1778813613: Client auto-2FC7725F-B627-26EB-ACB6-52CA88E65F75 disconnected.
+1778813623: New connection from ::1:33080 on port 1883.
+1778813623: New client connected from ::1:33080 as auto-DCFC4B81-8193-10F1-9988-2B3D58D32997 (p2, c1, k60).
+1778813623: No will message specified.
+1778813623: Sending CONNACK to auto-DCFC4B81-8193-10F1-9988-2B3D58D32997 (0, 0)
+1778813623: Received PUBLISH from auto-DCFC4B81-8193-10F1-9988-2B3D58D32997 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813623: Received DISCONNECT from auto-DCFC4B81-8193-10F1-9988-2B3D58D32997
+1778813623: Client auto-DCFC4B81-8193-10F1-9988-2B3D58D32997 disconnected.
+1778813633: New connection from ::1:58136 on port 1883.
+1778813633: New client connected from ::1:58136 as auto-029FF754-315E-2F97-059A-C0BEDAC734AF (p2, c1, k60).
+1778813633: No will message specified.
+1778813633: Sending CONNACK to auto-029FF754-315E-2F97-059A-C0BEDAC734AF (0, 0)
+1778813633: Received PUBLISH from auto-029FF754-315E-2F97-059A-C0BEDAC734AF (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813633: Received DISCONNECT from auto-029FF754-315E-2F97-059A-C0BEDAC734AF
+1778813633: Client auto-029FF754-315E-2F97-059A-C0BEDAC734AF disconnected.
+1778813643: New connection from ::1:47188 on port 1883.
+1778813643: New client connected from ::1:47188 as auto-5155CDB6-1FDF-46F6-D4A9-B235A8C1BC93 (p2, c1, k60).
+1778813643: No will message specified.
+1778813643: Sending CONNACK to auto-5155CDB6-1FDF-46F6-D4A9-B235A8C1BC93 (0, 0)
+1778813643: Received PUBLISH from auto-5155CDB6-1FDF-46F6-D4A9-B235A8C1BC93 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813643: Received DISCONNECT from auto-5155CDB6-1FDF-46F6-D4A9-B235A8C1BC93
+1778813643: Client auto-5155CDB6-1FDF-46F6-D4A9-B235A8C1BC93 disconnected.
+1778813653: New connection from ::1:33182 on port 1883.
+1778813653: New client connected from ::1:33182 as auto-B8823372-8545-16EB-26B0-28F28B2377E1 (p2, c1, k60).
+1778813653: No will message specified.
+1778813653: Sending CONNACK to auto-B8823372-8545-16EB-26B0-28F28B2377E1 (0, 0)
+1778813653: Received PUBLISH from auto-B8823372-8545-16EB-26B0-28F28B2377E1 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813653: Received DISCONNECT from auto-B8823372-8545-16EB-26B0-28F28B2377E1
+1778813653: Client auto-B8823372-8545-16EB-26B0-28F28B2377E1 disconnected.
+1778813663: New connection from ::1:36502 on port 1883.
+1778813663: New client connected from ::1:36502 as auto-CF6409E4-56DF-A204-5679-056D5C72613A (p2, c1, k60).
+1778813663: No will message specified.
+1778813663: Sending CONNACK to auto-CF6409E4-56DF-A204-5679-056D5C72613A (0, 0)
+1778813663: Received PUBLISH from auto-CF6409E4-56DF-A204-5679-056D5C72613A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813663: Received DISCONNECT from auto-CF6409E4-56DF-A204-5679-056D5C72613A
+1778813663: Client auto-CF6409E4-56DF-A204-5679-056D5C72613A disconnected.
+1778813673: Received PINGREQ from smartpf-backend
+1778813673: Sending PINGRESP to smartpf-backend
+1778813673: New connection from ::1:56564 on port 1883.
+1778813673: New client connected from ::1:56564 as auto-3B88163E-2D8E-235C-3E93-E8462D5E0B54 (p2, c1, k60).
+1778813673: No will message specified.
+1778813673: Sending CONNACK to auto-3B88163E-2D8E-235C-3E93-E8462D5E0B54 (0, 0)
+1778813673: Received PUBLISH from auto-3B88163E-2D8E-235C-3E93-E8462D5E0B54 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813673: Received DISCONNECT from auto-3B88163E-2D8E-235C-3E93-E8462D5E0B54
+1778813673: Client auto-3B88163E-2D8E-235C-3E93-E8462D5E0B54 disconnected.
+1778813684: New connection from ::1:55054 on port 1883.
+1778813684: New client connected from ::1:55054 as auto-5204F54F-0D86-2AB6-4F1E-9F1AF9BA8174 (p2, c1, k60).
+1778813684: No will message specified.
+1778813684: Sending CONNACK to auto-5204F54F-0D86-2AB6-4F1E-9F1AF9BA8174 (0, 0)
+1778813684: Received PUBLISH from auto-5204F54F-0D86-2AB6-4F1E-9F1AF9BA8174 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813684: Received DISCONNECT from auto-5204F54F-0D86-2AB6-4F1E-9F1AF9BA8174
+1778813684: Client auto-5204F54F-0D86-2AB6-4F1E-9F1AF9BA8174 disconnected.
+1778813694: New connection from ::1:42434 on port 1883.
+1778813694: New client connected from ::1:42434 as auto-A6A83659-8CA5-5AA1-B06F-E7C7874B858C (p2, c1, k60).
+1778813694: No will message specified.
+1778813694: Sending CONNACK to auto-A6A83659-8CA5-5AA1-B06F-E7C7874B858C (0, 0)
+1778813694: Received PUBLISH from auto-A6A83659-8CA5-5AA1-B06F-E7C7874B858C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813694: Received DISCONNECT from auto-A6A83659-8CA5-5AA1-B06F-E7C7874B858C
+1778813694: Client auto-A6A83659-8CA5-5AA1-B06F-E7C7874B858C disconnected.
+1778813704: New connection from ::1:53140 on port 1883.
+1778813704: New client connected from ::1:53140 as auto-617FED12-4363-E75F-B5DF-0AACF143F0DE (p2, c1, k60).
+1778813704: No will message specified.
+1778813704: Sending CONNACK to auto-617FED12-4363-E75F-B5DF-0AACF143F0DE (0, 0)
+1778813704: Received PUBLISH from auto-617FED12-4363-E75F-B5DF-0AACF143F0DE (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813704: Received DISCONNECT from auto-617FED12-4363-E75F-B5DF-0AACF143F0DE
+1778813704: Client auto-617FED12-4363-E75F-B5DF-0AACF143F0DE disconnected.
+1778813714: New connection from ::1:56900 on port 1883.
+1778813714: New client connected from ::1:56900 as auto-DBBECB81-37FD-0A7D-4819-AE3184873F75 (p2, c1, k60).
+1778813714: No will message specified.
+1778813714: Sending CONNACK to auto-DBBECB81-37FD-0A7D-4819-AE3184873F75 (0, 0)
+1778813714: Received PUBLISH from auto-DBBECB81-37FD-0A7D-4819-AE3184873F75 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813714: Received DISCONNECT from auto-DBBECB81-37FD-0A7D-4819-AE3184873F75
+1778813714: Client auto-DBBECB81-37FD-0A7D-4819-AE3184873F75 disconnected.
+1778813724: New connection from ::1:56384 on port 1883.
+1778813724: New client connected from ::1:56384 as auto-67653CC0-CF68-AAD5-4B6B-AE26A0526DE3 (p2, c1, k60).
+1778813724: No will message specified.
+1778813724: Sending CONNACK to auto-67653CC0-CF68-AAD5-4B6B-AE26A0526DE3 (0, 0)
+1778813724: Received PUBLISH from auto-67653CC0-CF68-AAD5-4B6B-AE26A0526DE3 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813724: Received DISCONNECT from auto-67653CC0-CF68-AAD5-4B6B-AE26A0526DE3
+1778813724: Client auto-67653CC0-CF68-AAD5-4B6B-AE26A0526DE3 disconnected.
+1778813732: Received PINGREQ from smartpf-backend
+1778813732: Sending PINGRESP to smartpf-backend
+1778813734: New connection from ::1:52150 on port 1883.
+1778813734: New client connected from ::1:52150 as auto-8E0ED687-1A94-51AD-30B4-C3B22CE230BF (p2, c1, k60).
+1778813734: No will message specified.
+1778813734: Sending CONNACK to auto-8E0ED687-1A94-51AD-30B4-C3B22CE230BF (0, 0)
+1778813734: Received PUBLISH from auto-8E0ED687-1A94-51AD-30B4-C3B22CE230BF (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813734: Received DISCONNECT from auto-8E0ED687-1A94-51AD-30B4-C3B22CE230BF
+1778813734: Client auto-8E0ED687-1A94-51AD-30B4-C3B22CE230BF disconnected.
+1778813744: New connection from ::1:34010 on port 1883.
+1778813744: New client connected from ::1:34010 as auto-8DF20986-AA7A-F8CF-FC23-D4D91C2E7866 (p2, c1, k60).
+1778813744: No will message specified.
+1778813744: Sending CONNACK to auto-8DF20986-AA7A-F8CF-FC23-D4D91C2E7866 (0, 0)
+1778813744: Received PUBLISH from auto-8DF20986-AA7A-F8CF-FC23-D4D91C2E7866 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813744: Received DISCONNECT from auto-8DF20986-AA7A-F8CF-FC23-D4D91C2E7866
+1778813744: Client auto-8DF20986-AA7A-F8CF-FC23-D4D91C2E7866 disconnected.
+1778813754: New connection from ::1:41696 on port 1883.
+1778813754: New client connected from ::1:41696 as auto-EEDF13AE-F677-EFE7-9782-B4DBD33DEF89 (p2, c1, k60).
+1778813754: No will message specified.
+1778813754: Sending CONNACK to auto-EEDF13AE-F677-EFE7-9782-B4DBD33DEF89 (0, 0)
+1778813754: Received PUBLISH from auto-EEDF13AE-F677-EFE7-9782-B4DBD33DEF89 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813754: Received DISCONNECT from auto-EEDF13AE-F677-EFE7-9782-B4DBD33DEF89
+1778813754: Client auto-EEDF13AE-F677-EFE7-9782-B4DBD33DEF89 disconnected.
+1778813764: New connection from ::1:48430 on port 1883.
+1778813764: New client connected from ::1:48430 as auto-0C6BCD65-1F1E-514B-4C00-5DB7EF2AB3CC (p2, c1, k60).
+1778813764: No will message specified.
+1778813764: Sending CONNACK to auto-0C6BCD65-1F1E-514B-4C00-5DB7EF2AB3CC (0, 0)
+1778813764: Received PUBLISH from auto-0C6BCD65-1F1E-514B-4C00-5DB7EF2AB3CC (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813764: Received DISCONNECT from auto-0C6BCD65-1F1E-514B-4C00-5DB7EF2AB3CC
+1778813764: Client auto-0C6BCD65-1F1E-514B-4C00-5DB7EF2AB3CC disconnected.
+1778813774: New connection from ::1:55402 on port 1883.
+1778813774: New client connected from ::1:55402 as auto-6E544292-D1D8-F155-073C-8D1694B7991B (p2, c1, k60).
+1778813774: No will message specified.
+1778813774: Sending CONNACK to auto-6E544292-D1D8-F155-073C-8D1694B7991B (0, 0)
+1778813774: Received PUBLISH from auto-6E544292-D1D8-F155-073C-8D1694B7991B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813774: Received DISCONNECT from auto-6E544292-D1D8-F155-073C-8D1694B7991B
+1778813774: Client auto-6E544292-D1D8-F155-073C-8D1694B7991B disconnected.
+1778813784: New connection from ::1:33280 on port 1883.
+1778813784: New client connected from ::1:33280 as auto-6FF315C3-63F0-459A-0415-84382D039D9D (p2, c1, k60).
+1778813784: No will message specified.
+1778813784: Sending CONNACK to auto-6FF315C3-63F0-459A-0415-84382D039D9D (0, 0)
+1778813784: Received PUBLISH from auto-6FF315C3-63F0-459A-0415-84382D039D9D (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813784: Received DISCONNECT from auto-6FF315C3-63F0-459A-0415-84382D039D9D
+1778813784: Client auto-6FF315C3-63F0-459A-0415-84382D039D9D disconnected.
+1778813792: Received PINGREQ from smartpf-backend
+1778813792: Sending PINGRESP to smartpf-backend
+1778813794: New connection from ::1:34028 on port 1883.
+1778813794: New client connected from ::1:34028 as auto-3ACE2E33-AEDA-EBE1-A7FC-FA5979D0302B (p2, c1, k60).
+1778813794: No will message specified.
+1778813794: Sending CONNACK to auto-3ACE2E33-AEDA-EBE1-A7FC-FA5979D0302B (0, 0)
+1778813794: Received PUBLISH from auto-3ACE2E33-AEDA-EBE1-A7FC-FA5979D0302B (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813794: Received DISCONNECT from auto-3ACE2E33-AEDA-EBE1-A7FC-FA5979D0302B
+1778813794: Client auto-3ACE2E33-AEDA-EBE1-A7FC-FA5979D0302B disconnected.
+1778813804: New connection from ::1:56024 on port 1883.
+1778813804: New client connected from ::1:56024 as auto-73BB2855-646C-D1AB-203B-6462DCF1BE8C (p2, c1, k60).
+1778813804: No will message specified.
+1778813804: Sending CONNACK to auto-73BB2855-646C-D1AB-203B-6462DCF1BE8C (0, 0)
+1778813804: Received PUBLISH from auto-73BB2855-646C-D1AB-203B-6462DCF1BE8C (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813804: Received DISCONNECT from auto-73BB2855-646C-D1AB-203B-6462DCF1BE8C
+1778813804: Client auto-73BB2855-646C-D1AB-203B-6462DCF1BE8C disconnected.
+1778813814: New connection from ::1:34924 on port 1883.
+1778813814: New client connected from ::1:34924 as auto-DCC451E6-C061-2B81-050E-530CE175713A (p2, c1, k60).
+1778813814: No will message specified.
+1778813814: Sending CONNACK to auto-DCC451E6-C061-2B81-050E-530CE175713A (0, 0)
+1778813814: Received PUBLISH from auto-DCC451E6-C061-2B81-050E-530CE175713A (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813814: Received DISCONNECT from auto-DCC451E6-C061-2B81-050E-530CE175713A
+1778813814: Client auto-DCC451E6-C061-2B81-050E-530CE175713A disconnected.
+1778813824: New connection from ::1:43376 on port 1883.
+1778813824: New client connected from ::1:43376 as auto-1F1472AB-9007-2CCF-FD2E-9F295DB141EA (p2, c1, k60).
+1778813824: No will message specified.
+1778813824: Sending CONNACK to auto-1F1472AB-9007-2CCF-FD2E-9F295DB141EA (0, 0)
+1778813824: Received PUBLISH from auto-1F1472AB-9007-2CCF-FD2E-9F295DB141EA (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813824: Received DISCONNECT from auto-1F1472AB-9007-2CCF-FD2E-9F295DB141EA
+1778813824: Client auto-1F1472AB-9007-2CCF-FD2E-9F295DB141EA disconnected.
+1778813834: New connection from ::1:56658 on port 1883.
+1778813834: New client connected from ::1:56658 as auto-AC551E48-02F2-314B-03D6-B9F0DD689C10 (p2, c1, k60).
+1778813834: No will message specified.
+1778813834: Sending CONNACK to auto-AC551E48-02F2-314B-03D6-B9F0DD689C10 (0, 0)
+1778813834: Received PUBLISH from auto-AC551E48-02F2-314B-03D6-B9F0DD689C10 (d0, q0, r0, m0, 'healthcheck', ... (4 bytes))
+1778813834: Received DISCONNECT from auto-AC551E48-02F2-314B-03D6-B9F0DD689C10
+1778813834: Client auto-AC551E48-02F2-314B-03D6-B9F0DD689C10 disconnected.

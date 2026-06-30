@@ -11,31 +11,24 @@ Derivações:
 """
 import logging
 import math
-from datetime import datetime
+from datetime import datetime, timezone
 
 from app.config import settings
 from app.models import Leitura, Alerta
 
 logger = logging.getLogger(__name__)
 
-# Cache de cooldown: evita flood de alertas repetidos
-# chave = (device_id, tipo_alerta) → datetime do último alerta
 _ultimo_alerta: dict[tuple, datetime] = {}
-
 
 def _cooldown_ok(device_id: str, tipo: str) -> bool:
     chave = (device_id, tipo)
     ultimo = _ultimo_alerta.get(chave)
     if ultimo is None:
         return True
-    return (datetime.utcnow() - ultimo).total_seconds() > settings.ALERT_COOLDOWN_SECONDS
-
+    return (datetime.now(timezone.utc) - ultimo).total_seconds() > settings.ALERT_COOLDOWN_SECONDS
 
 def _registrar_cooldown(device_id: str, tipo: str):
-    _ultimo_alerta[(device_id, tipo)] = datetime.utcnow()
-
-
-# ── Classificadores ────────────────────────────────────────────────────────────
+    _ultimo_alerta[(device_id, tipo)] = datetime.now(timezone.utc)
 
 def classifica_fp(fp: float) -> str:
     if fp >= settings.FP_MIN_OK:
@@ -43,7 +36,6 @@ def classifica_fp(fp: float) -> str:
     if fp >= settings.FP_WARN:
         return "warn"
     return "critico"
-
 
 def classifica_tensao(v: float) -> str:
     desvio = abs(v - settings.VOLTAGE_NOMINAL) / settings.VOLTAGE_NOMINAL
@@ -53,7 +45,6 @@ def classifica_tensao(v: float) -> str:
         return "warn"
     return "critico"
 
-
 def classifica_frequencia(hz: float) -> str:
     if abs(hz - settings.FREQ_NOMINAL) <= 0.2:
         return "ok"
@@ -61,31 +52,22 @@ def classifica_frequencia(hz: float) -> str:
         return "warn"
     return "critico"
 
-
-# ── Montagem do ORM a partir do array [V, I, FP] ──────────────────────────────
-
 def montar_leitura_de_array(
     device_id: str,
     tensao_v: float,
     corrente_a: float,
     fator_potencia: float,
-    frequencia_hz: float = 60.0,   # frequência padrão; será enviada pelo hw futuramente
+    frequencia_hz: float = 60.0,
     temperatura_c: float | None = None,
 ) -> Leitura:
-    """
-    Recebe os 3 valores do array e constrói o objeto ORM completo,
-    derivando potências e classificando qualidade.
-    """
-    # Potência aparente
     s_kva = round((tensao_v * corrente_a) / 1000, 4)
 
-    # Potência ativa e reativa
     p_kw  = round(s_kva * fator_potencia, 4)
     q_kvar = round(s_kva * math.sqrt(max(0.0, 1 - fator_potencia ** 2)), 4)
 
     return Leitura(
         device_id=device_id,
-        timestamp=datetime.utcnow(),
+        timestamp=datetime.now(timezone.utc),
         tensao_v=tensao_v,
         corrente_a=corrente_a,
         potencia_ativa_kw=p_kw,
@@ -100,14 +82,9 @@ def montar_leitura_de_array(
         qualidade_frequencia=classifica_frequencia(frequencia_hz),
     )
 
-
-# ── Motor de alertas ──────────────────────────────────────────────────────────
-
 def detectar_alertas(device_id: str, leitura: Leitura) -> list[Alerta]:
-    """Avalia regras e retorna lista de Alerta para salvar."""
     alertas: list[Alerta] = []
 
-    # Regra 1 — Fator de potência
     if leitura.qualidade_fp != "ok" and _cooldown_ok(device_id, "fp_baixo"):
         severidade = "warn" if leitura.qualidade_fp == "warn" else "critico"
         msg = (
@@ -125,7 +102,6 @@ def detectar_alertas(device_id: str, leitura: Leitura) -> list[Alerta]:
         _registrar_cooldown(device_id, "fp_baixo")
         logger.warning("[%s] ALERTA fp_baixo: FP=%.3f", device_id, leitura.fator_potencia)
 
-    # Regra 2 — Tensão fora do range
     if leitura.qualidade_tensao != "ok" and _cooldown_ok(device_id, "tensao_fora"):
         desvio_pct = abs(leitura.tensao_v - settings.VOLTAGE_NOMINAL) / settings.VOLTAGE_NOMINAL * 100
         alertas.append(Alerta(
@@ -138,7 +114,6 @@ def detectar_alertas(device_id: str, leitura: Leitura) -> list[Alerta]:
         ))
         _registrar_cooldown(device_id, "tensao_fora")
 
-    # Regra 3 — Frequência fora do range
     if leitura.qualidade_frequencia != "ok" and _cooldown_ok(device_id, "freq_fora"):
         alertas.append(Alerta(
             device_id=device_id,

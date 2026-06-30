@@ -12,7 +12,7 @@ Endpoints:
 import asyncio
 import json
 import logging
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from typing import AsyncGenerator
 
 from fastapi import APIRouter, Depends, HTTPException, Query, WebSocket, WebSocketDisconnect
@@ -127,7 +127,7 @@ async def historico_leituras(
     limit: int = Query(default=200, ge=1, le=1000),
     session: AsyncSession = Depends(get_session),
 ):
-    desde = datetime.utcnow() - timedelta(hours=horas)
+    desde = datetime.now(timezone.utc) - timedelta(hours=horas)
     result = await session.execute(
         select(Leitura)
         .where(Leitura.device_id == device_id, Leitura.timestamp >= desde)
@@ -168,24 +168,26 @@ async def energia_por_hora(
     horas: int = Query(default=24, ge=1, le=168),
     session: AsyncSession = Depends(get_session),
 ):
-    desde = datetime.utcnow() - timedelta(hours=horas)
+    desde = datetime.now(timezone.utc) - timedelta(hours=horas)
+
+    hora_trunc = func.date_trunc("hour", Leitura.timestamp).label("hora")
 
     result = await session.execute(
         select(
-            func.strftime("%Y-%m-%dT%H:00:00", Leitura.timestamp).label("hora"),
+            hora_trunc,
             func.avg(Leitura.potencia_ativa_kw).label("kw_medio"),
             func.avg(Leitura.potencia_reativa_kvar).label("kvar_medio"),
             func.avg(Leitura.fator_potencia).label("fp_medio"),
             func.count(Leitura.id).label("amostras"),
         )
         .where(Leitura.device_id == device_id, Leitura.timestamp >= desde)
-        .group_by("hora")
-        .order_by("hora")
+        .group_by(hora_trunc)
+        .order_by(hora_trunc)
     )
 
     return [
         {
-            "hora": row.hora,
+            "hora": row.hora.isoformat(),
             "kw_medio": round(row.kw_medio, 3),
             "kwh_estimado": round(row.kw_medio * 1, 3),  # média × 1h
             "kvar_medio": round(row.kvar_medio, 3),

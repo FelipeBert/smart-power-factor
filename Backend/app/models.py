@@ -1,7 +1,11 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 from sqlalchemy import Float, Integer, String, DateTime, Boolean, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
+
+def agora_utc() -> datetime:
+    return datetime.now(timezone.utc)
 
 
 class Base(DeclarativeBase):
@@ -13,7 +17,9 @@ class Leitura(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     device_id: Mapped[str] = mapped_column(String(50), index=True)
-    timestamp: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, index=True)
+    timestamp: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=agora_utc, index=True
+    )
 
     tensao_v: Mapped[float] = mapped_column(Float)
     corrente_a: Mapped[float] = mapped_column(Float)
@@ -36,7 +42,9 @@ class Alerta(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     device_id: Mapped[str] = mapped_column(String(50), index=True)
-    timestamp: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, index=True)
+    timestamp: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=agora_utc, index=True
+    )
 
     tipo: Mapped[str] = mapped_column(String(30))
     severidade: Mapped[str] = mapped_column(String(10))

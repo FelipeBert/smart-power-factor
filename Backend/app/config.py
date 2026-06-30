@@ -1,6 +1,5 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-
 class Settings(BaseSettings):
     MQTT_HOST: str = "localhost"
     MQTT_PORT: int = 1883
@@ -9,7 +8,14 @@ class Settings(BaseSettings):
     MQTT_TOPIC: str = "smartpf/device/+/data"
     MQTT_USE_TLS: bool = False
 
-    DATABASE_URL: str = "sqlite+aiosqlite:///./smartpf.db"
+    DATABASE_URL: str = "postgresql+asyncpg://postgres:postgres@localhost:5432/smartpf"
+
+    DB_POOL_SIZE: int = 5
+    DB_MAX_OVERFLOW: int = 10
+    DB_POOL_TIMEOUT: int = 30
+    DB_POOL_RECYCLE: int = 1800
+
+    DB_SSL_REQUIRE: bool = False
 
     FP_MIN_OK: float = 0.92
     FP_WARN: float = 0.87

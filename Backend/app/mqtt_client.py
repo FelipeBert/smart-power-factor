@@ -37,9 +37,6 @@ def registrar_broadcast(fn: Callable):
     global _ws_broadcast
     _ws_broadcast = fn
 
-
-# ── Handlers MQTT ─────────────────────────────────────────────────────────────
-
 def _on_connect(client, userdata, flags, reason_code, properties=None):
     if reason_code == 0:
         logger.info("MQTT conectado ao broker %s:%d", settings.MQTT_HOST, settings.MQTT_PORT)
@@ -60,9 +57,6 @@ def _on_message(client, userdata, msg):
 
 
 async def _processar_mensagem(msg: mqtt.MQTTMessage):
-    """Pipeline completo: parse do array → derive → save → broadcast."""
-
-    # ── 1. Parse do JSON ──────────────────────────────────────────────────────
     try:
         raw = json.loads(msg.payload.decode())
     except (json.JSONDecodeError, UnicodeDecodeError):
@@ -83,7 +77,6 @@ async def _processar_mensagem(msg: mqtt.MQTTMessage):
         logger.warning("Valores não numéricos em '%s': %s — erro: %s", msg.topic, raw, e)
         return
 
-    # ── 3. Extrai device_id do tópico: smartpf/device/{device_id}/data ────────
     partes = msg.topic.split("/")
     if len(partes) < 3:
         logger.warning("Tópico inesperado: '%s'", msg.topic)
@@ -101,11 +94,9 @@ async def _processar_mensagem(msg: mqtt.MQTTMessage):
         logger.warning("[%s] FP inválido: %.3f", device_id, fator_potencia)
         return
 
-    # ── 5. Montagem do objeto ORM + alertas ───────────────────────────────────
     leitura = montar_leitura_de_array(device_id, tensao_v, corrente_a, fator_potencia)
     alertas = detectar_alertas(device_id, leitura)
 
-    # ── 6. Persistência ───────────────────────────────────────────────────────
     async with AsyncSessionLocal() as session:
         session.add(leitura)
         for alerta in alertas:
@@ -119,7 +110,6 @@ async def _processar_mensagem(msg: mqtt.MQTTMessage):
         leitura.potencia_ativa_kw, leitura.potencia_reativa_kvar, len(alertas),
     )
 
-    # ── 7. Broadcast WebSocket ────────────────────────────────────────────────
     if _ws_broadcast:
         evento = {
             "tipo": "leitura",
@@ -137,8 +127,6 @@ async def _processar_mensagem(msg: mqtt.MQTTMessage):
         }
         await _ws_broadcast(json.dumps(evento))
 
-
-# ── Inicialização ──────────────────────────────────────────────────────────────
 
 def criar_cliente_mqtt(loop: asyncio.AbstractEventLoop) -> mqtt.Client:
     client = mqtt.Client(
@@ -159,7 +147,6 @@ def criar_cliente_mqtt(loop: asyncio.AbstractEventLoop) -> mqtt.Client:
     client.on_message = _on_message
 
     return client
-
 
 def iniciar_mqtt(loop: asyncio.AbstractEventLoop) -> mqtt.Client:
     client = criar_cliente_mqtt(loop)

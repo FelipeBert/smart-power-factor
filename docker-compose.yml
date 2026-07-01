@@ -40,6 +40,21 @@ services:
       timeout: 5s
       retries: 5
 
+  notify-worker:
+    build:
+      context: ./Backend
+      dockerfile: Dockerfile
+    container_name: smartpf-notify
+    restart: unless-stopped
+    # Intervalo em segundos — altere o sleep para mudar a frequência:
+    # 300 = 5min | 900 = 15min | 1800 = 30min
+    command: sh -c "while true; do python app/notify-sns.py; sleep 300; done"
+    env_file:
+      - ./Backend/.env
+    depends_on:
+      backend:
+        condition: service_healthy
+
   frontend:
     build:
       context: ./frontend

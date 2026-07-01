@@ -36,6 +36,8 @@ class Leitura(Base):
     qualidade_tensao: Mapped[str] = mapped_column(String(10))
     qualidade_frequencia: Mapped[str] = mapped_column(String(10))
 
+    notificado_sns: Mapped[bool] = mapped_column(Boolean, default=False, index=True)
+
 
 class Alerta(Base):
     __tablename__ = "alertas"

@@ -24,6 +24,7 @@ class PayloadESP32(BaseModel):
     frequencia_hz: float = Field(..., gt=40, lt=70)
     temperatura_c: float | None = Field(default=None, ge=-20, lt=120)
     thd_pct: float | None = Field(default=None, ge=0, lt=100)
+    notificado_sns: bool | None = Field(default=False)
 
     @model_validator(mode="after")
     def valida_consistencia(self):

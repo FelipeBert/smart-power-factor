@@ -1,31 +1,127 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { Radio, ChevronRight, Loader2, RefreshCw } from "lucide-react";
 import { C, FONT_DISPLAY, FONT_BODY, FONT_MONO } from "../styles/constants";
 import AmbientBackdrop from "../components/AmbientBackdrop";
 import BrandMark from "../components/BrandMark";
 import LiveDot from "../components/LiveDot";
-import { getDevices } from "../services/api";
+import useAutoRefresh from "../hooks/useAutoRefresh";
+import { getDevices, getLeituras } from "../services/api";
+
+const EXPECTED_DEVICE_NAME = "ESP32-DEV-04";
+
+const DEVICE_POLL_INTERVAL_MS = 5000;
+const FRESHNESS_POLL_INTERVAL_MS = 4000;
+const OFFLINE_AFTER_MS = 8000;
+const WATCHDOG_INTERVAL_MS = 2000;
+
+function parseTimestamp(raw) {
+  if (!raw) return NaN;
+  const cleaned = String(raw)
+    .trim()
+    .replace(" ", "T")
+    .replace(/\s?([+-]\d{2})(\d{2})$/, "$1:$2");
+  return new Date(cleaned).getTime();
+}
 
 export default function DeviceSelectScreen({ onConnect }) {
   const [devices, setDevices] = useState([]);
   const [selected, setSelected] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [refreshing, setRefreshing] = useState(false);
   const [connecting, setConnecting] = useState(false);
 
-  const fetchDevices = async () => {
+  const [liveStatus, setLiveStatus] = useState({});
+
+  const fetchDevices = async ({ silent = false } = {}) => {
     try {
-      setLoading(true);
+      if (silent) setRefreshing(true);
+      else setLoading(true);
       const data = await getDevices();
       setDevices(data);
     } catch (err) {
       console.error("Erro ao buscar dispositivos:", err);
     } finally {
-      setLoading(false);
+      if (silent) setRefreshing(false);
+      else setLoading(false);
     }
   };
 
   useEffect(() => {
     fetchDevices();
+  }, []);
+
+  useAutoRefresh(() => fetchDevices({ silent: true }), DEVICE_POLL_INTERVAL_MS);
+
+  const allDevices = useMemo(() => {
+    const deviceExistsInDB = devices.some(d => d.name === EXPECTED_DEVICE_NAME);
+
+    if (deviceExistsInDB) {
+      return devices;
+    }
+    return [
+      ...devices,
+      {
+        id: "esp32-dev-mock-placeholder",
+        name: EXPECTED_DEVICE_NAME,
+        local: "Planta Industrial",
+        firmware: "v1.4.2",
+        isMock: true,
+      },
+    ];
+  }, [devices]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function checkFreshness() {
+      const reais = allDevices.filter((d) => !d.isMock);
+      for (const d of reais) {
+        try {
+          const leituras = await getLeituras(d.id);
+          if (cancelled || !Array.isArray(leituras) || leituras.length === 0) continue;
+
+          const maisRecente = leituras.reduce((max, item) => {
+            const t = parseTimestamp(item.timestamp || item.ts);
+            return Number.isNaN(t) ? max : Math.max(max, t);
+          }, 0);
+
+          const isFresh = maisRecente && Date.now() - maisRecente < OFFLINE_AFTER_MS;
+
+          if (isFresh) {
+            setLiveStatus((prev) => ({
+              ...prev,
+              [d.id]: { online: true, lastData: Date.now() },
+            }));
+          }
+        } catch (err) {
+          console.error("Erro ao checar freshness do device", d.id, err);
+        }
+      }
+    }
+
+    checkFreshness();
+    const interval = setInterval(checkFreshness, FRESHNESS_POLL_INTERVAL_MS);
+    return () => {
+      cancelled = true;
+      clearInterval(interval);
+    };
+  }, [allDevices]);
+
+  useEffect(() => {
+    const watchdog = setInterval(() => {
+      setLiveStatus((prev) => {
+        let changed = false;
+        const next = { ...prev };
+        Object.entries(prev).forEach(([id, s]) => {
+          if (s.online && Date.now() - s.lastData > OFFLINE_AFTER_MS) {
+            next[id] = { ...s, online: false };
+            changed = true;
+          }
+        });
+        return changed ? next : prev;
+      });
+    }, WATCHDOG_INTERVAL_MS);
+    return () => clearInterval(watchdog);
   }, []);
 
   const handleConnect = () => {
@@ -52,8 +148,8 @@ export default function DeviceSelectScreen({ onConnect }) {
             <div style={{ fontFamily: FONT_DISPLAY, color: C.text }} className="text-sm font-semibold uppercase tracking-wide">
               Selecionar dispositivo
             </div>
-            <button onClick={fetchDevices} className="p-1 text-xs" style={{ color: C.teal }}>
-              <RefreshCw size={14} className={loading ? "animate-spin" : ""} />
+            <button onClick={() => fetchDevices()} className="p-1 text-xs" style={{ color: C.teal }}>
+              <RefreshCw size={14} className={loading || refreshing ? "animate-spin" : ""} />
             </button>
           </div>
           <p style={{ fontFamily: FONT_BODY, color: C.textFaint }} className="text-xs mb-4">
@@ -66,35 +162,57 @@ export default function DeviceSelectScreen({ onConnect }) {
                 <Loader2 size={20} className="animate-spin mx-auto mb-2" color={C.green} />
                 Buscando painéis na rede...
               </div>
-            ) : devices.length === 0 ? (
+            ) : allDevices.length === 0 ? (
               <div style={{ fontFamily: FONT_BODY, color: C.textFaint }} className="text-xs text-center py-6">
                 Nenhum dispositivo ativo detectado no barramento.
               </div>
             ) : (
-              devices.map((d) => {
+              allDevices.map((d) => {
                 const isSelected = selected?.id === d.id;
-                const isOffline = d.status === "offline";
+                const status = liveStatus[d.id];
+
+                const isOnline = !d.isMock && status?.online === true;
+                const wasSeenBefore = !d.isMock && !!status;
+                const isOffline = !isOnline;
+
+                let dot;
+                let subtitle;
+                if (d.isMock) {
+                  dot = <LiveDot color={C.red} />;
+                  subtitle = "Desconectado · aguardando handshake...";
+                } else if (isOnline) {
+                  dot = <LiveDot />;
+                  subtitle = `Conectado · fw ${d.firmware || "v1.0.0"}`;
+                } else if (wasSeenBefore) {
+                  dot = <LiveDot color={C.red} />;
+                  subtitle = "Sinal perdido · sem leituras recentes";
+                } else {
+                  dot = <span className="inline-flex h-2 w-2 rounded-full shrink-0" style={{ backgroundColor: C.textFaint, transition: "background-color 300ms ease" }} />;
+                  subtitle = "Aguardando primeira leitura...";
+                }
+
                 return (
                   <button
                     key={d.id}
                     disabled={isOffline}
                     onClick={() => setSelected(d)}
-                    className="w-full rounded-xl px-4 py-3 flex items-center justify-between transition-colors text-left"
+                    className="w-full rounded-xl px-4 py-3 flex items-center justify-between text-left"
                     style={{
                       backgroundColor: isSelected ? C.greenDim : C.surface,
                       border: `1px solid ${isSelected ? C.green : C.border}`,
                       opacity: isOffline ? 0.5 : 1,
-                      cursor: isOffline ? "not-allowed" : "pointer"
+                      cursor: isOffline ? "not-allowed" : "pointer",
+                      transition: "background-color 300ms ease, border-color 300ms ease, opacity 300ms ease",
                     }}
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      {d.status === "online" ? <LiveDot /> : <span className="inline-flex h-2 w-2 rounded-full shrink-0" style={{ backgroundColor: C.textFaint }} />}
+                      {dot}
                       <div className="min-w-0">
                         <div style={{ fontFamily: FONT_BODY, color: C.text }} className="text-sm font-medium truncate">
                           {d.name}
                         </div>
-                        <div style={{ fontFamily: FONT_MONO, color: C.textFaint }} className="text-[11px] truncate">
-                          {d.local || "Instalação Geral"} · fw {d.firmware || "v1.0.0"}
+                        <div style={{ fontFamily: FONT_MONO, color: (d.isMock || wasSeenBefore) && isOffline ? C.red : C.textFaint }} className="text-[11px] truncate">
+                          {d.isMock || wasSeenBefore ? subtitle : `${d.local || "Instalação Geral"} · ${subtitle}`}
                         </div>
                       </div>
                     </div>

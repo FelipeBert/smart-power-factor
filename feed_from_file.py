@@ -1,18 +1,8 @@
-"""
-Alimenta a API com dados de um arquivo de teste.
-
-Cada linha do arquivo deve ser um array JSON: [tensao_v, corrente_a, fator_potencia]
-
-Uso:
-    python feed_from_file.py                          # usa teste.txt por padrão
-    python feed_from_file.py --file meus_dados.txt
-    python feed_from_file.py --device esp32-planta-01
-    python feed_from_file.py --intervalo 0            # sem delay, envia tudo de uma vez
-"""
 import argparse
 import json
 import math
 import time
+import random
 
 import paho.mqtt.client as mqtt
 
@@ -25,7 +15,7 @@ def on_connect(client, userdata, flags, reason_code, properties=None):
         exit(1)
 
 
-def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float):
+def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float, jitter: float):
     linhas = []
     with open(arquivo, "r") as f:
         for i, linha in enumerate(f, 1):
@@ -56,7 +46,7 @@ def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float):
     print(f"  Broker    : {host}:{port}")
     print(f"  Tópico    : {topico}")
     print(f"  Leituras  : {len(linhas)}")
-    print(f"  Intervalo : {intervalo}s")
+    print(f"  Intervalo : {intervalo}s (Jitter: ±{jitter}s)")
     print(f"{'='*58}\n")
 
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
@@ -72,6 +62,14 @@ def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float):
         tensao_v, corrente_a, fp = dados
 
         result = client.publish(topico, json.dumps(dados), qos=1)
+        
+        try:
+            result.wait_for_publish(timeout=2.0)
+            enviadas += 1
+        except RuntimeError:
+            print(f"[!] Timeout ou erro ao confirmar envio do pacote: {dados}")
+            erros += 1
+            continue
 
         s = (tensao_v * corrente_a) / 1000
         p = round(s * fp, 3)
@@ -79,14 +77,17 @@ def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float):
         status = "✓" if fp >= 0.92 else ("⚠" if fp >= 0.87 else "✗")
 
         print(
-            f"[{enviadas+1:03d}/{len(linhas)}] {status} "
+            f"[{enviadas:03d}/{len(linhas)}] {status} "
             f"{dados}  →  FP={fp:.3f}  P={p:.3f}kW  Q={q:.3f}kVAr"
         )
 
-        enviadas += 1
-
         if intervalo > 0:
-            time.sleep(intervalo)
+            delay_real = intervalo
+            if jitter > 0:
+                delay_real += random.uniform(-jitter, jitter)
+                delay_real = max(0.005, delay_real)
+
+            time.sleep(delay_real)
 
     client.loop_stop()
     client.disconnect()
@@ -94,20 +95,16 @@ def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float):
     print(f"\n{'='*58}")
     print(f"  Concluído: {enviadas} enviadas, {erros} erros")
     print(f"{'='*58}")
-    print(f"\nVerifique os dados:")
-    print(f"  curl http://localhost:8000/api/v1/devices/{device_id}/resumo")
-    print(f"  curl http://localhost:8000/api/v1/devices/{device_id}/leituras?limit=10")
-    print(f"  curl http://localhost:8000/api/v1/devices/{device_id}/alertas")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Alimenta a API com dados de um arquivo")
     parser.add_argument("--file", default="teste.txt", help="Arquivo com os arrays de leitura")
-    parser.add_argument("--device", default="esp32-dev-01", help="ID do dispositivo")
+    parser.add_argument("--device", default="esp32-dev-04", help="ID do dispositivo")
     parser.add_argument("--host", default="localhost", help="Host do broker MQTT")
     parser.add_argument("--port", type=int, default=1883, help="Porta do broker MQTT")
-    parser.add_argument("--intervalo", type=float, default=0.1,
-                        help="Segundos entre cada envio (0 = sem delay)")
+    parser.add_argument("--intervalo", type=float, default=0.1, help="Segundos base entre envios (0 = sem delay)")
+    parser.add_argument("--jitter", type=float, default=0.02, help="Variação aleatória do delay para simular hardware real (segundos)")
     args = parser.parse_args()
 
     feed(
@@ -116,4 +113,5 @@ if __name__ == "__main__":
         host=args.host,
         port=args.port,
         intervalo=args.intervalo,
+        jitter=args.jitter
     )

@@ -1,4 +1,21 @@
 services:
+  db:
+    image: postgres:15-alpine
+    container_name: smartpf-db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=smartpf
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d smartpf"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
 
   mosquitto:
     image: eclipse-mosquitto:2.0
@@ -34,26 +51,28 @@ services:
     depends_on:
       mosquitto:
         condition: service_healthy
+      db:
+        condition: service_healthy
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
       interval: 10s
       timeout: 5s
       retries: 5
 
-  notify-worker:
-    build:
-      context: ./Backend
-      dockerfile: Dockerfile
-    container_name: smartpf-notify
-    restart: unless-stopped
-    # Intervalo em segundos — altere o sleep para mudar a frequência:
-    # 300 = 5min | 900 = 15min | 1800 = 30min
-    command: sh -c "while true; do python app/notify-sns.py; sleep 300; done"
-    env_file:
-      - ./Backend/.env
-    depends_on:
-      backend:
-        condition: service_healthy
+  # notify-worker:
+  #   build:
+  #     context: ./Backend
+  #     dockerfile: Dockerfile
+  #   container_name: smartpf-notify
+  #   restart: unless-stopped
+  #   # Intervalo em segundos — altere o sleep para mudar a frequência:
+  #   # 300 = 5min | 900 = 15min | 1800 = 30min
+  #   command: sh -c "while true; do python app/notify-sns.py; sleep 300; done"
+  #   env_file:
+  #     - ./Backend/.env
+  #   depends_on:
+  #     backend:
+  #       condition: service_healthy
 
   frontend:
     build:

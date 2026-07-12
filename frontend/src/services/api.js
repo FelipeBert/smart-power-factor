@@ -25,7 +25,6 @@ export async function getDevices() {
 export async function getResumo(deviceId) {
   const response = await api.get(`/devices/${deviceId}/resumo`)
   const d = response.data
-  // Normaliza o retorno do backend para o formato curto que o DashboardView usa
   return {
     device_id: d.device_id,
     tensao: d.tensao_v ?? 0,
@@ -50,7 +49,6 @@ export function connectWebSocket(deviceId, onMessage) {
   const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
   const base = import.meta.env.VITE_WS_URL || ''
   
-  // Garante a concatenação correta do deviceId em qualquer cenário de string do ENV
   const wsUrl = base.startsWith('ws') 
     ? `${base}/${deviceId}`
     : `${protocol}//${window.location.host}${base}/${deviceId}`
@@ -64,7 +62,6 @@ export function connectWebSocket(deviceId, onMessage) {
   socket.onmessage = (event) => {
     try {
       const data = JSON.parse(event.data)
-      // Normaliza também os dados vindos via WebSocket caso venham no padrão do banco
       const dadosNormalizados = {
         tensao: data.tensao ?? data.tensao_v ?? null,
         corrente: data.corrente ?? data.corrente_a ?? null,

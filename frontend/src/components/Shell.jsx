@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { LayoutDashboard, History, Bell, Menu, X, Wifi, WifiOff, LogOut, Zap } from "lucide-react";
 import { C, FONT_DISPLAY, FONT_BODY, FONT_MONO } from "../styles/constants";
+import NotificationCenter from "../components/NotificationCenter";
 
 const NAV_ITEMS = [
   { key: "dashboard", label: "Painel", icon: LayoutDashboard },
@@ -13,6 +14,8 @@ export default function Shell({ device, view, setView, onLogout, children }) {
 
   return (
     <div className="min-h-screen w-full flex flex-col" style={{ backgroundColor: C.bg }}>
+      <NotificationCenter deviceId={device.id} />
+
       {/* top bar */}
       <header
         className="w-full flex items-center justify-between px-4 sm:px-6 py-3 sticky top-0 z-30"
@@ -73,7 +76,6 @@ export default function Shell({ device, view, setView, onLogout, children }) {
         </div>
       </header>
 
-      {/* mobile nav */}
       {mobileOpen && (
         <div className="sm:hidden flex flex-col px-4 py-2" style={{ backgroundColor: C.bgSoft, borderBottom: `1px solid ${C.border}` }}>
           {NAV_ITEMS.map((item) => {

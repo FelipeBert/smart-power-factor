@@ -1,9 +1,16 @@
 import React, { useState, useEffect } from "react";
-import { Zap, Activity, Gauge as GaugeIcon, SlidersHorizontal, TrendingUp, TrendingDown, Minus } from "lucide-react";
+import { Zap, Activity, Gauge as GaugeIcon, SlidersHorizontal, TrendingUp, TrendingDown, Minus, FileText } from "lucide-react";
 import { C, FONT_DISPLAY, FONT_MONO, FONT_BODY, fmtClock } from "../styles/constants";
 import FPGauge from "../components/FPGauge";
 import MetricCard from "../components/MetricCard";
-import { getResumo, connectWebSocket } from "../services/api";
+import LiveDot from "../components/LiveDot";
+import ReportModal from "../components/ReportModal";
+import useAutoRefresh from "../hooks/useAutoRefresh";
+import { getResumo } from "../services/api";
+
+const POLL_INTERVAL_MS = 2000;
+const STALE_AFTER_MS = 8000;
+const WATCHDOG_INTERVAL_MS = 2000;
 
 export default function DashboardView({ device }) {
   const [live, setLive] = useState({
@@ -16,42 +23,33 @@ export default function DashboardView({ device }) {
     estagiosTotal: 6,
     lastUpdate: Date.now(),
   });
+  const [stale, setStale] = useState(false);
+  const [showReportModal, setShowReportModal] = useState(false);
 
-  // 1. Carrega dados iniciais via HTTP e abre o canal WebSocket para Stream tempo-real
+  const atualizar = async ({ silent = false } = {}) => {
+    try {
+      const dados = await getResumo(device.id);
+      setLive((prev) => ({ ...prev, ...dados, lastUpdate: Date.now() }));
+      setStale(false);
+    } catch (err) {
+      console.error("Erro ao atualizar resumo:", err);
+    }
+  };
+
   useEffect(() => {
-    let wsInstance = null;
-
-    async function iniciarDashboard() {
-      try {
-        // Estado inicial da última medição salva
-        const dadosIniciais = await getResumo(device.id);
-        setLive(prev => ({ ...prev, ...dadosIniciais, lastUpdate: Date.now() }));
-      } catch (err) {
-        console.error("Erro ao buscar resumo inicial:", err);
-      }
-
-      // Escuta em tempo real as telemetrias disparadas pelo controlador
-      wsInstance = connectWebSocket(device.id, (novaLeitura) => {
-        setLive((prev) => ({
-          ...prev,
-          tensao: novaLeitura.tensao ?? prev.tensao,
-          corrente: novaLeitura.corrente ?? prev.corrente,
-          kvar: novaLeitura.kvar ?? prev.kvar,
-          fpAtual: novaLeitura.fpAtual ?? prev.fpAtual,
-          estagiosAtivos: novaLeitura.estagiosAtivos ?? prev.estagiosAtivos,
-          lastUpdate: Date.now()
-        }));
-      });
-    }
-
-    if (device?.id) {
-      iniciarDashboard();
-    }
-
-    return () => {
-      if (wsInstance) wsInstance.close();
-    };
+    if (device?.id) atualizar();
   }, [device.id]);
+
+  useAutoRefresh(() => {
+    if (device?.id) atualizar({ silent: true });
+  }, POLL_INTERVAL_MS, [device.id]);
+
+  useEffect(() => {
+    const watchdog = setInterval(() => {
+      if (Date.now() - live.lastUpdate > STALE_AFTER_MS) setStale(true);
+    }, WATCHDOG_INTERVAL_MS);
+    return () => clearInterval(watchdog);
+  }, [live.lastUpdate]);
 
   const delta = live.fpAtual - live.fpAlvo;
   const deltaOk = delta >= 0;
@@ -63,19 +61,41 @@ export default function DashboardView({ device }) {
           <h1 style={{ fontFamily: FONT_DISPLAY, color: C.text }} className="text-xl sm:text-2xl font-bold">
             Painel — {device.local || "Geral"}
           </h1>
-          <p style={{ fontFamily: FONT_MONO, color: C.textFaint }} className="text-xs mt-1">
-            Stream ativo via WebSocket: {fmtClock(live.lastUpdate)} · loop local ≤83ms
-          </p>
+          <div className="flex items-center gap-1.5 mt-1">
+            <LiveDot color={stale ? C.amber : C.green} />
+            <p style={{ fontFamily: FONT_MONO, color: C.textFaint }} className="text-xs">
+              {stale
+                ? "Sem atualização recente — tentando reconectar…"
+                : `Atualizado automaticamente: ${fmtClock(live.lastUpdate)} · a cada ${POLL_INTERVAL_MS / 1000}s`}
+            </p>
+          </div>
         </div>
-        <div className="flex items-center gap-2 rounded-lg px-3 py-1.5" style={{ backgroundColor: C.surfaceSolid, border: `1px solid ${C.border}` }}>
-          <SlidersHorizontal size={14} color={C.teal} />
-          <span style={{ fontFamily: FONT_MONO, color: C.text }} className="text-xs">
-            {live.estagiosAtivos}/{live.estagiosTotal} estágios ativos do banco de capacitores
-          </span>
+        <div className="flex items-center gap-2 flex-wrap">
+          <div className="flex items-center gap-2 rounded-lg px-3 py-1.5" style={{ backgroundColor: C.surfaceSolid, border: `1px solid ${C.border}` }}>
+            <SlidersHorizontal size={14} color={C.teal} />
+            <span style={{ fontFamily: FONT_MONO, color: C.text }} className="text-xs">
+              {live.estagiosAtivos}/{live.estagiosTotal} estágios ativos do banco de capacitores
+            </span>
+          </div>
+          <button
+            onClick={() => setShowReportModal(true)}
+            className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium"
+            style={{
+              fontFamily: FONT_DISPLAY,
+              color: C.text,
+              backgroundColor: C.surfaceSolid,
+              border: `1px solid ${C.border}`,
+            }}
+          >
+            <FileText size={14} color={C.green} /> Gerar Relatório
+          </button>
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
+      <div
+        className="grid grid-cols-1 lg:grid-cols-5 gap-4"
+        style={{ opacity: stale ? 0.85 : 1, transition: "opacity 300ms ease" }}
+      >
         <div className="lg:col-span-2 rounded-2xl p-5 flex flex-col items-center justify-center" style={{ backgroundColor: C.surfaceSolid, border: `1px solid ${C.border}` }}>
           <FPGauge value={live.fpAtual} target={live.fpAlvo} />
           <div className="w-full flex items-center justify-center gap-2 mt-2">
@@ -87,31 +107,31 @@ export default function DashboardView({ device }) {
         </div>
 
         <div className="lg:col-span-3 grid grid-cols-2 gap-4">
-          <MetricCard 
-  icon={Zap} 
-  label="Tensão Eficaz" 
-  value={Number(live.tensao || 0).toFixed(1)} 
-  unit="V" 
-  accent={C.teal} 
-  sub="ZMPT101B · Amostragem direta" 
-/>
-<MetricCard 
-  icon={Activity} 
-  label="Corrente RMS" 
-  value={Number(live.corrente || 0).toFixed(2)} 
-  unit="A" 
-  accent={C.amber} 
-  sub="SCT-013 · Núcleo partido" 
-/>
-<MetricCard 
-  icon={GaugeIcon} 
-  label="Potência Reativa" 
-  value={Number(live.kvar || 0).toFixed(2)} 
-  unit="kVAr" 
-  accent={C.green} 
-  sub="Carga indutiva residual calculada" 
-/>
-          
+          <MetricCard
+            icon={Zap}
+            label="Tensão Eficaz"
+            value={Number(live.tensao || 0).toFixed(1)}
+            unit="V"
+            accent={C.teal}
+            sub="ZMPT101B · Amostragem direta"
+          />
+          <MetricCard
+            icon={Activity}
+            label="Corrente RMS"
+            value={Number(live.corrente || 0).toFixed(2)}
+            unit="A"
+            accent={C.amber}
+            sub="SCT-013 · Núcleo partido"
+          />
+          <MetricCard
+            icon={GaugeIcon}
+            label="Potência Reativa"
+            value={Number(live.kvar || 0).toFixed(2)}
+            unit="kVAr"
+            accent={C.green}
+            sub="Carga indutiva residual calculada"
+          />
+
           <div className="rounded-xl p-4 flex flex-col justify-between" style={{ backgroundColor: C.surfaceSolid, border: `1px solid ${C.border}` }}>
             <span style={{ fontFamily: FONT_BODY, color: C.textMuted }} className="text-[11px] uppercase tracking-wider mb-3">
               Fator de Potência Alvo
@@ -130,6 +150,12 @@ export default function DashboardView({ device }) {
           </div>
         </div>
       </div>
+
+      <ReportModal
+        open={showReportModal}
+        onClose={() => setShowReportModal(false)}
+        deviceName={device?.name}
+      />
     </div>
   );
 }

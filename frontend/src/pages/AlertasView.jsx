@@ -14,6 +14,15 @@ const SEVERITY = {
 
 const POLL_INTERVAL_MS = 12000;
 
+function humanizeTipo(tipo) {
+  if (!tipo) return "Alerta";
+  const overrides = { fp: "FP" };
+  return tipo
+    .split("_")
+    .map((w) => overrides[w.toLowerCase()] || w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
 export default function AlertasView({ device }) {
   const [alerts, setAlerts] = useState([]);
   const [filter, setFilter] = useState("all");
@@ -104,7 +113,7 @@ export default function AlertasView({ device }) {
                   <div className="rounded-lg p-2 shrink-0" style={{ backgroundColor: cfg.bg }}><cfg.Icon size={16} color={cfg.color} /></div>
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <span style={{ fontFamily: FONT_BODY, color: C.text }} className="text-sm font-medium">{a.title || a.tipo}</span>
+                      <span style={{ fontFamily: FONT_BODY, color: C.text }} className="text-sm font-medium">{a.title || humanizeTipo(a.tipo)}</span>
                       <span className="text-[10px] px-1.5 py-0.5 rounded uppercase tracking-wide" style={{ fontFamily: FONT_MONO, color: cfg.color, backgroundColor: cfg.bg }}>{cfg.label}</span>
                       {isNew && (
                         <span className="flex items-center gap-1 text-[10px] px-1.5 py-0.5 rounded uppercase tracking-wide" style={{ fontFamily: FONT_MONO, color: C.green, backgroundColor: C.greenDim }}>

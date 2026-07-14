@@ -131,10 +131,11 @@ async def historico_leituras(
     result = await session.execute(
         select(Leitura)
         .where(Leitura.device_id == device_id, Leitura.timestamp >= desde)
-        .order_by(Leitura.timestamp)
+        .order_by(Leitura.timestamp.desc())
         .limit(limit)
     )
-    return result.scalars().all()
+    leituras = result.scalars().all()
+    return list(reversed(leituras))
 
 
 @router.get("/devices/{device_id}/alertas", response_model=list[AlertaOut])

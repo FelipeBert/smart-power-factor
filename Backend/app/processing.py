@@ -20,6 +20,13 @@ logger = logging.getLogger(__name__)
 
 _ultimo_alerta: dict[tuple, datetime] = {}
 
+_SEVERIDADE_MAP = {"warn": "warning", "critico": "critical"}
+
+
+def _traduzir_severidade(interna: str) -> str:
+    return _SEVERIDADE_MAP.get(interna, interna)
+
+
 def _cooldown_ok(device_id: str, tipo: str) -> bool:
     chave = (device_id, tipo)
     ultimo = _ultimo_alerta.get(chave)
@@ -86,7 +93,7 @@ def detectar_alertas(device_id: str, leitura: Leitura) -> list[Alerta]:
     alertas: list[Alerta] = []
 
     if leitura.qualidade_fp != "ok" and _cooldown_ok(device_id, "fp_baixo"):
-        severidade = "warn" if leitura.qualidade_fp == "warn" else "critico"
+        severidade = _traduzir_severidade(leitura.qualidade_fp)
         msg = (
             f"FP {leitura.fator_potencia:.3f} abaixo do mínimo ({settings.FP_MIN_OK}) "
             f"— risco de multa da concessionária."
@@ -104,25 +111,28 @@ def detectar_alertas(device_id: str, leitura: Leitura) -> list[Alerta]:
 
     if leitura.qualidade_tensao != "ok" and _cooldown_ok(device_id, "tensao_fora"):
         desvio_pct = abs(leitura.tensao_v - settings.VOLTAGE_NOMINAL) / settings.VOLTAGE_NOMINAL * 100
+        tolerancia_pct = settings.VOLTAGE_TOLERANCE * 100
         alertas.append(Alerta(
             device_id=device_id,
             tipo="tensao_fora",
-            severidade=leitura.qualidade_tensao,
-            mensagem=f"Tensão {leitura.tensao_v:.1f}V fora do nominal ({settings.VOLTAGE_NOMINAL}V ±10%). Desvio: {desvio_pct:.1f}%",
+            severidade=_traduzir_severidade(leitura.qualidade_tensao),
+            mensagem=f"Tensão {leitura.tensao_v:.1f}V fora do nominal ({settings.VOLTAGE_NOMINAL}V ±{tolerancia_pct:.0f}%). Desvio: {desvio_pct:.1f}%",
             valor_medido=leitura.tensao_v,
             valor_limite=settings.VOLTAGE_NOMINAL,
         ))
         _registrar_cooldown(device_id, "tensao_fora")
+        logger.warning("[%s] ALERTA tensao_fora: V=%.1f", device_id, leitura.tensao_v)
 
     if leitura.qualidade_frequencia != "ok" and _cooldown_ok(device_id, "freq_fora"):
         alertas.append(Alerta(
             device_id=device_id,
             tipo="freq_fora",
-            severidade=leitura.qualidade_frequencia,
+            severidade=_traduzir_severidade(leitura.qualidade_frequencia),
             mensagem=f"Frequência {leitura.frequencia_hz:.2f}Hz fora do padrão ({settings.FREQ_NOMINAL}Hz ±{settings.FREQ_TOLERANCE}Hz)",
             valor_medido=leitura.frequencia_hz,
             valor_limite=settings.FREQ_NOMINAL,
         ))
         _registrar_cooldown(device_id, "freq_fora")
+        logger.warning("[%s] ALERTA freq_fora: Hz=%.2f", device_id, leitura.frequencia_hz)
 
     return alertas

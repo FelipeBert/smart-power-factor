@@ -100,7 +100,7 @@ def feed(arquivo: str, device_id: str, host: str, port: int, intervalo: float, j
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Alimenta a API com dados de um arquivo")
     parser.add_argument("--file", default="teste.txt", help="Arquivo com os arrays de leitura")
-    parser.add_argument("--device", default="esp32-dev-04", help="ID do dispositivo")
+    parser.add_argument("--device", default="esp32-dev-02", help="ID do dispositivo")
     parser.add_argument("--host", default="localhost", help="Host do broker MQTT")
     parser.add_argument("--port", type=int, default=1883, help="Porta do broker MQTT")
     parser.add_argument("--intervalo", type=float, default=0.1, help="Segundos base entre envios (0 = sem delay)")
